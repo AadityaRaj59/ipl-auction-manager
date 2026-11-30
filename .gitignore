@@ -1,0 +1,19 @@
+# raw downloads (Cricsheet zips, auction sources) are re-downloadable
+data/raw/**
+!data/raw/.gitkeep
+!data/raw/auctions/
+!data/raw/auctions/*.csv
+!data/raw/auctions/SOURCES.md
+# large processed files
+data/processed/deliveries.parquet
+data/processed/player_matches.parquet
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+mlruns/
+.ipynb_checkpoints/
+# node
+node_modules/
+dist/
