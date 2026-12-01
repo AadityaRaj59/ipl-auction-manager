@@ -21,7 +21,7 @@ NON_BOWLER_WICKETS = {"run out", "retired hurt", "retired out", "obstructing the
 
 def iter_matches():
     for zpath in sorted(CRICSHEET_RAW.glob("*_json.zip")):
-        comp = zpath.name.replace("_json.zip", "")
+        comp = zpath.name.replace("_json.zip", "").replace("_male", "")
         with zipfile.ZipFile(zpath) as z:
             for name in z.namelist():
                 if not name.endswith(".json"):

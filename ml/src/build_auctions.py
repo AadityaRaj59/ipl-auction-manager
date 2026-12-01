@@ -22,7 +22,16 @@ TEAM_ALIASES = {
     "delhi daredevils": "Delhi Capitals", "kings xi punjab": "Punjab Kings",
     "royal challengers bangalore": "Royal Challengers Bengaluru",
     "rising pune supergiants": "Rising Pune Supergiant",
+    "csk": "Chennai Super Kings", "mi": "Mumbai Indians", "rcb": "Royal Challengers Bengaluru",
+    "kkr": "Kolkata Knight Riders", "srh": "Sunrisers Hyderabad", "rr": "Rajasthan Royals",
+    "dc": "Delhi Capitals", "pbks": "Punjab Kings", "kxip": "Punjab Kings", "gt": "Gujarat Titans",
+    "lsg": "Lucknow Super Giants", "dd": "Delhi Capitals",
 }
+# 2008-2012 auctions were priced in US dollars. Approximate INR per USD around each auction
+# date (RBI reference rates, rounded). Prices are converted to lakh with these.
+USD_INR = {2008: 40, 2009: 48, 2010: 46, 2011: 45, 2012: 50}
+# Preferred source when two files cover the same player-year (higher wins).
+SOURCE_PRIORITY = {"wikipedia": 2, "unified": 1}
 
 
 def norm(s):
@@ -56,12 +65,16 @@ def load_one(path):
     for kind in ("base", "sold"):
         lk = pick(c, f"{kind}_price_lakh", f"{kind} price (lakh)")
         cr = pick(c, f"{kind}_price_cr", f"{kind}_price_crore", f"{kind} price (cr)")
+        usd = pick(c, f"{kind}_price_usd")
+        v = pd.Series(np.nan, index=df.index)
         if lk:
-            out[f"{kind}_price_lakh"] = to_lakh(df[lk], "lakh")
-        elif cr:
-            out[f"{kind}_price_lakh"] = to_lakh(df[cr], "cr")
-        else:
-            out[f"{kind}_price_lakh"] = np.nan
+            v = to_lakh(df[lk], "lakh")
+        if cr:
+            v = v.fillna(to_lakh(df[cr], "cr"))
+        if usd:
+            rate = out["auction_year"].map(USD_INR)
+            v = v.fillna(to_lakh(df[usd], "lakh") * rate / 1e5)
+        out[f"{kind}_price_lakh"] = v
     st = pick(c, "status", "sold/unsold")
     out["status"] = df[st].astype(str).str.lower().str.strip() if st else np.where(out["sold_price_lakh"] > 0, "sold", "unsold")
     role = pick(c, "role", "type", "player_role", "specialism")
@@ -69,6 +82,10 @@ def load_one(path):
     nat = pick(c, "nationality", "player_origin", "country", "origin")
     out["nationality"] = df[nat] if nat else np.nan
     out["source"] = path.name
+    out["priority"] = next((v for k, v in SOURCE_PRIORITY.items() if k in path.name), 0)
+    # Retained players (no base price, no auction) are not auction buys: drop them.
+    if "unified" in path.name:
+        out = out[~(out["base_price_lakh"].isna() & (out["auction_year"] == 2025))]
     return out
 
 
@@ -107,8 +124,18 @@ def load_auctions():
     a["key"] = a["player"].map(norm)
     # If two sources cover the same player-year, keep the more complete row (later file wins ties).
     a["completeness"] = a[["base_price_lakh", "role", "overseas"]].notna().sum(axis=1) + a["status"].eq("sold")
-    a = (a.reset_index().sort_values(["completeness", "index"])
-           .drop_duplicates(["key", "auction_year"], keep="last").drop(columns=["index", "completeness"]))
+    a = (a.reset_index().sort_values(["priority", "completeness", "index"])
+           .drop_duplicates(["key", "auction_year"], keep="last").drop(columns=["index", "completeness", "priority"]))
+    # Fill role / nationality gaps from the same player's other auction rows.
+    for col in ("role", "overseas"):
+        a[col] = a[col].fillna(a.groupby("key")[col].transform(lambda s: s.dropna().iloc[-1] if s.notna().any() else np.nan))
+    # Documented corrections to source errors (data/processed/price_corrections.csv).
+    cp = PROCESSED / "price_corrections.csv"
+    if cp.exists():
+        for r in pd.read_csv(cp).itertuples():
+            m = (a["key"] == norm(r.player)) & (a["auction_year"] == r.auction_year)
+            a.loc[m, r.column] = r.value
+            print(f"correction: {r.player} {r.auction_year} {r.column} -> {r.value} ({r.note})")
     return a.sort_values(["auction_year", "player"]).reset_index(drop=True)
 
 
