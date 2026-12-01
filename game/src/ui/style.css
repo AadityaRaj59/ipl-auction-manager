@@ -23,7 +23,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .muted,.note,.meta{color:var(--mute)}
 .lbl{display:block;font-size:14px;font-weight:700;color:var(--mute)}
 nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px max(4vw,14px);border-bottom:4px solid var(--ink);background:var(--paper)}
-.logo{font-size:32px}.logo span{color:var(--orange);-webkit-text-stroke:1.5px var(--ink)}
+.logo{font-size:32px;color:var(--ink);text-decoration:none}.tag a{color:var(--ink)}.logo span{color:var(--orange);-webkit-text-stroke:1.5px var(--ink)}
 .tag{font-weight:700;font-size:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border:4px solid var(--ink);background:#fff;font-size:24px;box-shadow:4px 4px 0 var(--ink);transition:transform .1s,box-shadow .1s}
 .btn:hover:not(:disabled){transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}

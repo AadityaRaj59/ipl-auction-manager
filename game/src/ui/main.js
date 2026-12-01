@@ -25,6 +25,9 @@ import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
       values = await v.json();
       $("loadNote").textContent = `${values.length} released players in the provisional pool. Base prices are estimates until the official list.`;
       renderTeams();
+      // Arrived from the cover with a franchise picked (play.html#kkr): take that seat in the 2027 mini auction.
+      const pick = location.hash.slice(1).toUpperCase();
+      if (teamsJson.teams.some((t) => t.short === pick)) start(pick);
     } catch (e) {
       $("loadNote").textContent = "Could not load the player data.";
     }
