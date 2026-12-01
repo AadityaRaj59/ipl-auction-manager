@@ -9,10 +9,11 @@ import pandas as pd
 
 from common import AUCTION_DATES, MEGA_AUCTIONS, PROCESSED
 
-# Approximate per-team auction purse (crore) by season. Verify before publishing.
+# Per-team salary cap (crore) by season. 2008-2023 approximate; 2027 = 130 cr, implied by
+# retained salaries + reported remaining purse (Sportskeeda, 17 Nov 2026) for 6 of 10 teams.
 PURSE_CR = {2008: 20, 2009: 20, 2010: 20, 2011: 40, 2012: 42, 2013: 50, 2014: 60, 2015: 63,
             2016: 66, 2017: 66, 2018: 80, 2019: 82, 2020: 85, 2021: 85, 2022: 90, 2023: 95,
-            2024: 100, 2025: 120, 2026: 120, 2027: 120}
+            2024: 100, 2025: 120, 2026: 120, 2027: 130}
 
 SUM_COLS = ["bat_runs", "bat_balls", "fours", "sixes", "outs", "bowl_balls", "bowl_runs", "wickets", "dots",
             "bat_runs_pp", "bat_balls_pp", "bat_runs_death", "bat_balls_death",

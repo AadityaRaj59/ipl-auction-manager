@@ -77,6 +77,23 @@ python ml/src/build_auctions.py       # auctions.csv with Cricsheet ids (rapidfu
 python ml/src/train_valuation.py      # baseline + LightGBM, time-based test, SHAP reasons
 ```
 
+### Two prediction modes
+
+```bash
+# Test mode: replay a past auction using only data from before it (honest check)
+python ml/src/predict_pool.py --year 2026 --dry-run      # -> predictions/dry_run_2026.md
+
+# Real mode: the 16 Dec 2026 auction, with this year's actual retentions and purses
+python ml/src/build_season.py                            # -> teams_2027.json (purse, slots, overseas slots)
+# fill data/processed/pool_2027.csv from the official BCCI list (columns as in pool_2027_TEMPLATE.csv)
+python ml/src/predict_pool.py --year 2027                # -> predictions/2027_auction.md + player_values.json
+```
+
+Real mode reads the retained squads (Wikipedia) and the purse left after the 17 Nov 2026 retention deadline
+(₹305 cr across 67 open slots, 130 cr salary cap). It also prints a money check: how much the model's prices add up to
+against what teams can actually spend. An experimental `--budget` flag rescales prices to match that total. It is off by
+default because it did not beat the plain model in the 2026 dry run.
+
 Auction history CSVs go in `data/raw/auctions/` (sources listed in `data/raw/auctions/SOURCES.md`).
 
 ## Data credits
