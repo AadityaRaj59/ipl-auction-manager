@@ -6,6 +6,7 @@ import { mulberry32 } from "../engine/random.js";
 import { PERSONALITIES, assignOwners, planAiBid, updateGrudges } from "../ai/owners.js";
 import { line } from "../ai/lines.js";
 import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
+import { buildStage } from "./stage.js";
 
 {
   const $ = (id) => document.getElementById(id);
@@ -16,6 +17,7 @@ import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
 
   let teamsJson = null, values = [], mode = "mini";
   let s = null, owners = null, rng = null, human = null;
+  let stage = null, lotNo = 0;
   let now = 0, plan = null, speed = 1, passed = false, simAll = false, pauseUntil = 0, timer = null;
 
   async function load() {
@@ -71,6 +73,9 @@ import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
     s.teams.forEach((t) => (t.startPurse = t.purse));
     human = teamId;
     owners = assignOwners(s.teams, human, rng);
+    const names = Object.fromEntries(Object.entries(PERSONALITIES).map(([k, v]) => [k, v.name.replace(/^The /, "")]));
+    stage = buildStage($("stage"), s.teams, owners, human, names);
+    lotNo = 0;
     now = 0; plan = null; speed = 1; passed = false; simAll = false; pauseUntil = 0;
     $("feed").innerHTML = "";
     say(null, `${mode === "mini" ? "Mini auction 2027" : "What-if mega auction"}. You are ${teamName(human)}. ${s.queue.length} players. Good luck.`);
@@ -133,6 +138,7 @@ import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
     if (!plan.none && plan.at <= target && plan.at <= lot.deadline) {
       now = plan.at;
       const r = placeBid(s, plan.teamId, now);
+      if (r.ok && !simAll) stage.bid(plan.teamId, money(lot.currentBid));
       if (r.ok && !simAll && rng() < 0.35) say(plan.teamId, line(owners[plan.teamId].kind, "bid", { player: lot.player.name, price: money(lot.currentBid), team: lot.bids.at(-2)?.team ?? "" }, rng));
       plan = null;
       return;
@@ -145,6 +151,7 @@ import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
   function hammerFell() {
     const lot = s.lot;
     const st = $("stamp");
+    if (!simAll) stage.hammer(s.phase === PHASE.SOLD, lot.leader === human ? "you" : lot.leader, money(lot.currentBid));
     if (s.phase === PHASE.SOLD) {
       st.textContent = "SOLD!"; st.className = "stamp on";
       const w = lot.leader;
@@ -163,6 +170,7 @@ import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
 
   function renderLot() {
     const p = s.lot.player;
+    stage.lot(++lotNo, p.name);
     $("setName").textContent = s.round === "accelerated" ? "Accelerated round" : p.set || "";
     $("lotCount").textContent = `${s.sold.length} sold · ${s.queue.length} to come`;
     $("pName").textContent = p.name;
@@ -191,6 +199,7 @@ import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
     const bar = $("timerBar");
     bar.style.width = `${(lot.closed ? 0 : left) * 100}%`;
     bar.classList.toggle("low", left < 0.3);
+    if (!lot.closed && !simAll) stage.countdown(left, lot.leader);
     const nb = nextBid(lot);
     const b = $("bidBtn");
     b.textContent = `Bid ${money(nb)}`;
@@ -213,6 +222,7 @@ import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
   $("bidBtn").addEventListener("click", () => {
     if (!s?.lot) return;
     const r = placeBid(s, human, now);
+    if (r.ok) stage.bid(human, money(s.lot.currentBid));
     $("bidMsg").textContent = r.ok ? "" : `Can't bid: ${r.problems[0]}.`;
     plan = null;
     renderLive();
