@@ -1,6 +1,8 @@
 // Two ways to start an auction:
 //   mega: every franchise starts (almost) empty with the full salary cap, big pool, marquee set first.
 //   mini: franchises start from their real retained squads and the purse they have left (e.g. 2027).
+import { makePlan } from "../ai/plan.js";
+
 export const FRANCHISES = [
   ["CSK", "Chennai Super Kings"], ["DC", "Delhi Capitals"], ["GT", "Gujarat Titans"],
   ["KKR", "Kolkata Knight Riders"], ["LSG", "Lucknow Super Giants"], ["MI", "Mumbai Indians"],
@@ -44,7 +46,7 @@ export function orderPool(players, { marqueeSize = 10, setSize = 8 } = {}) {
 }
 
 export function megaSetup(values, { salaryCapLakh = 13000 } = {}) {
-  const teams = FRANCHISES.map(([id, name]) => ({ id, name, purse: salaryCapLakh, squad: [] }));
+  const teams = FRANCHISES.map(([id, name]) => ({ id, name, purse: salaryCapLakh, squad: [], plan: makePlan([], 25, 8) }));
   const pool = orderPool(values.map(toPlayer), { marqueeSize: 12 });
   return { mode: "mega", teams, pool };
 }
@@ -59,6 +61,7 @@ export function miniSetup(teamsJson, values) {
     // Use the officially reported open slots, even where the retention list disagrees.
     squadMax: t.retained.length + t.slots_left,
     overseasMax: t.retained.filter((p) => p.nationality !== "India").length + t.overseas_slots_left,
+    plan: t.plan ?? makePlan(t.retained.map((p) => ({ role: p.role })), t.slots_left, t.overseas_slots_left),
   }));
   const rules = { squadMax: teamsJson.squad_max, squadMin: teamsJson.squad_min, overseasMax: teamsJson.overseas_max };
   const pool = orderPool(values.map(toPlayer), { marqueeSize: 6 });

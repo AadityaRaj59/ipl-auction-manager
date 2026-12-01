@@ -122,14 +122,39 @@
           "player": "Ayush Mhatre",
           "nationality": "India",
           "salary_lakh": 30.0,
-          "role": null
+          "role": "batter"
         },
         {
           "player": "Urvil Patel",
           "nationality": "India",
           "salary_lakh": 30.0,
-          "role": null
+          "role": "keeper"
         }
+      ],
+      "plan": [
+        {
+          "role": "batter",
+          "overseas": true,
+          "count": 2,
+          "must": 0
+        },
+        {
+          "role": "bowler",
+          "overseas": false,
+          "count": 3,
+          "must": 0
+        },
+        {
+          "role": "allrounder",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        }
+      ],
+      "plan_text": [
+        "2 overseas batters",
+        "3 Indian bowlers",
+        "1 Indian all-rounder"
       ],
       "notes": []
     },
@@ -145,7 +170,7 @@
           "player": "Axar Patel",
           "nationality": "India",
           "salary_lakh": 1650.0,
-          "role": null
+          "role": "allrounder"
         },
         {
           "player": "Rishabh Pant",
@@ -238,6 +263,45 @@
           "role": "allrounder"
         }
       ],
+      "plan": [
+        {
+          "role": "bowler",
+          "overseas": true,
+          "count": 2,
+          "must": 2
+        },
+        {
+          "role": "batter",
+          "overseas": true,
+          "count": 2,
+          "must": 0
+        },
+        {
+          "role": "batter",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "bowler",
+          "overseas": false,
+          "count": 3,
+          "must": 0
+        },
+        {
+          "role": "keeper",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        }
+      ],
+      "plan_text": [
+        "2 overseas bowlers (must)",
+        "2 overseas batters",
+        "1 Indian batter",
+        "3 Indian bowlers",
+        "1 Indian wicketkeeper"
+      ],
       "notes": []
     },
     {
@@ -252,7 +316,7 @@
           "player": "Rashid Khan",
           "nationality": "Afghanistan",
           "salary_lakh": 1800.0,
-          "role": null
+          "role": "bowler"
         },
         {
           "player": "Shubman Gill",
@@ -288,7 +352,7 @@
           "player": "Sai Sudharsan",
           "nationality": "India",
           "salary_lakh": 850.0,
-          "role": null
+          "role": "batter"
         },
         {
           "player": "Jason Holder",
@@ -381,6 +445,31 @@
           "role": "allrounder"
         }
       ],
+      "plan": [
+        {
+          "role": "batter",
+          "overseas": true,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "bowler",
+          "overseas": true,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "keeper",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        }
+      ],
+      "plan_text": [
+        "1 overseas batter",
+        "1 overseas bowler",
+        "1 Indian wicketkeeper"
+      ],
       "notes": []
     },
     {
@@ -407,19 +496,19 @@
           "player": "Sunil Narine",
           "nationality": "West Indies",
           "salary_lakh": 1200.0,
-          "role": null
+          "role": "allrounder"
         },
         {
           "player": "Varun Chakravarthy",
           "nationality": "India",
           "salary_lakh": 1200.0,
-          "role": null
+          "role": "bowler"
         },
         {
           "player": "Harshit Rana",
           "nationality": "India",
           "salary_lakh": 400.0,
-          "role": null
+          "role": "bowler"
         },
         {
           "player": "Ramandeep Singh",
@@ -494,6 +583,38 @@
           "role": "bowler"
         }
       ],
+      "plan": [
+        {
+          "role": "batter",
+          "overseas": true,
+          "count": 2,
+          "must": 0
+        },
+        {
+          "role": "bowler",
+          "overseas": true,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "bowler",
+          "overseas": false,
+          "count": 2,
+          "must": 0
+        },
+        {
+          "role": "allrounder",
+          "overseas": false,
+          "count": 3,
+          "must": 0
+        }
+      ],
+      "plan_text": [
+        "2 overseas batters",
+        "1 overseas bowler",
+        "2 Indian bowlers",
+        "3 Indian all-rounders"
+      ],
       "notes": []
     },
     {
@@ -508,7 +629,7 @@
           "player": "Nicholas Pooran",
           "nationality": "West Indies",
           "salary_lakh": 2100.0,
-          "role": null
+          "role": "keeper"
         },
         {
           "player": "Kuldeep Yadav",
@@ -604,7 +725,7 @@
           "player": "Digvesh Rathi",
           "nationality": "India",
           "salary_lakh": 30.0,
-          "role": null
+          "role": "bowler"
         },
         {
           "player": "Prince Yadav",
@@ -612,6 +733,31 @@
           "salary_lakh": 30.0,
           "role": "bowler"
         }
+      ],
+      "plan": [
+        {
+          "role": "batter",
+          "overseas": true,
+          "count": 3,
+          "must": 1
+        },
+        {
+          "role": "bowler",
+          "overseas": false,
+          "count": 3,
+          "must": 0
+        },
+        {
+          "role": "allrounder",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        }
+      ],
+      "plan_text": [
+        "3 overseas batters (1 must)",
+        "3 Indian bowlers",
+        "1 Indian all-rounder"
       ],
       "notes": []
     },
@@ -651,7 +797,7 @@
           "player": "Tilak Varma",
           "nationality": "India",
           "salary_lakh": 800.0,
-          "role": null
+          "role": "batter"
         },
         {
           "player": "Will Jacks",
@@ -699,7 +845,7 @@
           "player": "Corbin Bosch",
           "nationality": "South Africa",
           "salary_lakh": 75.0,
-          "role": null
+          "role": "allrounder"
         },
         {
           "player": "Raj Angad Bawa",
@@ -717,8 +863,47 @@
           "player": "Raghu Sharma",
           "nationality": "India",
           "salary_lakh": 30.0,
-          "role": null
+          "role": "bowler"
         }
+      ],
+      "plan": [
+        {
+          "role": "bowler",
+          "overseas": true,
+          "count": 2,
+          "must": 2
+        },
+        {
+          "role": "batter",
+          "overseas": false,
+          "count": 2,
+          "must": 0
+        },
+        {
+          "role": "bowler",
+          "overseas": false,
+          "count": 3,
+          "must": 0
+        },
+        {
+          "role": "allrounder",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "keeper",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        }
+      ],
+      "plan_text": [
+        "2 overseas bowlers (must)",
+        "2 Indian batters",
+        "3 Indian bowlers",
+        "1 Indian all-rounder",
+        "1 Indian wicketkeeper"
       ],
       "notes": []
     },
@@ -824,7 +1009,7 @@
           "player": "Harnoor Pannu",
           "nationality": "India",
           "salary_lakh": 30.0,
-          "role": null
+          "role": "batter"
         },
         {
           "player": "Musheer Khan",
@@ -838,6 +1023,45 @@
           "salary_lakh": 30.0,
           "role": "allrounder"
         }
+      ],
+      "plan": [
+        {
+          "role": "bowler",
+          "overseas": true,
+          "count": 2,
+          "must": 2
+        },
+        {
+          "role": "batter",
+          "overseas": true,
+          "count": 1,
+          "must": 1
+        },
+        {
+          "role": "batter",
+          "overseas": false,
+          "count": 2,
+          "must": 0
+        },
+        {
+          "role": "bowler",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "keeper",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        }
+      ],
+      "plan_text": [
+        "2 overseas bowlers (must)",
+        "1 overseas batter (must)",
+        "2 Indian batters",
+        "1 Indian bowler",
+        "1 Indian wicketkeeper"
       ],
       "notes": [
         "Marco Jansen (retained at 7 cr) retired from the IPL on 30 Nov 2026, after the 17 Nov purse report; his salary and overseas slot return to the purse. Check the official figure when BCCI publishes it."
@@ -867,7 +1091,7 @@
           "player": "Ravindra Jadeja",
           "nationality": "India",
           "salary_lakh": 1400.0,
-          "role": null
+          "role": "allrounder"
         },
         {
           "player": "Dhruv Jurel",
@@ -909,13 +1133,13 @@
           "player": "Dasun Shanaka",
           "nationality": "Sri Lanka",
           "salary_lakh": 200.0,
-          "role": null
+          "role": "allrounder"
         },
         {
           "player": "Vaibhav Sooryavanshi",
           "nationality": "India",
           "salary_lakh": 110.0,
-          "role": null
+          "role": "batter"
         },
         {
           "player": "Donovan Ferreira",
@@ -945,13 +1169,13 @@
           "player": "Lhuan-dre Pretorius",
           "nationality": "South Africa",
           "salary_lakh": 30.0,
-          "role": null
+          "role": "keeper"
         },
         {
           "player": "Aman Rao Perla",
           "nationality": "India",
           "salary_lakh": 30.0,
-          "role": null
+          "role": "batter"
         },
         {
           "player": "Brijesh Sharma",
@@ -965,6 +1189,24 @@
           "salary_lakh": 30.0,
           "role": "bowler"
         }
+      ],
+      "plan": [
+        {
+          "role": "batter",
+          "overseas": true,
+          "count": 3,
+          "must": 0
+        },
+        {
+          "role": "allrounder",
+          "overseas": false,
+          "count": 3,
+          "must": 0
+        }
+      ],
+      "plan_text": [
+        "3 overseas batters",
+        "3 Indian all-rounders"
       ],
       "notes": []
     },
@@ -980,7 +1222,7 @@
           "player": "Virat Kohli",
           "nationality": "India",
           "salary_lakh": 2100.0,
-          "role": null
+          "role": "batter"
         },
         {
           "player": "Josh Hazlewood",
@@ -1097,6 +1339,45 @@
           "role": "allrounder"
         }
       ],
+      "plan": [
+        {
+          "role": "batter",
+          "overseas": true,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "batter",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "bowler",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "allrounder",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "keeper",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        }
+      ],
+      "plan_text": [
+        "1 overseas batter",
+        "1 Indian batter",
+        "1 Indian bowler",
+        "1 Indian all-rounder",
+        "1 Indian wicketkeeper"
+      ],
       "notes": []
     },
     {
@@ -1135,7 +1416,7 @@
           "player": "Nitish Kumar Reddy",
           "nationality": "India",
           "salary_lakh": 600.0,
-          "role": null
+          "role": "allrounder"
         },
         {
           "player": "T. Natarajan",
@@ -1177,7 +1458,7 @@
           "player": "Smaran Ravichandran",
           "nationality": "India",
           "salary_lakh": 30.0,
-          "role": null
+          "role": "batter"
         },
         {
           "player": "Aniket Verma",
@@ -1189,7 +1470,7 @@
           "player": "Harsh Dubey",
           "nationality": "India",
           "salary_lakh": 30.0,
-          "role": null
+          "role": "allrounder"
         },
         {
           "player": "Krains Fuletra",
@@ -1215,6 +1496,31 @@
           "salary_lakh": 30.0,
           "role": "allrounder"
         }
+      ],
+      "plan": [
+        {
+          "role": "batter",
+          "overseas": true,
+          "count": 3,
+          "must": 1
+        },
+        {
+          "role": "batter",
+          "overseas": false,
+          "count": 1,
+          "must": 0
+        },
+        {
+          "role": "bowler",
+          "overseas": false,
+          "count": 3,
+          "must": 0
+        }
+      ],
+      "plan_text": [
+        "3 overseas batters (1 must)",
+        "1 Indian batter",
+        "3 Indian bowlers"
       ],
       "notes": []
     }

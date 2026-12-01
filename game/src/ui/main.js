@@ -5,6 +5,7 @@ import { megaSetup, miniSetup } from "../engine/setups.js";
 import { mulberry32 } from "../engine/random.js";
 import { PERSONALITIES, assignOwners, planAiBid, updateGrudges } from "../ai/owners.js";
 import { line } from "../ai/lines.js";
+import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
 
 {
   const $ = (id) => document.getElementById(id);
@@ -44,8 +45,11 @@ import { line } from "../ai/lines.js";
       const purse = mode === "mini" ? Math.round(t.purse_cr * 100) : 13000;
       const slots = mode === "mini" ? t.slots_left : 25;
       const os = mode === "mini" ? t.overseas_slots_left : 8;
+      const plan = mode === "mini" ? t.plan : makePlan([], 25, 8);
+      const chips = plan.map((i) => `<li class="${i.must ? "must" : ""}">${esc(itemLabel(i))}${i.must ? (i.must === i.count ? " · must" : ` · ${i.must} must`) : ""}</li>`).join("");
       return `<button class="team" data-id="${esc(t.short)}"><b>${esc(t.short)}</b><span class="full">${esc(t.team)}</span>
-        <span class="money">${money(purse)}</span><span>${slots} slots · ${os} overseas</span></button>`;
+        <span class="money">${money(purse)}</span><span>${slots} slots · ${os} overseas</span>
+        <span class="lbl">Shopping list</span><ul class="plan">${chips}</ul></button>`;
     }).join("");
   }
 
@@ -166,6 +170,10 @@ import { line } from "../ai/lines.js";
     const rs = p.reasons || [];
     $("pWhy").innerHTML = (rs[0]?.startsWith("base price") ? rs.slice(1, 4) : rs.slice(0, 3)).map((r) => `<li>${esc(r)}</li>`).join("") || "<li>No model reasons for this player.</li>";
     $("bidMsg").textContent = "";
+    const fits = s.teams.filter((t) => t.id !== human && planItemFor(t, p) && planItemFor(t, p).role !== "any").map((t) => t.id);
+    const mine = planItemFor(me(), p);
+    $("pFit").innerHTML = (mine && mine.role !== "any" ? `<span class="fitMe">On your list: ${esc(itemLabel(mine, 1))}</span> ` : "")
+      + (fits.length ? `Also on the lists of ${fits.map(esc).join(", ")}` : "Not on any rival's list");
     renderLive();
   }
 
@@ -190,6 +198,8 @@ import { line } from "../ai/lines.js";
     $("youPurse").textContent = money(t.purse);
     $("youSlots").textContent = limit(t, s.rules, "squadMax") - t.squad.length;
     $("youOs").textContent = limit(t, s.rules, "overseasMax") - overseasCount(t);
+    $("youPlan").innerHTML = openNeeds(t).map((i) => `<li class="${i.left === 0 ? "done" : i.mustLeft ? "must" : ""}">
+      ${i.left === 0 ? "✓ " : ""}${esc(itemLabel(i))} <span>${i.count - i.left}/${i.count}${i.mustLeft ? " · must" : ""}</span></li>`).join("");
     $("youBuys").innerHTML = t.bought.map((p) => `<li>${esc(p.name)} · ${money(p.price)}</li>`).join("") || "<li>No buys yet</li>";
     const max = Math.max(...s.teams.map((x) => x.startPurse));
     $("purses").innerHTML = s.teams.map((x) => `<div class="row${x.id === human ? " me" : ""}"><b>${esc(x.id)}</b>
@@ -205,8 +215,17 @@ import { line } from "../ai/lines.js";
     renderLive();
   });
   $("passBtn").addEventListener("click", () => { passed = true; speed = 6; $("bidMsg").textContent = "Passed. Fast-forwarding this lot."; });
-  $("simBtn").addEventListener("click", () => { simAll = true; speed = 400; $("bidMsg").textContent = "Simulating the rest of the auction…"; });
+  $("simBtn").addEventListener("click", () => {
+    owners[human] = { teamId: human, kind: "autopilot", grudgeAgainst: null };
+    simAll = true; speed = 400; $("bidMsg").textContent = "Simulating the rest of the auction…"; });
   $("againBtn").addEventListener("click", () => { clearInterval(timer); s = null; show("pick"); });
+
+  function planScore(team) {
+    const n = openNeeds(team);
+    const total = n.reduce((a, i) => a + i.count, 0), done = n.reduce((a, i) => a + i.count - i.left, 0);
+    const musts = n.reduce((a, i) => a + i.mustLeft, 0);
+    return `${done}/${total}${musts ? ` · ${musts} must missed` : ""}`;
+  }
 
   function finish() {
     clearInterval(timer);
@@ -230,7 +249,7 @@ import { line } from "../ai/lines.js";
       const o = owners[t.id];
       return `<tr class="${t.id === human ? "me" : ""}"><td><b>${esc(t.id)}</b></td><td>${o ? esc(PERSONALITIES[o.kind].name) : "You"}</td>
         <td class="n">${team.bought.length}</td><td class="n">${t.squad}</td><td class="n">${money(t.spent)}</td><td class="n">${money(t.purseLeft)}</td>
-        <td>${best ? `${esc(best.name)} (${money(best.price)})` : "—"}</td></tr>`;
+        <td>${best ? `${esc(best.name)} (${money(best.price)})` : "—"}</td><td class="n">${planScore(team)}</td></tr>`;
     }).join("");
     show("results");
   }

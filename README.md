@@ -123,6 +123,16 @@ The AI owners are fictional characters (the Showman, the Moneyball Nerd, the Gru
 the Old Fox). Each sets a walk-away price: `fair value × role need × personality × money pressure × random(0.9–1.1)`,
 capped so the team can still afford its minimum squad. Until the real pool is in, simulations use made-up sample players.
 
+### Team plans (shopping lists)
+
+Every franchise goes in with a plan built from its retained squad: what a balanced 25-player squad needs
+(2 keepers, 7 batters, 7 all-rounders, 9 bowlers, scaled to squad size), minus what it already has, fitted to its
+open slots and overseas slots. Gaps that leave it short of a playable XI (1 keeper, 4 batters, 2 all-rounders,
+6 bowlers) are marked **must**. For 2027, for example, LSG needs 3 overseas batters (1 must), 3 Indian bowlers and
+1 Indian all-rounder. AI owners bid harder for players on their list (×1.5 for a must, ×1.3 otherwise) and softer
+for players off it (×0.7). Retained players' roles come from auction history, with hand-filled roles in
+`data/raw/season_2027/role_overrides.csv`.
+
 ### What is simplified from the real IPL rules
 
 - Bid increments: +5 L below ₹1 cr, +10 L to ₹2 cr, +20 L to ₹5 cr, +25 L above.

@@ -4,6 +4,7 @@
 //   capped at what the team can afford while keeping money for its minimum squad.
 import { limit, maxAffordable, nextBid, overseasCount, canBid } from "../engine/rules.js";
 import { uniform } from "../engine/random.js";
+import { planMultiplier } from "./plan.js";
 
 export const PERSONALITIES = {
   showman:   { name: "The Showman",       style: "Loud, star-obsessed" },
@@ -14,6 +15,8 @@ export const PERSONALITIES = {
   oldfox:    { name: "The Old Fox",       style: "Quiet, cunning" },
 };
 const ORDER = Object.keys(PERSONALITIES);
+// Plays the human's team when they choose "Sim to the end": follows the plan, no personality.
+PERSONALITIES.autopilot = { name: "Autopilot (you)", style: "Follows your shopping list" };
 
 // Give the 9 AI teams personalities (each of the 6 used at least once).
 export function assignOwners(teams, humanTeamId, rng) {
@@ -39,6 +42,11 @@ export function needMultiplier(team, player, rules) {
   if (player.role === "allrounder" && has("allrounder") < 3) m *= 1.1;
   const belowMin = limit(team, rules, "squadMin") - squad.length;
   if (belowMin > 0 && belowMin >= slotsLeft - 1) m *= 1.2;   // must fill the squad
+  if (team.plan) {
+    // A team with a plan follows it instead of the generic role rules above.
+    m = planMultiplier(team, player);
+    if (belowMin > 0 && belowMin >= slotsLeft - 1) m = Math.max(m, 1.2);
+  }
   return m;
 }
 
