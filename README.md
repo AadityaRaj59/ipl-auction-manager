@@ -106,8 +106,14 @@ Two auction setups:
 - **Mega auction**: every franchise starts empty with the full ₹130 cr cap, a big pool, and a marquee set first.
 - **Mini auction**: franchises start from their real retained squads, purses and open slots (2027: ₹305 cr for 67 slots).
 
+Try the auction room locally (`npm run dev`) or the hosted demo build. It runs on the real 2027 retentions and purses, with a
+**provisional** pool of the 86 players franchises released in November. Their base prices are estimated until BCCI publishes
+the official list. `python ml/src/build_provisional_pool.py && python ml/src/predict_pool.py --year 2027 --provisional`
+rebuilds it.
+
 ```bash
 cd game && npm install
+npm run dev                    # auction room in the browser
 npm test                       # rules + state machine + full simulated auctions
 npm run sim -- mega 3          # headless mega auction with 10 AI owners
 npm run sim -- mini 5          # headless 2027 mini auction from the real retentions

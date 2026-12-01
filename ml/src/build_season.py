@@ -27,6 +27,12 @@ def main():
     rep = pd.read_csv(src / f"purse_reported_{YEAR}.csv").set_index("team")
     adj_p = src / f"purse_adjustments_{YEAR}.csv"
     adj = pd.read_csv(adj_p).set_index("team") if adj_p.exists() else pd.DataFrame()
+    # Role of each retained player from his latest auction row (used by the AI owners' squad needs).
+    from build_auctions import norm
+    hist = pd.read_csv(PROCESSED / "auctions.csv").sort_values("auction_year")
+    hist = hist[hist["role"].notna()]
+    role_of = dict(zip(hist["player"].map(norm), hist["role"]))
+    ret["role"] = ret["player"].map(lambda n: role_of.get(norm(n)))
     teams = []
     for team, sq in ret.groupby("team"):
         r = rep.loc[team]
@@ -45,7 +51,8 @@ def main():
             "team": team, "short": SHORT[team], "purse_cr": round(purse, 2),
             "slots_left": slots, "overseas_slots_left": os_slots,
             "min_to_sign": max(0, SQUAD_MIN - len(sq)),
-            "retained": [{"player": p.player, "nationality": p.nationality, "salary_lakh": p.salary_lakh}
+            "retained": [{"player": p.player, "nationality": p.nationality, "salary_lakh": p.salary_lakh,
+                          "role": p.role if isinstance(p.role, str) else None}
                          for p in sq.sort_values("salary_lakh", ascending=False).itertuples()],
             "notes": notes,
         })

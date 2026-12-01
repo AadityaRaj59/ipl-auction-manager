@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purse &amp; Power: Auction Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap">
+<link rel="stylesheet" href="./src/ui/style.css">
+</head>
+<body>
+<nav>
+  <span class="logo">Purse <span>&amp;</span> Power</span>
+  <span class="tag">Demo build · unofficial fan project</span>
+</nav>
+
+<main id="app">
+  <section id="pick" class="band">
+    <div class="wrap">
+      <div class="head">
+        <h1>Pick your franchise</h1>
+        <p class="caption">Real 2027 retentions and purses. You bid against 9 AI owners.</p>
+      </div>
+      <div class="modes" role="radiogroup" aria-label="Auction type">
+        <button class="mode on" data-mode="mini" role="radio" aria-checked="true"><b>Mini auction 2027</b><span>Real retained squads, real purses left, 86 released players</span></button>
+        <button class="mode" data-mode="mega" role="radio" aria-checked="false"><b>What-if mega auction</b><span>Everyone starts empty with ₹130 cr. Pool: every 2027 player</span></button>
+      </div>
+      <div id="teams" class="teams"></div>
+      <p class="note" id="loadNote">Loading players…</p>
+    </div>
+  </section>
+
+  <section id="room" class="band" hidden>
+    <div class="wrap roomGrid">
+      <div class="panel lotPanel">
+        <div class="lotTop"><span id="setName" class="caption small"></span><span id="lotCount" class="muted"></span></div>
+        <h2 id="pName"></h2>
+        <p id="pMeta" class="meta"></p>
+        <div class="scout">
+          <div><span class="lbl">Base (estimated)</span><b id="pBase"></b></div>
+          <div><span class="lbl">AI Scout fair value</span><b id="pFair"></b></div>
+          <div><span class="lbl">Confidence</span><b id="pConf"></b></div>
+        </div>
+        <ul id="pWhy" class="why"></ul>
+        <div class="bidBox">
+          <div><span class="lbl">Current bid</span><b id="curBid" class="big"></b><span id="leader" class="leader"></span></div>
+          <div class="timer"><i id="timerBar"></i></div>
+        </div>
+        <div class="controls">
+          <button id="bidBtn" class="btn hot"></button>
+          <button id="passBtn" class="btn">Pass</button>
+          <button id="simBtn" class="btn ghost">Sim to the end</button>
+        </div>
+        <p id="bidMsg" class="msg" aria-live="polite"></p>
+        <div id="stamp" class="stamp" aria-hidden="true"></div>
+      </div>
+      <aside class="side">
+        <div class="panel you">
+          <h3 id="youName"></h3>
+          <div class="youStats"><span><b id="youPurse"></b> purse left</span><span><b id="youSlots"></b> slots</span><span><b id="youOs"></b> overseas slots</span></div>
+          <ol id="youBuys" class="buys"></ol>
+        </div>
+        <div class="panel feedPanel">
+          <h3>Owners' chat</h3>
+          <ol id="feed" class="feed" aria-live="polite"></ol>
+        </div>
+      </aside>
+      <div class="panel purses"><h3>All purses</h3><div id="purses"></div></div>
+    </div>
+  </section>
+
+  <section id="results" class="band" hidden>
+    <div class="wrap">
+      <div class="head"><h1>Hammer down</h1><p class="caption" id="resNote"></p></div>
+      <div id="awards" class="awards"></div>
+      <div class="panel scroll"><table id="resTable"><thead><tr><th>Team</th><th>Owner</th><th>Bought</th><th>Squad</th><th>Spent</th><th>Left</th><th>Best buy</th></tr></thead><tbody></tbody></table></div>
+      <div class="controls"><button id="againBtn" class="btn hot">Play again</button></div>
+    </div>
+  </section>
+</main>
+
+<footer class="band foot">
+  <p>Demo of work in progress. Player values come from the ML model; the 2027 pool is <b>provisional</b> (released players, base prices estimated) until BCCI publishes the official list. Not affiliated with the IPL or BCCI. Team names as plain text only. All owners are fictional.</p>
+</footer>
+<script type="module" src="./src/ui/main.js"></script>
+</body>
+</html>

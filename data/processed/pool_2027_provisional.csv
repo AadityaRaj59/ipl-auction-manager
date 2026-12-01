@@ -1,0 +1,87 @@
+player,base_price_lakh,role,nationality,released_by,last_ipl_price_lakh,base_is_estimate
+Jacob Bethell,200,allrounder,Overseas,Royal Challengers Bengaluru,260.0,True
+Richard Gleeson,75,bowler,England,Royal Challengers Bengaluru,,True
+Mangesh Yadav,200,allrounder,India,Royal Challengers Bengaluru,520.0,True
+Satvik Deswal,30,allrounder,India,Royal Challengers Bengaluru,30.0,True
+Vihaan Malhotra,30,allrounder,India,Royal Challengers Bengaluru,30.0,True
+Swapnil Singh,50,allrounder,India,Royal Challengers Bengaluru,50.0,True
+Ishant Sharma,75,bowler,India,Gujarat Titans,75.0,True
+Luke Wood,75,bowler,Overseas,Gujarat Titans,75.0,True
+Kulwant Khejroliya,30,bowler,India,Gujarat Titans,30.0,True
+Shahrukh Khan,200,allrounder,India,Gujarat Titans,740.0,True
+Connor Esterhuizen,75,keeper,South Africa,Gujarat Titans,,True
+Akash Deep,100,bowler,India,Kolkata Knight Riders,100.0,True
+Blessing Muzarabani,75,bowler,Zimbabwe,Kolkata Knight Riders,,True
+Daksh Kamra,30,allrounder,India,Kolkata Knight Riders,30.0,True
+Luvinith Sisodia,30,keeper,India,Kolkata Knight Riders,,True
+Matheesha Pathirana,200,bowler,Overseas,Kolkata Knight Riders,1800.0,True
+Mustafizur Rahman,200,bowler,Overseas,Kolkata Knight Riders,920.0,True
+Navdeep Saini,200,bowler,India,Kolkata Knight Riders,260.0,True
+Rachin Ravindra,200,allrounder,Overseas,Kolkata Knight Riders,200.0,True
+Rahul Tripathi,75,batter,India,Kolkata Knight Riders,75.0,True
+Tejasvi Singh,200,keeper,India,Kolkata Knight Riders,300.0,True
+Umran Malik,75,bowler,India,Kolkata Knight Riders,75.0,True
+Travis Head,200,batter,Overseas,Sunrisers Hyderabad,680.0,True
+Kamindu Mendis,75,allrounder,Overseas,Sunrisers Hyderabad,75.0,True
+Jaydev Unadkat,100,bowler,India,Sunrisers Hyderabad,100.0,True
+Dishan Madushanka,75,bowler,Sri Lanka,Sunrisers Hyderabad,,True
+Onkar Tarmale,30,bowler,India,Sunrisers Hyderabad,30.0,True
+Amit Kumar,30,bowler,India,Sunrisers Hyderabad,30.0,True
+Shivam Mavi,75,bowler,India,Sunrisers Hyderabad,75.0,True
+Gerald Coetzee,200,bowler,Overseas,Sunrisers Hyderabad,240.0,True
+David Payne,75,bowler,England,Sunrisers Hyderabad,,True
+Shimron Hetmyer,200,batter,Overseas,Rajasthan Royals,850.0,True
+Adam Milne,200,bowler,Overseas,Rajasthan Royals,240.0,True
+Kwena Maphaka,150,bowler,Overseas,Rajasthan Royals,150.0,True
+Tushar Deshpande,200,bowler,India,Rajasthan Royals,650.0,True
+Kuldeep Sen,75,bowler,India,Rajasthan Royals,75.0,True
+Yudhvir Singh,30,allrounder,India,Rajasthan Royals,35.0,True
+Vignesh Puthur,30,bowler,India,Rajasthan Royals,30.0,True
+Ravi Singh,75,keeper,India,Rajasthan Royals,95.0,True
+Emanjot Chahal,30,allrounder,India,Rajasthan Royals,,True
+Nehal Wadhera,200,batter,India,Punjab Kings,420.0,True
+Lockie Ferguson,200,bowler,Overseas,Punjab Kings,200.0,True
+Mitchell Owen,75,allrounder,Australia,Punjab Kings,,True
+Pyla Avinash,30,batter,India,Punjab Kings,30.0,True
+Praveen Dubey,30,bowler,India,Punjab Kings,30.0,True
+Vishal Nishad,30,allrounder,India,Punjab Kings,30.0,True
+Avesh Khan,200,bowler,India,Lucknow Super Giants,975.0,True
+Matthew Breetzke,75,batter,Overseas,Lucknow Super Giants,75.0,True
+Anrich Nortje,200,bowler,Overseas,Lucknow Super Giants,200.0,True
+George Linde,75,allrounder,South Africa,Lucknow Super Giants,,True
+Wanindu Hasaranga,200,allrounder,Overseas,Lucknow Super Giants,200.0,True
+Naman Tiwari,100,bowler,India,Lucknow Super Giants,100.0,True
+Arshin Kulkarni,30,allrounder,India,Lucknow Super Giants,30.0,True
+Mitchell Starc,200,bowler,Overseas,Delhi Capitals,1175.0,True
+Nitish Rana,200,allrounder,India,Delhi Capitals,420.0,True
+Abishek Porel,30,keeper,India,Delhi Capitals,,True
+Pathum Nissanka,200,batter,Overseas,Delhi Capitals,400.0,True
+Ben Duckett,200,keeper,Overseas,Delhi Capitals,200.0,True
+Karun Nair,50,batter,India,Delhi Capitals,50.0,True
+Sahil Parakh,30,batter,India,Delhi Capitals,,True
+Dushmantha Chameera,75,bowler,Overseas,Delhi Capitals,75.0,True
+Rehan Ahmed,75,allrounder,England,Delhi Capitals,,True
+Ajay Mandal,30,allrounder,India,Delhi Capitals,30.0,True
+Trent Boult,200,bowler,Overseas,Mumbai Indians,1250.0,True
+Deepak Chahar,200,bowler,India,Mumbai Indians,925.0,True
+AM Ghazanfar,200,bowler,Afghanistan,Mumbai Indians,480.0,True
+Atharva Ankolekar,30,allrounder,India,Mumbai Indians,30.0,True
+Keshav Maharaj,75,bowler,South Africa,Mumbai Indians,,True
+Mohammed Izhar,30,bowler,India,Mumbai Indians,,True
+Danish Malewar,30,batter,India,Mumbai Indians,30.0,True
+Mayank Markande,30,bowler,India,Mumbai Indians,30.0,True
+Mayank Rawat,30,allrounder,India,Mumbai Indians,30.0,True
+Mahipal Lomror,150,allrounder,India,Mumbai Indians,170.0,True
+Robin Minz,50,batter,India,Mumbai Indians,65.0,True
+Ruchit Ahir,30,allrounder,India,Mumbai Indians,,True
+Krish Bhagat,30,allrounder,India,Mumbai Indians,,True
+Matthew Short,150,allrounder,Overseas,Chennai Super Kings,150.0,True
+Matt Henry,200,bowler,Overseas,Chennai Super Kings,200.0,True
+Spencer Johnson,200,bowler,Overseas,Chennai Super Kings,280.0,True
+Zak Foulkes,75,allrounder,Overseas,Chennai Super Kings,75.0,True
+Prashant Veer,200,allrounder,India,Chennai Super Kings,1420.0,True
+Aman Khan,30,allrounder,India,Chennai Super Kings,40.0,True
+Kuldip Yadav,30,bowler,India,Chennai Super Kings,20.0,True
+Akash Madhwal,100,bowler,India,Chennai Super Kings,120.0,True
+Dian Forrester,75,allrounder,South Africa,Chennai Super Kings,,True
+Macneil Noronha,30,allrounder,India,Chennai Super Kings,,True

@@ -91,11 +91,14 @@ def main():
     ap.add_argument("--year", type=int, default=2027)
     ap.add_argument("--pool", default=None)
     ap.add_argument("--dry-run", action="store_true", help="use the real auction of --year as the pool")
+    ap.add_argument("--provisional", action="store_true",
+                    help="pool = released players with estimated base prices (data/processed/pool_<year>_provisional.csv)")
     ap.add_argument("--budget", action="store_true",
                     help="experimental: scale premiums so the top-N total matches expected spend. "
                          "Off by default: it did not beat the raw model on the 2026 dry run.")
     a = ap.parse_args()
-    path = a.pool or PROCESSED / f"pool_{a.year}.csv"
+    path = a.pool or PROCESSED / (f"pool_{a.year}_provisional.csv" if a.provisional else f"pool_{a.year}.csv")
+    tag = "_provisional" if a.provisional else ""
 
     hist, pool = load_pool(a.year, path, a.dry_run)
     pm = pd.read_parquet(PROCESSED / "player_matches.parquet")
@@ -118,7 +121,7 @@ def main():
     cols = ["player", "player_id", "role", "overseas", "base_price_lakh", "pred_lakh", "confidence", "reasons"]
     if a.dry_run:
         cols += ["sold_price_lakh", "team"]
-    P[cols].to_csv(PROCESSED / f"predictions_{a.year}{'_dry_run' if a.dry_run else ''}.csv", index=False)
+    P[cols].to_csv(PROCESSED / f"predictions_{a.year}{'_dry_run' if a.dry_run else tag}.csv", index=False)
 
     lines = []
     if a.dry_run:
@@ -132,8 +135,14 @@ def main():
                   f"₹{m['mean_abs_error_cr']} cr, {m['within_30pct']:.0%} within ±30%, {m['within_2x']:.0%} within 2x "
                   f"(base price only: mean error ₹{nb['mean_abs_error_cr']} cr, {nb['within_2x']:.0%} within 2x).", ""]
     else:
-        lines += [f"# IPL {a.year} auction: predicted prices", "",
-                  f"Published {date.today():%d %B %Y}, before the auction on 16 December 2026. "
+        if a.provisional:
+            lines += [f"# PROVISIONAL: IPL {a.year} auction predictions for released players", "",
+                      "Not the official pool. These are the players franchises released in November. Base prices are "
+                      "**estimated** from each player's last IPL price, because players pick their own base price "
+                      "when they register. Replaced by the real predictions once BCCI publishes the auction list.", ""]
+        else:
+            lines += [f"# IPL {a.year} auction: predicted prices", ""]
+        lines += [f"Published {date.today():%d %B %Y}, before the auction on 16 December 2026. "
                   "Model: LightGBM trained on IPL auctions 2008 to 2026 (see the README for how it was tested). "
                   "Reasons are the biggest SHAP drivers. Confidence is low for players with little T20 data.", "",
                   "After the auction this file gets the actual prices and an honest look at the misses.", ""]
@@ -149,7 +158,7 @@ def main():
         lines.append(f"| {i} | {r.player} | {role} | {fmt(r.base_price_lakh)} | **{fmt(r.pred_lakh)}** | {act}"
                      f"{r.confidence} | {why} |")
     PREDICTIONS.mkdir(parents=True, exist_ok=True)
-    out_md = PREDICTIONS / (f"dry_run_{a.year}.md" if a.dry_run else f"{a.year}_auction.md")
+    out_md = PREDICTIONS / (f"dry_run_{a.year}.md" if a.dry_run else f"{a.year}_auction{tag}.md")
     out_md.write_text("\n".join(lines) + "\n")
 
     if not a.dry_run:
