@@ -1,0 +1,78 @@
+player,auction_year,team,base_price_lakh,sold_price_lakh,status,role,nationality,base_price_usd,sold_price_usd,auction_set,source_url,source_revid
+Cameron Green,2026,Kolkata Knight Riders,200,2520,sold,Batter,Australia,,,Set 1: capped batters (BA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Sarfaraz Khan,2026,Chennai Super Kings,75,75,sold,Batter,India,,,Set 1: capped batters (BA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+David Miller,2026,Delhi Capitals,200,200,sold,Batter,South Africa,,,Set 1: capped batters (BA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Prithvi Shaw,2026,Delhi Capitals,75,75,sold,Batter,India,,,Set 1: capped batters (BA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Wanindu Hasaranga,2026,Lucknow Super Giants,200,200,sold,All-rounder,Sri Lanka,,,Set 2: capped all-rounders (AL1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Venkatesh Iyer,2026,Royal Challengers Bengaluru,200,700,sold,All-rounder,India,,,Set 2: capped all-rounders (AL1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Liam Livingstone,2026,Sunrisers Hyderabad,200,1300,sold,All-rounder,England,,,Set 2: capped all-rounders (AL1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Rachin Ravindra,2026,Kolkata Knight Riders,200,200,sold,All-rounder,New Zealand,,,Set 2: capped all-rounders (AL1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Finn Allen,2026,Kolkata Knight Riders,200,200,sold,Wicketkeeper,New Zealand,,,Set 3: capped wicket-keepers (WK1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Quinton de Kock,2026,Mumbai Indians,100,100,sold,Wicketkeeper,South Africa,,,Set 3: capped wicket-keepers (WK1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Ben Duckett,2026,Delhi Capitals,200,200,sold,Wicketkeeper,England,,,Set 3: capped wicket-keepers (WK1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Akash Deep,2026,Kolkata Knight Riders,100,100,sold,Bowler,India,,,Set 4: capped fast bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Jacob Duffy,2026,Royal Challengers Bengaluru,200,200,sold,Bowler,New Zealand,,,Set 4: capped fast bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Matt Henry,2026,Chennai Super Kings,200,200,sold,Bowler,New Zealand,,,Set 4: capped fast bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Shivam Mavi,2026,Sunrisers Hyderabad,75,75,sold,Bowler,India,,,Set 4: capped fast bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Anrich Nortje,2026,Lucknow Super Giants,200,200,sold,Bowler,South Africa,,,Set 4: capped fast bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Matheesha Pathirana,2026,Kolkata Knight Riders,200,1800,sold,Bowler,Sri Lanka,,,Set 4: capped fast bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Ravi Bishnoi,2026,Rajasthan Royals,200,720,sold,Bowler,India,,,Set 5: capped spin bowlers (SP1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Rahul Chahar,2026,Chennai Super Kings,100,520,sold,Bowler,India,,,Set 5: capped spin bowlers (SP1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Akeal Hosein,2026,Chennai Super Kings,200,200,sold,Bowler,West Indies,,,Set 5: capped spin bowlers (SP1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Auqib Nabi,2026,Delhi Capitals,30,840,sold,All-rounder,India,,,Set 7: uncapped all-rounders (UAL1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Shivang Kumar,2026,Sunrisers Hyderabad,30,30,sold,All-rounder,India,,,Set 7: uncapped all-rounders (UAL1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Prashant Veer,2026,Chennai Super Kings,30,1420,sold,All-rounder,India,,,Set 7: uncapped all-rounders (UAL1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Mukul Choudhary,2026,Lucknow Super Giants,30,260,sold,Wicketkeeper,India,,,Set 8: uncapped wicket-keepers (UWK1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Kartik Sharma,2026,Chennai Super Kings,30,1420,sold,Wicketkeeper,India,,,Set 8: uncapped wicket-keepers (UWK1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Tejasvi Singh,2026,Kolkata Knight Riders,30,300,sold,Wicketkeeper,India,,,Set 8: uncapped wicket-keepers (UWK1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Sushant Mishra,2026,Rajasthan Royals,30,90,sold,Bowler,India,,,Set 9: uncapped fast bowlers (UFA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Ashok Sharma,2026,Gujarat Titans,30,90,sold,Bowler,India,,,Set 9: uncapped fast bowlers (UFA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Naman Tiwari,2026,Lucknow Super Giants,30,100,sold,Bowler,India,,,Set 9: uncapped fast bowlers (UFA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Kartik Tyagi,2026,Kolkata Knight Riders,30,30,sold,Bowler,India,,,Set 9: uncapped fast bowlers (UFA1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Yash Raj Punja,2026,Rajasthan Royals,30,30,sold,Bowler,India,,,Set 10: uncapped spin bowlers (USP1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Vignesh Puthur,2026,Rajasthan Royals,30,30,sold,Bowler,India,,,Set 10: uncapped spin bowlers (USP1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Prashant Solanki,2026,Kolkata Knight Riders,30,30,sold,Bowler,India,,,Set 10: uncapped spin bowlers (USP1),https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Pathum Nissanka,2026,Delhi Capitals,75,400,sold,Batter,Sri Lanka,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Rahul Tripathi,2026,Kolkata Knight Riders,75,75,sold,Batter,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Ben Dwarshuis,2026,Punjab Kings,100,440,sold,All-rounder,Australia,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Zak Foulkes,2026,Chennai Super Kings,75,75,sold,All-rounder,New Zealand,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Jason Holder,2026,Gujarat Titans,200,700,sold,All-rounder,West Indies,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Matthew Short,2026,Chennai Super Kings,150,150,sold,All-rounder,Australia,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Tom Banton,2026,Gujarat Titans,200,200,sold,Wicketkeeper,England,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Jordan Cox,2026,Royal Challengers Bengaluru,75,75,sold,Wicketkeeper,England,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Josh Inglis,2026,Lucknow Super Giants,200,860,sold,Wicketkeeper,Australia,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Tim Seifert,2026,Kolkata Knight Riders,150,150,sold,Wicketkeeper,New Zealand,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Kyle Jamieson,2026,Delhi Capitals,200,200,sold,Bowler,New Zealand,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Adam Milne,2026,Rajasthan Royals,200,240,sold,Bowler,New Zealand,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Lungi Ngidi,2026,Delhi Capitals,200,200,sold,Bowler,South Africa,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Mustafizur Rahman,2026,Kolkata Knight Riders,200,920,sold,Bowler,Bangladesh,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Kuldeep Sen,2026,Rajasthan Royals,75,75,sold,Bowler,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Danish Malewar,2026,Mumbai Indians,30,30,sold,Batter,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Aman Rao,2026,Rajasthan Royals,30,30,sold,Batter,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Akshat Raghuwanshi,2026,Lucknow Super Giants,30,220,sold,Batter,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Satvik Deswal,2026,Royal Challengers Bengaluru,30,30,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Aman Khan,2026,Chennai Super Kings,30,40,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Vicky Ostwal,2026,Royal Challengers Bengaluru,30,30,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Mayank Rawat,2026,Mumbai Indians,30,30,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Mangesh Yadav,2026,Royal Challengers Bengaluru,30,520,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Salil Arora,2026,Sunrisers Hyderabad,30,150,sold,Wicketkeeper,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Ravi Singh,2026,Rajasthan Royals,30,95,sold,Wicketkeeper,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Sakib Hussain,2026,Sunrisers Hyderabad,30,30,sold,Bowler,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Mohammad Izhar,2026,Mumbai Indians,30,30,sold,Bowler,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Onkar Tarmale,2026,Sunrisers Hyderabad,30,30,sold,Bowler,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Prithvi Raj,2026,Gujarat Titans,30,30,sold,Bowler,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Praveen Dubey,2026,Punjab Kings,30,30,sold,Bowler,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Cooper Connolly,2026,Punjab Kings,200,300,sold,All-rounder,Australia,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Luke Wood,2026,Gujarat Titans,75,75,sold,Bowler,England,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Sahil Parekh,2026,Delhi Capitals,30,30,sold,Batter,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Amit Kumar,2026,Sunrisers Hyderabad,30,30,sold,Bowler,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Vishal Nishad,2026,Punjab Kings,30,30,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Atharva Ankolekar,2026,Mumbai Indians,30,30,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Praful Hinge,2026,Sunrisers Hyderabad,30,30,sold,Bowler,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Krains Fuletra,2026,Sunrisers Hyderabad,30,30,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Vihaan Malhotra,2026,Royal Challengers Bengaluru,30,30,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Sarthak Ranjan,2026,Kolkata Knight Riders,30,30,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Brijesh Sharma,2026,Rajasthan Royals,30,30,sold,Bowler,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Kanishk Chouhan,2026,Royal Challengers Bengaluru,30,30,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Daksh Kamra,2026,Kolkata Knight Riders,30,30,sold,All-rounder,India,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482
+Jack Edwards,2026,Sunrisers Hyderabad,50,300,sold,All-rounder,Australia,,,Accelerated round,https://en.wikipedia.org/wiki/List_of_2026_Indian_Premier_League_personnel_changes,1387711482

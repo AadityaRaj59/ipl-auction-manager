@@ -1,0 +1,73 @@
+player,auction_year,team,base_price_lakh,sold_price_lakh,status,role,nationality,base_price_usd,sold_price_usd,auction_set,source_url,source_revid
+Harry Brook,2024,Delhi Capitals,200,400,sold,Batter,England,,,Set 1: Capped Batters (BA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Travis Head,2024,Sunrisers Hyderabad,200,680,sold,Batter,Australia,,,Set 1: Capped Batters (BA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Rovman Powell,2024,Rajasthan Royals,100,740,sold,Batter,West Indies,,,Set 1: Capped Batters (BA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Wanindu Hasaranga,2024,Sunrisers Hyderabad,150,150,sold,All-rounder,Sri Lanka,,,Set 2: Capped All-Rounders (AL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Rachin Ravindra,2024,Chennai Super Kings,50,180,sold,All-rounder,New Zealand,,,Set 2: Capped All-Rounders (AL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Shardul Thakur,2024,Chennai Super Kings,200,400,sold,All-rounder,India,,,Set 2: Capped All-Rounders (AL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Azmatullah Omarzai,2024,Gujarat Titans,50,50,sold,All-rounder,Afghanistan,,,Set 2: Capped All-Rounders (AL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Pat Cummins,2024,Sunrisers Hyderabad,200,2050,sold,All-rounder,Australia,,,Set 2: Capped All-Rounders (AL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Gerald Coetzee,2024,Mumbai Indians,200,500,sold,All-rounder,South Africa,,,Set 2: Capped All-Rounders (AL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Harshal Patel,2024,Punjab Kings,200,1175,sold,All-rounder,India,,,Set 2: Capped All-Rounders (AL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Daryl Mitchell,2024,Chennai Super Kings,100,1400,sold,All-rounder,New Zealand,,,Set 2: Capped All-Rounders (AL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Chris Woakes,2024,Punjab Kings,200,420,sold,All-rounder,England,,,Set 2: Capped All-Rounders (AL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Tristan Stubbs,2024,Delhi Capitals,50,50,sold,Wicketkeeper,South Africa,,,Set 3: Capped Wicket-Keepers (WK1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+K. S. Bharat,2024,Kolkata Knight Riders,50,50,sold,Wicketkeeper,India,,,Set 3: Capped Wicket-Keepers (WK1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Chetan Sakariya,2024,Kolkata Knight Riders,50,50,sold,Bowler,India,,,Set 4: Capped Fast Bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Alzarri Joseph,2024,Royal Challengers Bengaluru,100,1150,sold,Bowler,West Indies,,,Set 4: Capped Fast Bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Umesh Yadav,2024,Gujarat Titans,200,580,sold,Bowler,India,,,Set 4: Capped Fast Bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Shivam Mavi,2024,Lucknow Super Giants,50,640,sold,Bowler,India,,,Set 4: Capped Fast Bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Mitchell Starc,2024,Kolkata Knight Riders,200,2475,sold,Bowler,Australia,,,Set 4: Capped Fast Bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Jaydev Unadkat,2024,Sunrisers Hyderabad,50,160,sold,Bowler,India,,,Set 4: Capped Fast Bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Dilshan Madushanka,2024,Mumbai Indians,50,460,sold,Bowler,Sri Lanka,,,Set 4: Capped Fast Bowlers (FA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Shubham Dubey,2024,Rajasthan Royals,20,580,sold,Batter,India,,,Set 6: Uncapped Batters (UBA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Sameer Rizvi,2024,Chennai Super Kings,20,840,sold,Batter,India,,,Set 6: Uncapped Batters (UBA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Angkrish Raghuvanshi,2024,Kolkata Knight Riders,20,20,sold,Batter,India,,,Set 6: Uncapped Batters (UBA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Arshin Kulkarni,2024,Lucknow Super Giants,20,20,sold,All-rounder,India,,,Set 7: Uncapped All-Ronders (UAL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Shahrukh Khan,2024,Gujarat Titans,20,740,sold,All-rounder,India,,,Set 7: Uncapped All-Ronders (UAL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Ramandeep Singh,2024,Kolkata Knight Riders,20,20,sold,All-rounder,India,,,Set 7: Uncapped All-Ronders (UAL1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Tom Kohler-Cadmore,2024,Rajasthan Royals,40,40,sold,Wicketkeeper,England,,,Set 8: Uncapped Wicket-Keepers (UWK1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Ricky Bhui,2024,Delhi Capitals,20,20,sold,Wicketkeeper,India,,,Set 8: Uncapped Wicket-Keepers (UWK1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Kumar Kushagra,2024,Delhi Capitals,20,720,sold,Wicketkeeper,India,,,Set 8: Uncapped Wicket-Keepers (UWK1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Yash Dayal,2024,Royal Challengers Bengaluru,20,500,sold,Bowler,India,,,Set 9: Uncapped Fast Bowlers (UFA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Sushant Mishra,2024,Gujarat Titans,20,220,sold,Bowler,India,,,Set 9: Uncapped Fast Bowlers (UFA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Kartik Tyagi,2024,Gujarat Titans,20,500,sold,Bowler,India,,,Set 9: Uncapped Fast Bowlers (UFA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Rasikh Dar,2024,Delhi Capitals,20,20,sold,Bowler,India,,,Set 9: Uncapped Fast Bowlers (UFA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Akash Singh,2024,Sunrisers Hyderabad,20,20,sold,Bowler,India,,,Set 9: Uncapped Fast Bowlers (UFA1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Manav Suthar,2024,Gujarat Titans,20,20,sold,Bowler,India,,,Set 10: Uncapped Spinners (USP1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Manimaran Siddharth,2024,Lucknow Super Giants,20,240,sold,Bowler,India,,,Set 10: Uncapped Spinners (USP1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Shreyas Gopal,2024,Mumbai Indians,20,20,sold,Bowler,India,,,Set 10: Uncapped Spinners (USP1),https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Sherfane Rutherford,2024,Kolkata Knight Riders,150,150,sold,Batter,West Indies,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Ashton Turner,2024,Lucknow Super Giants,100,100,sold,Batter,Australia,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Tom Curran,2024,Royal Challengers Bengaluru,150,150,sold,All-rounder,England,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+David Willey,2024,Lucknow Super Giants,200,200,sold,All-rounder,England,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Spencer Johnson,2024,Gujarat Titans,50,1000,sold,Bowler,Australia,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Mustafizur Rahman,2024,Chennai Super Kings,200,200,sold,Bowler,Bangladesh,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Jhye Richardson,2024,Delhi Capitals,150,500,sold,Bowler,Australia,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Nuwan Thushara,2024,Mumbai Indians,50,480,sold,Bowler,Sri Lanka,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Naman Dhir,2024,Mumbai Indians,20,20,sold,All-rounder,India,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Anshul Kamboj,2024,Mumbai Indians,20,20,sold,All-rounder,India,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Sumit Kumar,2024,Delhi Capitals,20,100,sold,All-rounder,India,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Ashutosh Sharma,2024,Punjab Kings,20,20,sold,All-rounder,India,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Vishwanath Singh,2024,Punjab Kings,20,20,sold,All-rounder,India,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Shashank Singh,2024,Punjab Kings,20,20,sold,All-rounder,India,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Tanay Thyagarajan,2024,Punjab Kings,20,20,sold,All-rounder,India,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Robin Minz,2024,Gujarat Titans,20,360,sold,Wicketkeeper,India,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Prince Choudary,2024,Punjab Kings,20,20,sold,Bowler,India,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Jhathavedh Subramanyan,2024,Sunrisers Hyderabad,20,20,sold,Bowler,India,,,Accelerated Round 1,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Manish Pandey,2024,Kolkata Knight Riders,50,50,sold,Batter,India,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Rilee Rossouw,2024,Punjab Kings,200,800,sold,Batter,South Africa,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Lockie Ferguson,2024,Royal Challengers Bengaluru,200,200,sold,Bowler,New Zealand,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Mujeeb Ur Rahman,2024,Kolkata Knight Riders,200,200,sold,Bowler,Afghanistan,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Arshad Khan,2024,Lucknow Super Giants,20,20,sold,All-rounder,India,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Mohammad Nabi,2024,Mumbai Indians,150,150,sold,All-rounder,Afghanistan,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Shai Hope,2024,Delhi Capitals,75,75,sold,Wicketkeeper,West Indies,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Gus Atkinson,2024,Kolkata Knight Riders,100,100,sold,Bowler,England,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Swastik Chhikara,2024,Delhi Capitals,20,20,sold,Batter,India,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Abid Mushtaq,2024,Rajasthan Royals,20,20,sold,All-rounder,India,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Shivalik Sharma,2024,Mumbai Indians,20,20,sold,All-rounder,India,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Swapnil Singh,2024,Royal Challengers Bengaluru,20,20,sold,All-rounder,India,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Avanish Rao Aravelly,2024,Chennai Super Kings,20,20,sold,Wicketkeeper,India,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Nandre Burger,2024,Rajasthan Royals,50,50,sold,Bowler,South Africa,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Sakib Hussain,2024,Kolkata Knight Riders,20,20,sold,Bowler,India,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980
+Saurav Chauhan,2024,Royal Challengers Bengaluru,20,20,sold,Batter,India,,,Accelerated Round 2,https://en.wikipedia.org/wiki/List_of_2024_Indian_Premier_League_personnel_changes,1376892980

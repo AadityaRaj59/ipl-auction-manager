@@ -16,12 +16,15 @@ import pandas as pd
 
 from common import CRICSHEET_RAW, PROCESSED, phase_of
 
+# Cricsheet renamed the men's T20I zip to t20s_male_json.zip; keep the short code downstream.
+COMP_ALIASES = {"t20s_male": "t20s"}
 NON_BOWLER_WICKETS = {"run out", "retired hurt", "retired out", "obstructing the field", "retired not out"}
 
 
 def iter_matches():
     for zpath in sorted(CRICSHEET_RAW.glob("*_json.zip")):
-        comp = zpath.name.replace("_json.zip", "").replace("_male", "")
+        comp = zpath.name.replace("_json.zip", "")
+        comp = COMP_ALIASES.get(comp, comp)
         with zipfile.ZipFile(zpath) as z:
             for name in z.namelist():
                 if not name.endswith(".json"):
@@ -158,7 +161,17 @@ def players_table(d, pm):
                                                    ipl_debut=("date", "min"))
     t20i = pm[pm["competition"] == "t20s"].groupby("player_id").agg(t20i_debut=("date", "min"),
                                                                    t20i_matches=("match_id", "nunique"))
-    p = names.set_index("player_id").join([span, ipl, t20i]).reset_index()
+    # Country inferred from Cricsheet: the side a player most often appeared for in T20Is, and
+    # whether they played India's domestic T20 (Syed Mushtaq Ali). Used to fill missing nationality.
+    side = pd.concat([
+        d[["competition", "batter_id", "batting_team"]].set_axis(["competition", "player_id", "team"], axis=1),
+        d[["competition", "bowler_id", "bowling_team"]].set_axis(["competition", "player_id", "team"], axis=1),
+    ])
+    t20i_team = (side[side["competition"] == "t20s"].groupby("player_id")["team"]
+                 .agg(lambda s: s.value_counts().index[0]).rename("t20i_team"))
+    sma = side[side["competition"] == "sma"].groupby("player_id").size().gt(0).rename("played_sma")
+    p = names.set_index("player_id").join([span, ipl, t20i, t20i_team, sma]).reset_index()
+    p["played_sma"] = p["played_sma"].fillna(False).astype(bool)
     if people is not None:
         p = p.merge(people.rename(columns={"identifier": "player_id", "name": "register_name"}),
                     on="player_id", how="left")

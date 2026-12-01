@@ -12,12 +12,49 @@ The real auction is on **16 December 2026**. Before then, this repo will publish
 
 | Brain | Job | Status |
 |---|---|---|
-| 1. Valuation | Fair price for every player (LightGBM + SHAP reasons) | 🔨 building |
+| 1. Valuation | Fair price for every player (LightGBM + SHAP reasons) | ✅ first pass, see results below |
 | 2. AI bidders | When each AI owner raises, passes or bluffs | planned |
 | 3. Squad strength + season sim | Dominance score and title chances | planned |
 | 4. Owner dialogue | What the AI owners say in the chat feed | planned |
 
 All models are trained offline on a laptop or free notebooks and shipped to the game as small JSON files. No servers, no paid APIs, no API keys.
+
+## Brain 1 results: the valuation model (first pass, 1 Dec 2026)
+
+The model was trained on 1,317 players sold in IPL auctions from 2008 to 2023. It was then tested, without peeking, on all 330 players sold in the 2024, 2025 and 2026 auctions. Every stat comes from matches played *before* the auction date, so the model never sees the future.
+
+**All test players** (error in ₹ crore)
+
+| Model | Median error | Mean error | Within ±30% | Within 2x |
+|---|---|---|---|---|
+| Naive: sells at base price | 0.00 | 2.37 | 55% | 59% |
+| Baseline: linear regression | 0.65 | 2.14 | 15% | 61% |
+| LightGBM | 0.42 | 2.03 | 47% | 66% |
+
+**Players who went above base price** (49% of the test set, the ones with a real bidding war)
+
+| Model | Median error | Mean error | Within ±30% | Within 2x |
+|---|---|---|---|---|
+| Naive: sells at base price | 3.17 | 4.83 | 7% | 17% |
+| Baseline: linear regression | 2.19 | 3.74 | 25% | 48% |
+| LightGBM | 2.38 | 3.74 | 23% | 41% |
+
+![Predicted vs actual](docs/images/pred_vs_actual.png)
+
+**Takeaways**
+
+- About half of all players sell at their base price, so "predict the base price" is unbeatable on the median. That is why the mean error and the "within 2x" share matter more here.
+- LightGBM has the lowest mean error and gets the most players within 2x. On the contested lots it is level with the linear baseline, so there is real work left.
+- The biggest misses are the bidding wars for stars: Starc 2024 (₹24.75 cr actual vs ₹2.8 cr predicted), Pant and Shreyas Iyer 2025, Cummins 2024 and Green 2026. Stats alone cannot see a franchise that needs a captain, or a purse that is still mostly unspent.
+- Every prediction comes with SHAP reasons for the AI Scout tip. For example, Cameron Green 2026: *base price ₹2.00 cr; recent IPL matches (13) +30%; IPL strike rate (154) +19%; recent powerplay strike rate (155) +12%*.
+
+**Known limits**
+
+- Unsold players are missing for most years, so the model only learns what sold players cost.
+- The 2009, 2010 and 2012 lists are partial. The 2008 to 2012 prices were converted from US dollars at approximate rates.
+- The purse per team (`PURSE_CR` in `ml/src/features.py`) is approximate.
+
+Full metrics: [`ml/models/metrics.json`](ml/models/metrics.json). Per-player test predictions with reasons: [`data/processed/test_predictions.csv`](data/processed/test_predictions.csv).
 
 ## Repo layout
 
@@ -45,7 +82,7 @@ Auction history CSVs go in `data/raw/auctions/` (sources listed in `data/raw/auc
 ## Data credits
 
 - Ball-by-ball data from [Cricsheet](https://cricsheet.org), released under the [Open Data Commons Attribution License](https://cricsheet.org/register/). Thank you, Stephen Rushe.
-- Auction history from public datasets credited in `data/raw/auctions/SOURCES.md`.
+- Auction history for 2008 to 2012, 2024 and 2026 from English Wikipedia (CC BY-SA 4.0); the other years from a public GitHub dataset. Every source is listed in [`data/raw/auctions/SOURCES.md`](data/raw/auctions/SOURCES.md).
 
 ## Disclaimer
 

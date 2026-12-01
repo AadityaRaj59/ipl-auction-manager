@@ -1,2 +1,2 @@
-player,auction_year,column,value,note
-Kartik Tyagi,2024,sold_price_lakh,60,"Wikipedia table shows 500 lakh; widely reported as 60 lakh to Gujarat Titans, and 60 makes the season total match the reported 230.45 cr"
+auction_year,player,field,value,note
+2024,Kartik Tyagi,sold_price_lakh,60,"Wikipedia rev 1376892980 lists 500 lakh; widely reported price is 60 lakh, and 500 makes the file total 4.4 cr above the reported 230.45 cr"

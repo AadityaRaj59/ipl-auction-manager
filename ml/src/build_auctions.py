@@ -2,6 +2,7 @@
 
 Inputs:  data/raw/auctions/*.csv  (any mix of sources; see SOURCES.md there)
          data/processed/players.csv, data/raw/cricsheet/{people,names}.csv
+         data/processed/price_corrections.csv (documented fixes to source prices; raw files stay untouched)
          data/processed/name_map.csv (manual fixes: auction_name, player_id; player_id=NONE
                                       marks a player with no T20 data on purpose)
 Outputs: data/processed/auctions.csv          player x auction year, prices in LAKH
@@ -22,16 +23,21 @@ TEAM_ALIASES = {
     "delhi daredevils": "Delhi Capitals", "kings xi punjab": "Punjab Kings",
     "royal challengers bangalore": "Royal Challengers Bengaluru",
     "rising pune supergiants": "Rising Pune Supergiant",
-    "csk": "Chennai Super Kings", "mi": "Mumbai Indians", "rcb": "Royal Challengers Bengaluru",
-    "kkr": "Kolkata Knight Riders", "srh": "Sunrisers Hyderabad", "rr": "Rajasthan Royals",
-    "dc": "Delhi Capitals", "pbks": "Punjab Kings", "kxip": "Punjab Kings", "gt": "Gujarat Titans",
-    "lsg": "Lucknow Super Giants", "dd": "Delhi Capitals",
+    # auction_unified.csv uses abbreviations for 2025
+    "csk": "Chennai Super Kings", "dc": "Delhi Capitals", "gt": "Gujarat Titans",
+    "kkr": "Kolkata Knight Riders", "lsg": "Lucknow Super Giants", "mi": "Mumbai Indians",
+    "pbks": "Punjab Kings", "rcb": "Royal Challengers Bengaluru", "rr": "Rajasthan Royals",
+    "srh": "Sunrisers Hyderabad",
 }
-# 2008-2012 auctions were priced in US dollars. Approximate INR per USD around each auction
-# date (RBI reference rates, rounded). Prices are converted to lakh with these.
+
+# 2008-2012 auctions were conducted in US dollars. Approximate INR per USD around each
+# auction date (rounded RBI reference rate), used to convert USD prices to lakh:
+#   lakh = usd * rate / 100_000. Approximate by design: +-5% does not change the model.
 USD_INR = {2008: 40, 2009: 48, 2010: 46, 2011: 45, 2012: 50}
-# Preferred source when two files cover the same player-year (higher wins).
-SOURCE_PRIORITY = {"wikipedia": 2, "unified": 1}
+
+# When two sources cover the same player-year, the higher priority wins.
+# Wikipedia files have a stated licence and revision ids, so they beat auction_unified.csv.
+SOURCE_PRIORITY = {"wikipedia": 2, "default": 1}
 
 
 def norm(s):
@@ -66,15 +72,20 @@ def load_one(path):
         lk = pick(c, f"{kind}_price_lakh", f"{kind} price (lakh)")
         cr = pick(c, f"{kind}_price_cr", f"{kind}_price_crore", f"{kind} price (cr)")
         usd = pick(c, f"{kind}_price_usd")
-        v = pd.Series(np.nan, index=df.index)
         if lk:
-            v = to_lakh(df[lk], "lakh")
-        if cr:
-            v = v.fillna(to_lakh(df[cr], "cr"))
-        if usd:
+            out[f"{kind}_price_lakh"] = to_lakh(df[lk], "lakh")
+        elif cr:
+            out[f"{kind}_price_lakh"] = to_lakh(df[cr], "cr")
+        else:
+            out[f"{kind}_price_lakh"] = np.nan
+        if usd:  # fill blanks from USD prices (2008-2012) at that year's rate
             rate = out["auction_year"].map(USD_INR)
-            v = v.fillna(to_lakh(df[usd], "lakh") * rate / 1e5)
-        out[f"{kind}_price_lakh"] = v
+            from_usd = to_lakh(df[usd], "lakh") * rate / 1e5
+            out[f"{kind}_price_lakh"] = out[f"{kind}_price_lakh"].fillna(from_usd)
+            missing_rate = from_usd.isna() & df[usd].notna() & out["auction_year"].notna()
+            if missing_rate.any():
+                raise SystemExit(f"{path.name}: USD prices for years without a USD_INR rate: "
+                                 f"{sorted(out.loc[missing_rate, 'auction_year'].unique())}")
     st = pick(c, "status", "sold/unsold")
     out["status"] = df[st].astype(str).str.lower().str.strip() if st else np.where(out["sold_price_lakh"] > 0, "sold", "unsold")
     role = pick(c, "role", "type", "player_role", "specialism")
@@ -82,11 +93,27 @@ def load_one(path):
     nat = pick(c, "nationality", "player_origin", "country", "origin")
     out["nationality"] = df[nat] if nat else np.nan
     out["source"] = path.name
-    out["priority"] = next((v for k, v in SOURCE_PRIORITY.items() if k in path.name), 0)
-    # Retained players (no base price, no auction) are not auction buys: drop them.
-    if "unified" in path.name:
-        out = out[~(out["base_price_lakh"].isna() & (out["auction_year"] == 2025))]
+    if path.name == "auction_unified.csv":
+        # 2025 rows mix in pre-auction retentions, which have no base price. Not auction sales.
+        retained = out["auction_year"].eq(2025) & out["base_price_lakh"].isna()
+        out = out[~retained]
+    out["priority"] = SOURCE_PRIORITY["wikipedia" if "wikipedia" in path.name else "default"]
     return out
+
+
+def apply_corrections(a):
+    """Apply data/processed/price_corrections.csv (auction_year, player, field, value, note)."""
+    p = PROCESSED / "price_corrections.csv"
+    if not p.exists():
+        return a
+    fixes = pd.read_csv(p)
+    for r in fixes.itertuples():
+        hit = a["auction_year"].eq(r.auction_year) & a["key"].eq(norm(r.player))
+        if hit.sum() != 1:
+            raise SystemExit(f"price correction matched {hit.sum()} rows: {r.auction_year} {r.player}")
+        a.loc[hit, r.field] = r.value
+        print(f"corrected {r.auction_year} {r.player}: {r.field} = {r.value} ({r.note})")
+    return a
 
 
 ROLE_MAP = {"bat": "batter", "wicket": "keeper", "wk": "keeper", "keeper": "keeper",
@@ -122,20 +149,17 @@ def load_auctions():
     a["overseas"] = a["nationality"].map(clean_overseas)
     a["team"] = a["team"].map(lambda t: TEAM_ALIASES.get(str(t).lower().strip(), t))
     a["key"] = a["player"].map(norm)
-    # If two sources cover the same player-year, keep the more complete row (later file wins ties).
+    # If two sources cover the same player-year: higher-priority source wins (Wikipedia), then the
+    # more complete row, then the later file. Fill the winner's blank role/nationality from the loser.
     a["completeness"] = a[["base_price_lakh", "role", "overseas"]].notna().sum(axis=1) + a["status"].eq("sold")
-    a = (a.reset_index().sort_values(["priority", "completeness", "index"])
-           .drop_duplicates(["key", "auction_year"], keep="last").drop(columns=["index", "completeness", "priority"]))
-    # Fill role / nationality gaps from the same player's other auction rows.
+    a = a.reset_index().sort_values(["priority", "completeness", "index"])
     for col in ("role", "overseas"):
-        a[col] = a[col].fillna(a.groupby("key")[col].transform(lambda s: s.dropna().iloc[-1] if s.notna().any() else np.nan))
-    # Documented corrections to source errors (data/processed/price_corrections.csv).
-    cp = PROCESSED / "price_corrections.csv"
-    if cp.exists():
-        for r in pd.read_csv(cp).itertuples():
-            m = (a["key"] == norm(r.player)) & (a["auction_year"] == r.auction_year)
-            a.loc[m, r.column] = r.value
-            print(f"correction: {r.player} {r.auction_year} {r.column} -> {r.value} ({r.note})")
+        a[col] = a.groupby(["key", "auction_year"])[col].transform(lambda s: s.bfill().ffill())
+    a = a.drop_duplicates(["key", "auction_year"], keep="last").drop(columns=["index", "completeness", "priority"])
+    # Still-missing role: borrow the same player's role from his nearest other auction year.
+    a = a.sort_values(["key", "auction_year"])
+    a["role"] = a.groupby("key")["role"].transform(lambda s: s.ffill().bfill())
+    a = apply_corrections(a)
     return a.sort_values(["auction_year", "player"]).reset_index(drop=True)
 
 
@@ -217,6 +241,15 @@ def match_names(a):
     else:
         pd.DataFrame(columns=["auction_name", "player_id", "note"]).to_csv(mp, index=False)
     a["cricsheet_name"] = a["player_id"].map(players["name"])
+    # Fill missing nationality (2009-2012, 2023, 2025 sources) from Cricsheet: India T20I player or
+    # Syed Mushtaq Ali player -> Indian; T20Is for another country -> overseas; otherwise unknown.
+    if "t20i_team" in players:
+        team = a["player_id"].map(players["t20i_team"])
+        sma = a["player_id"].map(players["played_sma"]).fillna(False).astype(bool)
+        inferred = np.where(team.eq("India") | (team.isna() & sma), 0.0,
+                            np.where(team.notna(), 1.0, np.nan))
+        a["overseas_inferred"] = a["overseas"].isna() & ~np.isnan(inferred)
+        a["overseas"] = a["overseas"].fillna(pd.Series(inferred, index=a.index))
     return a
 
 
@@ -224,7 +257,8 @@ def main():
     a = load_auctions()
     a = match_names(a)
     cols = ["auction_year", "player", "player_id", "cricsheet_name", "match_method", "match_score",
-            "team", "status", "base_price_lakh", "sold_price_lakh", "role", "overseas", "source"]
+            "team", "status", "base_price_lakh", "sold_price_lakh", "role", "overseas", "overseas_inferred",
+            "source"]
     a[cols].to_csv(PROCESSED / "auctions.csv", index=False)
     un = a[a["match_method"] == "unmatched"]
     un[["auction_year", "player", "status", "sold_price_lakh", "role", "overseas"]].to_csv(
