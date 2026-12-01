@@ -13,7 +13,7 @@ The real auction is on **16 December 2026**. Before then, this repo will publish
 | Brain | Job | Status |
 |---|---|---|
 | 1. Valuation | Fair price for every player (LightGBM + SHAP reasons) | ✅ first pass, see results below |
-| 2. AI bidders | When each AI owner raises, passes or bluffs | planned |
+| 2. AI bidders | When each AI owner raises, passes or bluffs | 🔨 Level 1 rule-based owners working in simulation |
 | 3. Squad strength + season sim | Dominance score and title chances | planned |
 | 4. Owner dialogue | What the AI owners say in the chat feed | planned |
 
@@ -62,7 +62,7 @@ Full metrics: [`ml/models/metrics.json`](ml/models/metrics.json). Per-player tes
 data/raw/          Cricsheet + auction downloads (not committed)
 data/processed/    cleaned tables (small ones committed)
 ml/src/            data pipeline and models
-game/              the browser game (coming in Phase 2)
+game/              the browser game: rules engine + AI owners (screens coming next)
 predictions/       2027 auction predictions, then predicted vs actual
 docs/images/       charts and diagrams
 ```
@@ -95,6 +95,34 @@ against what teams can actually spend. An experimental `--budget` flag rescales 
 default because it did not beat the plain model in the 2026 dry run.
 
 Auction history CSVs go in `data/raw/auctions/` (sources listed in `data/raw/auctions/SOURCES.md`).
+
+## The game engine (Phase 2, in progress)
+
+The auction runs as a small state machine with no screen code, so every rule is unit-tested:
+`SETUP → PLAYER_UP → BIDDING → SOLD / UNSOLD → … → ACCELERATED → RESULTS`.
+
+Two auction setups:
+
+- **Mega auction**: every franchise starts empty with the full ₹130 cr cap, a big pool, and a marquee set first.
+- **Mini auction**: franchises start from their real retained squads, purses and open slots (2027: ₹305 cr for 67 slots).
+
+```bash
+cd game && npm install
+npm test                       # rules + state machine + full simulated auctions
+npm run sim -- mega 3          # headless mega auction with 10 AI owners
+npm run sim -- mini 5          # headless 2027 mini auction from the real retentions
+```
+
+The AI owners are fictional characters (the Showman, the Moneyball Nerd, the Grudge-holder, the Panicker, the Youth Scout and
+the Old Fox). Each sets a walk-away price: `fair value × role need × personality × money pressure × random(0.9–1.1)`,
+capped so the team can still afford its minimum squad. Until the real pool is in, simulations use made-up sample players.
+
+### What is simplified from the real IPL rules
+
+- Bid increments: +5 L below ₹1 cr, +10 L to ₹2 cr, +20 L to ₹5 cr, +25 L above.
+- No Right to Match cards, no Impact Player rule, no separate uncapped-player price bands.
+- A team must always keep ₹30 L for each slot it still needs to reach 18 players.
+- Unsold players come back once in a faster accelerated round.
 
 ## Data credits
 
