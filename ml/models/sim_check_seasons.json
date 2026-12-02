@@ -1,0 +1,1398 @@
+[
+ {
+  "season": 2025,
+  "teams": {
+   "Chennai Super Kings": [
+    {
+     "name": "KK Ahmed",
+     "bat": 40,
+     "bowl": 47,
+     "overseas": false
+    },
+    {
+     "name": "S Dube",
+     "bat": 75,
+     "bowl": 29,
+     "overseas": false
+    },
+    {
+     "name": "RA Jadeja",
+     "bat": 59,
+     "bowl": 31,
+     "overseas": false
+    },
+    {
+     "name": "Noor Ahmad",
+     "bat": 17,
+     "bowl": 73,
+     "overseas": false
+    },
+    {
+     "name": "MS Dhoni",
+     "bat": 75,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "M Pathirana",
+     "bat": 40,
+     "bowl": 72,
+     "overseas": true
+    },
+    {
+     "name": "R Ashwin",
+     "bat": 37,
+     "bowl": 32,
+     "overseas": false
+    },
+    {
+     "name": "A Kamboj",
+     "bat": 40,
+     "bowl": 29,
+     "overseas": false
+    },
+    {
+     "name": "R Ravindra",
+     "bat": 52,
+     "bowl": 59,
+     "overseas": true
+    },
+    {
+     "name": "A Mhatre",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "DP Conway",
+     "bat": 71,
+     "bowl": 35,
+     "overseas": true
+    }
+   ],
+   "Delhi Capitals": [
+    {
+     "name": "Kuldeep Yadav",
+     "bat": 15,
+     "bowl": 65,
+     "overseas": false
+    },
+    {
+     "name": "V Nigam",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "AR Patel",
+     "bat": 58,
+     "bowl": 49,
+     "overseas": false
+    },
+    {
+     "name": "T Stubbs",
+     "bat": 77,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "Abishek Porel",
+     "bat": 65,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "KL Rahul",
+     "bat": 67,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Mukesh Kumar",
+     "bat": 40,
+     "bowl": 44,
+     "overseas": false
+    },
+    {
+     "name": "MA Starc",
+     "bat": 40,
+     "bowl": 37,
+     "overseas": true
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "bat": 64,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "F du Plessis",
+     "bat": 80,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "KK Nair",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    }
+   ],
+   "Gujarat Titans": [
+    {
+     "name": "Mohammed Siraj",
+     "bat": 23,
+     "bowl": 45,
+     "overseas": false
+    },
+    {
+     "name": "M Prasidh Krishna",
+     "bat": 40,
+     "bowl": 48,
+     "overseas": false
+    },
+    {
+     "name": "B Sai Sudharsan",
+     "bat": 86,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Rashid Khan",
+     "bat": 57,
+     "bowl": 75,
+     "overseas": true
+    },
+    {
+     "name": "R Sai Kishore",
+     "bat": 40,
+     "bowl": 57,
+     "overseas": false
+    },
+    {
+     "name": "Shubman Gill",
+     "bat": 84,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "JC Buttler",
+     "bat": 81,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "SE Rutherford",
+     "bat": 53,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "R Tewatia",
+     "bat": 57,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "M Shahrukh Khan",
+     "bat": 55,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Arshad Khan",
+     "bat": 45,
+     "bowl": 1,
+     "overseas": false
+    }
+   ],
+   "Kolkata Knight Riders": [
+    {
+     "name": "CV Varun",
+     "bat": 40,
+     "bowl": 66,
+     "overseas": false
+    },
+    {
+     "name": "Harshit Rana",
+     "bat": 40,
+     "bowl": 49,
+     "overseas": false
+    },
+    {
+     "name": "AM Rahane",
+     "bat": 64,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "VG Arora",
+     "bat": 40,
+     "bowl": 41,
+     "overseas": false
+    },
+    {
+     "name": "SP Narine",
+     "bat": 56,
+     "bowl": 73,
+     "overseas": true
+    },
+    {
+     "name": "AD Russell",
+     "bat": 85,
+     "bowl": 31,
+     "overseas": true
+    },
+    {
+     "name": "RK Singh",
+     "bat": 81,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "A Raghuvanshi",
+     "bat": 56,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Q de Kock",
+     "bat": 67,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "Ramandeep Singh",
+     "bat": 72,
+     "bowl": 29,
+     "overseas": false
+    },
+    {
+     "name": "VR Iyer",
+     "bat": 68,
+     "bowl": 24,
+     "overseas": false
+    }
+   ],
+   "Lucknow Super Giants": [
+    {
+     "name": "N Pooran",
+     "bat": 83,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "MR Marsh",
+     "bat": 62,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "DS Rathi",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "RR Pant",
+     "bat": 67,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Avesh Khan",
+     "bat": 40,
+     "bowl": 46,
+     "overseas": false
+    },
+    {
+     "name": "AK Markram",
+     "bat": 56,
+     "bowl": 21,
+     "overseas": true
+    },
+    {
+     "name": "A Badoni",
+     "bat": 56,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Abdul Samad",
+     "bat": 57,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "bat": 14,
+     "bowl": 63,
+     "overseas": false
+    },
+    {
+     "name": "DA Miller",
+     "bat": 64,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "SN Thakur",
+     "bat": 42,
+     "bowl": 19,
+     "overseas": false
+    }
+   ],
+   "Mumbai Indians": [
+    {
+     "name": "SA Yadav",
+     "bat": 92,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "TA Boult",
+     "bat": 33,
+     "bowl": 65,
+     "overseas": true
+    },
+    {
+     "name": "RG Sharma",
+     "bat": 60,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "HH Pandya",
+     "bat": 61,
+     "bowl": 34,
+     "overseas": false
+    },
+    {
+     "name": "RD Rickelton",
+     "bat": 80,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "DL Chahar",
+     "bat": 40,
+     "bowl": 39,
+     "overseas": false
+    },
+    {
+     "name": "Tilak Varma",
+     "bat": 91,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "MJ Santner",
+     "bat": 39,
+     "bowl": 61,
+     "overseas": true
+    },
+    {
+     "name": "WG Jacks",
+     "bat": 78,
+     "bowl": 37,
+     "overseas": true
+    },
+    {
+     "name": "JJ Bumrah",
+     "bat": 40,
+     "bowl": 94,
+     "overseas": false
+    },
+    {
+     "name": "Naman Dhir",
+     "bat": 59,
+     "bowl": 35,
+     "overseas": false
+    }
+   ],
+   "Punjab Kings": [
+    {
+     "name": "Priyansh Arya",
+     "bat": 70,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "P Simran Singh",
+     "bat": 64,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "SS Iyer",
+     "bat": 67,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Arshdeep Singh",
+     "bat": 23,
+     "bowl": 58,
+     "overseas": false
+    },
+    {
+     "name": "N Wadhera",
+     "bat": 58,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Shashank Singh",
+     "bat": 77,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "M Jansen",
+     "bat": 59,
+     "bowl": 49,
+     "overseas": true
+    },
+    {
+     "name": "YS Chahal",
+     "bat": 40,
+     "bowl": 55,
+     "overseas": false
+    },
+    {
+     "name": "MP Stoinis",
+     "bat": 62,
+     "bowl": 41,
+     "overseas": true
+    },
+    {
+     "name": "JP Inglis",
+     "bat": 63,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "Azmatullah Omarzai",
+     "bat": 55,
+     "bowl": 40,
+     "overseas": false
+    }
+   ],
+   "Rajasthan Royals": [
+    {
+     "name": "R Parag",
+     "bat": 71,
+     "bowl": 27,
+     "overseas": false
+    },
+    {
+     "name": "YBK Jaiswal",
+     "bat": 82,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "SO Hetmyer",
+     "bat": 69,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "Dhruv Jurel",
+     "bat": 56,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "JC Archer",
+     "bat": 30,
+     "bowl": 61,
+     "overseas": true
+    },
+    {
+     "name": "M Theekshana",
+     "bat": 1,
+     "bowl": 68,
+     "overseas": true
+    },
+    {
+     "name": "N Rana",
+     "bat": 63,
+     "bowl": 38,
+     "overseas": false
+    },
+    {
+     "name": "PWH de Silva",
+     "bat": 49,
+     "bowl": 79,
+     "overseas": true
+    },
+    {
+     "name": "TU Deshpande",
+     "bat": 40,
+     "bowl": 50,
+     "overseas": false
+    },
+    {
+     "name": "Sandeep Sharma",
+     "bat": 40,
+     "bowl": 45,
+     "overseas": false
+    },
+    {
+     "name": "SV Samson",
+     "bat": 86,
+     "bowl": 35,
+     "overseas": false
+    }
+   ],
+   "Royal Challengers Bengaluru": [
+    {
+     "name": "V Kohli",
+     "bat": 80,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "KH Pandya",
+     "bat": 42,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Yash Dayal",
+     "bat": 40,
+     "bowl": 32,
+     "overseas": false
+    },
+    {
+     "name": "RM Patidar",
+     "bat": 94,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Suyash Sharma",
+     "bat": 40,
+     "bowl": 48,
+     "overseas": false
+    },
+    {
+     "name": "B Kumar",
+     "bat": 13,
+     "bowl": 51,
+     "overseas": false
+    },
+    {
+     "name": "PD Salt",
+     "bat": 80,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "JR Hazlewood",
+     "bat": 40,
+     "bowl": 69,
+     "overseas": true
+    },
+    {
+     "name": "JM Sharma",
+     "bat": 57,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "D Padikkal",
+     "bat": 32,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "TH David",
+     "bat": 75,
+     "bowl": 2,
+     "overseas": true
+    }
+   ],
+   "Sunrisers Hyderabad": [
+    {
+     "name": "Abhishek Sharma",
+     "bat": 84,
+     "bowl": 20,
+     "overseas": false
+    },
+    {
+     "name": "PJ Cummins",
+     "bat": 46,
+     "bowl": 40,
+     "overseas": true
+    },
+    {
+     "name": "Ishan Kishan",
+     "bat": 55,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "H Klaasen",
+     "bat": 93,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "HV Patel",
+     "bat": 22,
+     "bowl": 48,
+     "overseas": false
+    },
+    {
+     "name": "Aniket Verma",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Nithish Kumar Reddy",
+     "bat": 74,
+     "bowl": 13,
+     "overseas": false
+    },
+    {
+     "name": "TM Head",
+     "bat": 99,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "Zeeshan Ansari",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Mohammed Shami",
+     "bat": 40,
+     "bowl": 66,
+     "overseas": false
+    },
+    {
+     "name": "JD Unadkat",
+     "bat": 32,
+     "bowl": 29,
+     "overseas": false
+    }
+   ]
+  },
+  "actual_points": {
+   "Chennai Super Kings": 8.0,
+   "Delhi Capitals": 13.0,
+   "Gujarat Titans": 16.0,
+   "Kolkata Knight Riders": 10.0,
+   "Lucknow Super Giants": 12.0,
+   "Mumbai Indians": 18.0,
+   "Punjab Kings": 20.0,
+   "Rajasthan Royals": 9.0,
+   "Royal Challengers Bengaluru": 18.0,
+   "Sunrisers Hyderabad": 12.0
+  },
+  "league_games": 70
+ },
+ {
+  "season": 2026,
+  "teams": {
+   "Chennai Super Kings": [
+    {
+     "name": "RD Gaikwad",
+     "bat": 83,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "A Kamboj",
+     "bat": 40,
+     "bowl": 38,
+     "overseas": false
+    },
+    {
+     "name": "Noor Ahmad",
+     "bat": 8,
+     "bowl": 75,
+     "overseas": false
+    },
+    {
+     "name": "SV Samson",
+     "bat": 73,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "S Dube",
+     "bat": 65,
+     "bowl": 38,
+     "overseas": false
+    },
+    {
+     "name": "Kartik Sharma",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "J Overton",
+     "bat": 49,
+     "bowl": 51,
+     "overseas": true
+    },
+    {
+     "name": "Mukesh Choudhary",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Gurjapneet Singh",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "D Brevis",
+     "bat": 78,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "AJ Hosein",
+     "bat": 28,
+     "bowl": 58,
+     "overseas": true
+    }
+   ],
+   "Delhi Capitals": [
+    {
+     "name": "AR Patel",
+     "bat": 54,
+     "bowl": 50,
+     "overseas": false
+    },
+    {
+     "name": "KL Rahul",
+     "bat": 79,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "T Stubbs",
+     "bat": 67,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "Kuldeep Yadav",
+     "bat": 10,
+     "bowl": 73,
+     "overseas": false
+    },
+    {
+     "name": "L Ngidi",
+     "bat": 18,
+     "bowl": 42,
+     "overseas": true
+    },
+    {
+     "name": "Mukesh Kumar",
+     "bat": 40,
+     "bowl": 39,
+     "overseas": false
+    },
+    {
+     "name": "T Natarajan",
+     "bat": 40,
+     "bowl": 42,
+     "overseas": false
+    },
+    {
+     "name": "DA Miller",
+     "bat": 57,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "P Nissanka",
+     "bat": 70,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "N Rana",
+     "bat": 58,
+     "bowl": 33,
+     "overseas": false
+    },
+    {
+     "name": "Sameer Rizvi",
+     "bat": 57,
+     "bowl": 35,
+     "overseas": false
+    }
+   ],
+   "Gujarat Titans": [
+    {
+     "name": "B Sai Sudharsan",
+     "bat": 95,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Rashid Khan",
+     "bat": 45,
+     "bowl": 55,
+     "overseas": true
+    },
+    {
+     "name": "Mohammed Siraj",
+     "bat": 40,
+     "bowl": 46,
+     "overseas": false
+    },
+    {
+     "name": "K Rabada",
+     "bat": 23,
+     "bowl": 52,
+     "overseas": true
+    },
+    {
+     "name": "JC Buttler",
+     "bat": 80,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "Washington Sundar",
+     "bat": 49,
+     "bowl": 49,
+     "overseas": false
+    },
+    {
+     "name": "Shubman Gill",
+     "bat": 81,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "R Tewatia",
+     "bat": 52,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "M Prasidh Krishna",
+     "bat": 40,
+     "bowl": 64,
+     "overseas": false
+    },
+    {
+     "name": "JO Holder",
+     "bat": 57,
+     "bowl": 55,
+     "overseas": true
+    },
+    {
+     "name": "Arshad Khan",
+     "bat": 38,
+     "bowl": 8,
+     "overseas": false
+    }
+   ],
+   "Kolkata Knight Riders": [
+    {
+     "name": "AM Rahane",
+     "bat": 70,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "C Green",
+     "bat": 76,
+     "bowl": 27,
+     "overseas": true
+    },
+    {
+     "name": "SP Narine",
+     "bat": 52,
+     "bowl": 62,
+     "overseas": true
+    },
+    {
+     "name": "AS Roy",
+     "bat": 40,
+     "bowl": 28,
+     "overseas": false
+    },
+    {
+     "name": "Kartik Tyagi",
+     "bat": 40,
+     "bowl": 13,
+     "overseas": false
+    },
+    {
+     "name": "A Raghuvanshi",
+     "bat": 60,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "RK Singh",
+     "bat": 70,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "CV Varun",
+     "bat": 40,
+     "bowl": 79,
+     "overseas": false
+    },
+    {
+     "name": "FH Allen",
+     "bat": 90,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "VG Arora",
+     "bat": 40,
+     "bowl": 41,
+     "overseas": false
+    },
+    {
+     "name": "R Powell",
+     "bat": 64,
+     "bowl": 10,
+     "overseas": true
+    }
+   ],
+   "Lucknow Super Giants": [
+    {
+     "name": "N Pooran",
+     "bat": 83,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "Prince Yadav",
+     "bat": 40,
+     "bowl": 24,
+     "overseas": false
+    },
+    {
+     "name": "MR Marsh",
+     "bat": 78,
+     "bowl": 39,
+     "overseas": true
+    },
+    {
+     "name": "Mohammed Shami",
+     "bat": 27,
+     "bowl": 42,
+     "overseas": false
+    },
+    {
+     "name": "RR Pant",
+     "bat": 63,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "AK Markram",
+     "bat": 57,
+     "bowl": 26,
+     "overseas": true
+    },
+    {
+     "name": "DS Rathi",
+     "bat": 40,
+     "bowl": 49,
+     "overseas": false
+    },
+    {
+     "name": "MD Choudhary",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "A Badoni",
+     "bat": 62,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Abdul Samad",
+     "bat": 60,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Mohsin Khan",
+     "bat": 40,
+     "bowl": 39,
+     "overseas": false
+    }
+   ],
+   "Mumbai Indians": [
+    {
+     "name": "Tilak Varma",
+     "bat": 80,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Naman Dhir",
+     "bat": 73,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "SA Yadav",
+     "bat": 81,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "JJ Bumrah",
+     "bat": 40,
+     "bowl": 94,
+     "overseas": false
+    },
+    {
+     "name": "RD Rickelton",
+     "bat": 81,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "AM Ghazanfar",
+     "bat": 23,
+     "bowl": 60,
+     "overseas": false
+    },
+    {
+     "name": "HH Pandya",
+     "bat": 61,
+     "bowl": 34,
+     "overseas": false
+    },
+    {
+     "name": "RG Sharma",
+     "bat": 68,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "SN Thakur",
+     "bat": 36,
+     "bowl": 24,
+     "overseas": false
+    },
+    {
+     "name": "DL Chahar",
+     "bat": 40,
+     "bowl": 34,
+     "overseas": false
+    },
+    {
+     "name": "SE Rutherford",
+     "bat": 57,
+     "bowl": 21,
+     "overseas": true
+    }
+   ],
+   "Punjab Kings": [
+    {
+     "name": "Arshdeep Singh",
+     "bat": 16,
+     "bowl": 57,
+     "overseas": false
+    },
+    {
+     "name": "C Connolly",
+     "bat": 63,
+     "bowl": 48,
+     "overseas": true
+    },
+    {
+     "name": "SS Iyer",
+     "bat": 90,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Priyansh Arya",
+     "bat": 86,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "P Simran Singh",
+     "bat": 72,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "M Jansen",
+     "bat": 45,
+     "bowl": 56,
+     "overseas": true
+    },
+    {
+     "name": "YS Chahal",
+     "bat": 40,
+     "bowl": 47,
+     "overseas": false
+    },
+    {
+     "name": "Shashank Singh",
+     "bat": 83,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "MP Stoinis",
+     "bat": 56,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "Vijaykumar Vyshak",
+     "bat": 40,
+     "bowl": 29,
+     "overseas": false
+    },
+    {
+     "name": "XC Bartlett",
+     "bat": 27,
+     "bowl": 58,
+     "overseas": true
+    }
+   ],
+   "Rajasthan Royals": [
+    {
+     "name": "YBK Jaiswal",
+     "bat": 85,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Dhruv Jurel",
+     "bat": 61,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "JC Archer",
+     "bat": 25,
+     "bowl": 48,
+     "overseas": true
+    },
+    {
+     "name": "V Suryavanshi",
+     "bat": 94,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "R Parag",
+     "bat": 74,
+     "bowl": 23,
+     "overseas": false
+    },
+    {
+     "name": "RA Jadeja",
+     "bat": 58,
+     "bowl": 34,
+     "overseas": false
+    },
+    {
+     "name": "Brijesh Sharma",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "D Ferreira",
+     "bat": 67,
+     "bowl": 36,
+     "overseas": true
+    },
+    {
+     "name": "N Burger",
+     "bat": 1,
+     "bowl": 47,
+     "overseas": true
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "bat": 13,
+     "bowl": 50,
+     "overseas": false
+    },
+    {
+     "name": "Yash Raj Punja",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    }
+   ],
+   "Royal Challengers Bengaluru": [
+    {
+     "name": "B Kumar",
+     "bat": 10,
+     "bowl": 45,
+     "overseas": false
+    },
+    {
+     "name": "KH Pandya",
+     "bat": 38,
+     "bowl": 46,
+     "overseas": false
+    },
+    {
+     "name": "V Kohli",
+     "bat": 91,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "D Padikkal",
+     "bat": 43,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "TH David",
+     "bat": 80,
+     "bowl": 9,
+     "overseas": true
+    },
+    {
+     "name": "R Shepherd",
+     "bat": 69,
+     "bowl": 33,
+     "overseas": true
+    },
+    {
+     "name": "RM Patidar",
+     "bat": 76,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "JR Hazlewood",
+     "bat": 40,
+     "bowl": 71,
+     "overseas": true
+    },
+    {
+     "name": "Suyash Sharma",
+     "bat": 40,
+     "bowl": 30,
+     "overseas": false
+    },
+    {
+     "name": "Rasikh Salam",
+     "bat": 40,
+     "bowl": 36,
+     "overseas": false
+    },
+    {
+     "name": "JM Sharma",
+     "bat": 63,
+     "bowl": 35,
+     "overseas": false
+    }
+   ],
+   "Sunrisers Hyderabad": [
+    {
+     "name": "TM Head",
+     "bat": 85,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "H Klaasen",
+     "bat": 83,
+     "bowl": 35,
+     "overseas": true
+    },
+    {
+     "name": "E Malinga",
+     "bat": 40,
+     "bowl": 56,
+     "overseas": true
+    },
+    {
+     "name": "Abhishek Sharma",
+     "bat": 99,
+     "bowl": 5,
+     "overseas": false
+    },
+    {
+     "name": "Ishan Kishan",
+     "bat": 60,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Nithish Kumar Reddy",
+     "bat": 56,
+     "bowl": 22,
+     "overseas": false
+    },
+    {
+     "name": "Shivang Kumar",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Sakib Hussain",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "S Arora",
+     "bat": 40,
+     "bowl": 35,
+     "overseas": false
+    },
+    {
+     "name": "Harsh Dubey",
+     "bat": 40,
+     "bowl": 40,
+     "overseas": false
+    },
+    {
+     "name": "Aniket Verma",
+     "bat": 65,
+     "bowl": 35,
+     "overseas": false
+    }
+   ]
+  },
+  "actual_points": {
+   "Chennai Super Kings": 12.0,
+   "Delhi Capitals": 14.0,
+   "Gujarat Titans": 18.0,
+   "Kolkata Knight Riders": 11.0,
+   "Lucknow Super Giants": 9.0,
+   "Mumbai Indians": 8.0,
+   "Punjab Kings": 14.0,
+   "Rajasthan Royals": 16.0,
+   "Royal Challengers Bengaluru": 18.0,
+   "Sunrisers Hyderabad": 18.0
+  },
+  "league_games": 70
+ }
+]

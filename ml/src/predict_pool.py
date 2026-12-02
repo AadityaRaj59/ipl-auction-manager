@@ -36,7 +36,10 @@ def load_pool(year, path, dry_run):
         pool["role"] = pool["role"].map(clean_role)
         pool["overseas"] = pool["nationality"].map(clean_overseas)
         pool["key"] = pool["player"].map(norm)
-        pool = match_names(pool)
+        known = pool["player_id"].copy() if "player_id" in pool else None
+        pool = match_names(pool.drop(columns=["player_id"], errors="ignore"))
+        if known is not None:  # players added straight from Cricsheet carry their id already
+            pool["player_id"] = known.where(known.notna(), pool["player_id"])
         pool["status"] = "pool"
         pool["sold_price_lakh"] = np.nan
     return hist[hist["auction_year"] < year].copy(), pool
@@ -166,7 +169,10 @@ def main():
         vals = [{"player": r.player, "id": r.player_id if isinstance(r.player_id, str) else None,
                  "role": r.role if isinstance(r.role, str) else None, "overseas": bool(r.overseas == 1),
                  "base_lakh": float(r.base_price_lakh), "fair_value_lakh": float(r.pred_lakh),
-                 "confidence": r.confidence, "reasons": r.reasons.split("; ")} for r in P.itertuples()]
+                 "confidence": r.confidence, "reasons": r.reasons.split("; "),
+                 "nationality": getattr(r, "nationality", None) if isinstance(getattr(r, "nationality", None), str) else None,
+                 "source": getattr(r, "source", None) if isinstance(getattr(r, "source", None), str) else None}
+                for r in P.itertuples()]
         (GAME_DATA / "player_values.json").write_text(json.dumps(vals, indent=1, ensure_ascii=False))
     print(f"wrote {out_md}")
     print("\n".join(lines[:16]))

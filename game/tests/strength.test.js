@@ -76,3 +76,39 @@ describe("season simulator", () => {
     expect(winProb(60, 50)).toBeLessThan(0.7);
   });
 });
+
+import { readFileSync } from "node:fs";
+import { innings, lineup, playMatch, prepareProbs } from "../src/sim/match.js";
+import { mulberry32 } from "../src/engine/random.js";
+
+describe("ball-by-ball match", () => {
+  const sp = JSON.parse(readFileSync(new URL("../public/data/sim_probs.json", import.meta.url)));
+  const P = prepareProbs(sp);
+  const xi = (bat, bowl) => [...Array(11)].map((_, i) => ({ name: `p${i}`, bat: i < 7 ? bat : 15, bowl: i >= 5 ? bowl : 10, type: i % 2 ? "pace" : "spin" }));
+
+  it("keeps innings inside the rules and near real T20 scores", () => {
+    const rng = mulberry32(2), A = lineup(xi(55, 50), P.bands), B = lineup(xi(55, 50), P.bands);
+    let total = 0;
+    for (let i = 0; i < 300; i++) {
+      const r = innings(A, B, P, rng);
+      expect(r.wkts).toBeLessThanOrEqual(10);
+      expect(r.balls).toBeLessThanOrEqual(120);
+      total += r.runs;
+    }
+    expect(total / 300).toBeGreaterThan(140);
+    expect(total / 300).toBeLessThan(220);
+  });
+
+  it("lets the stronger team win more often", () => {
+    const rng = mulberry32(4), S = lineup(xi(80, 75), P.bands), W = lineup(xi(35, 35), P.bands);
+    let wins = 0;
+    for (let i = 0; i < 400; i++) if (playMatch(S, W, P, rng).winner === "a") wins++;
+    expect(wins / 400).toBeGreaterThan(0.6);
+  });
+
+  it("stops the chase once the target is passed", () => {
+    const rng = mulberry32(5), A = lineup(xi(60, 50), P.bands);
+    const r = innings(A, A, P, rng, 20);
+    expect(r.runs).toBeLessThan(30);
+  });
+});

@@ -18,7 +18,7 @@ import { simulateSeasons } from "../sim/season.js";
   const ROLE = { batter: "Batter", bowler: "Bowler", allrounder: "All-rounder", keeper: "Wicketkeeper" };
   const band = (l) => [200, 150, 100, 75, 50, 30].find((b) => l >= b) ?? 30;
 
-  let teamsJson = null, values = [], ratings = {}, mode = "mini";
+  let teamsJson = null, values = [], ratings = {}, simProbs = null, simWorker = null, mode = "mini";
   let s = null, owners = null, rng = null, human = null;
   let stage = null, lotNo = 0;
   let now = 0, plan = null, speed = 1, passed = false, simAll = false, pauseUntil = 0, timer = null;
@@ -29,8 +29,10 @@ import { simulateSeasons } from "../sim/season.js";
       teamsJson = await t.json();
       values = await v.json();
       // Ratings are optional: without them the results screen guesses from roles.
+      simProbs = await fetch("./data/sim_probs.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
       ratings = await fetch("./data/player_ratings.json").then((r) => (r.ok ? r.json() : { players: {} })).then((j) => j.players).catch(() => ({}));
-      $("loadNote").textContent = `${values.length} released players in the provisional pool. Base prices are estimates until the official list.`;
+      const rel = values.filter((v) => !v.source || v.source === "released").length;
+      $("loadNote").textContent = `${values.length} real players in the provisional pool: ${rel} released by franchises in November, plus ${values.length - rel} likely entrants (Indian domestic stars and overseas internationals). Base prices are estimates until BCCI publishes the official list.`;
       renderTeams();
       // Arrived from the cover with a franchise picked (play.html#kkr): take that seat in the 2027 mini auction.
       const pick = location.hash.slice(1).toUpperCase();
@@ -308,7 +310,7 @@ import { simulateSeasons } from "../sim/season.js";
     $("radar").innerHTML = radar([[human, dom[human].parts, "me"], ...(ranked[0].id !== human ? [[ranked[0].id, dom[ranked[0].id].parts, "top"]] : [])])
       + `<p class="caption">Your squad ranks <b>${myRank} of 10</b> with ${dom[human].score}/100. Title chance ${(100 * odds[human].title).toFixed(1)}%, playoffs ${(100 * odds[human].playoffs).toFixed(0)}%.</p>`;
     $("awards").innerHTML = awards.filter((a) => a[1]).map(([h, t]) => `<div class="panel award"><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join("");
-    $("resNote").textContent = `${sold.length} players sold. Squads ranked by dominance score (batting 25%, bowling 25%, balance 20%, overseas 15%, bench 15%). Title odds from 1,000 quick simulated seasons.`;
+    $("resNote").textContent = `${sold.length} players sold. Squads ranked by dominance score (batting 25%, bowling 25%, balance 20%, overseas 15%, bench 15%). Title odds: quick estimate, now simulating 1,000 seasons ball by ball…`;
     const order = Object.fromEntries(ranked.map((t, i) => [t.id, i]));
     $("resTable").tBodies[0].innerHTML = [...sum].sort((a, b) => order[a.id] - order[b.id]).map((t) => {
       const team = s.teams.find((x) => x.id === t.id);
@@ -318,11 +320,40 @@ import { simulateSeasons } from "../sim/season.js";
       const tip = PARTS.map((k) => `${PART_LABEL[k]} ${d.parts[k]}`).join(" · ");
       return `<tr class="${t.id === human ? "me" : ""}"><td class="n">${order[t.id] + 1}</td><td><b>${esc(t.id)}</b></td><td>${o ? esc(PERSONALITIES[o.kind].name) : "You"}</td>
         <td class="n" title="${esc(tip)}"><b>${d.score}</b></td><td class="parts">${PARTS.map((k) => `<span title="${PART_LABEL[k]}">${d.parts[k]}</span>`).join("")}</td>
-        <td class="n">${(100 * odds[t.id].title).toFixed(1)}%</td><td class="n">${(100 * odds[t.id].playoffs).toFixed(0)}%</td>
+        <td class="n" data-title="${esc(t.id)}">${(100 * odds[t.id].title).toFixed(1)}%</td><td class="n" data-po="${esc(t.id)}">${(100 * odds[t.id].playoffs).toFixed(0)}%</td>
         <td class="n">${team.bought.length}</td><td class="n">${t.squad}</td><td class="n">${money(t.spent)}</td><td class="n">${money(t.purseLeft)}</td>
         <td>${best ? `${esc(best.name)} (${money(best.price)})` : "—"}</td><td class="n">${planScore(team)}</td></tr>`;
     }).join("");
     show("results");
+    ballByBall(dom, myRank);
+  }
+
+  // Replace the quick odds with 1,000 seasons played ball by ball (Web Worker; fewer seasons on phones).
+  function ballByBall(dom, myRank) {
+    if (!simProbs || typeof Worker === "undefined") { $("resNote").textContent = $("resNote").textContent.replace(/ now simulating.*$/, ""); return; }
+    simWorker?.terminate();
+    const seasons = matchMedia("(max-width: 600px)").matches ? 400 : 1000;
+    simWorker = new Worker(new URL("../sim/worker.js", import.meta.url), { type: "module" });
+    const xis = Object.fromEntries(Object.entries(dom).map(([id, d]) => [id, d.xiPlayers]));
+    const base = $("resNote").textContent.replace(/ Title odds:.*$/, "");
+    simWorker.onmessage = (e) => {
+      if (e.data.progress) { $("resNote").textContent = `${base} Simulating ${seasons.toLocaleString("en-IN")} seasons ball by ball… ${Math.round(100 * e.data.progress)}%`; return; }
+      const res = e.data.res;
+      for (const [id, r] of Object.entries(res)) {
+        const t = document.querySelector(`[data-title="${id}"]`), p = document.querySelector(`[data-po="${id}"]`);
+        if (t) t.textContent = `${(100 * r.title).toFixed(1)}%`;
+        if (p) p.textContent = `${(100 * r.playoffs).toFixed(0)}%`;
+      }
+      const fav = Object.entries(res).sort((a, b) => b[1].title - a[1].title)[0];
+      const favCard = [...document.querySelectorAll("#awards .award")].find((x) => x.querySelector("h3")?.textContent === "Title favourite");
+      if (favCard) favCard.querySelector("p").textContent = `${fav[0]} · ${(100 * fav[1].title).toFixed(0)}% of ${seasons.toLocaleString("en-IN")} simulated seasons`;
+      const cap = document.querySelector("#radar .caption");
+      if (cap) cap.innerHTML = `Your squad ranks <b>${myRank} of 10</b> with ${dom[human].score}/100. Title chance ${(100 * res[human].title).toFixed(1)}%, playoffs ${(100 * res[human].playoffs).toFixed(0)}%.`;
+      $("resNote").textContent = `${base} Title and playoff odds from ${seasons.toLocaleString("en-IN")} seasons simulated ball by ball (18 league games each, top 4, IPL-style playoffs).`;
+      simWorker.terminate(); simWorker = null;
+    };
+    simWorker.onerror = () => { $("resNote").textContent = `${base} Title odds are the quick estimate (the ball-by-ball simulator could not start).`; };
+    simWorker.postMessage({ xis, sp: simProbs, seasons, seed: lotNo + 1 });
   }
 
   load();

@@ -1,87 +1,237 @@
-player,base_price_lakh,role,nationality,released_by,last_ipl_price_lakh,base_is_estimate
-Jacob Bethell,200,allrounder,Overseas,Royal Challengers Bengaluru,260.0,True
-Richard Gleeson,75,bowler,England,Royal Challengers Bengaluru,,True
-Mangesh Yadav,200,allrounder,India,Royal Challengers Bengaluru,520.0,True
-Satvik Deswal,30,allrounder,India,Royal Challengers Bengaluru,30.0,True
-Vihaan Malhotra,30,allrounder,India,Royal Challengers Bengaluru,30.0,True
-Swapnil Singh,50,allrounder,India,Royal Challengers Bengaluru,50.0,True
-Ishant Sharma,75,bowler,India,Gujarat Titans,75.0,True
-Luke Wood,75,bowler,Overseas,Gujarat Titans,75.0,True
-Kulwant Khejroliya,30,bowler,India,Gujarat Titans,30.0,True
-Shahrukh Khan,200,allrounder,India,Gujarat Titans,740.0,True
-Connor Esterhuizen,75,keeper,South Africa,Gujarat Titans,,True
-Akash Deep,100,bowler,India,Kolkata Knight Riders,100.0,True
-Blessing Muzarabani,75,bowler,Zimbabwe,Kolkata Knight Riders,,True
-Daksh Kamra,30,allrounder,India,Kolkata Knight Riders,30.0,True
-Luvinith Sisodia,30,keeper,India,Kolkata Knight Riders,,True
-Matheesha Pathirana,200,bowler,Overseas,Kolkata Knight Riders,1800.0,True
-Mustafizur Rahman,200,bowler,Overseas,Kolkata Knight Riders,920.0,True
-Navdeep Saini,200,bowler,India,Kolkata Knight Riders,260.0,True
-Rachin Ravindra,200,allrounder,Overseas,Kolkata Knight Riders,200.0,True
-Rahul Tripathi,75,batter,India,Kolkata Knight Riders,75.0,True
-Tejasvi Singh,200,keeper,India,Kolkata Knight Riders,300.0,True
-Umran Malik,75,bowler,India,Kolkata Knight Riders,75.0,True
-Travis Head,200,batter,Overseas,Sunrisers Hyderabad,680.0,True
-Kamindu Mendis,75,allrounder,Overseas,Sunrisers Hyderabad,75.0,True
-Jaydev Unadkat,100,bowler,India,Sunrisers Hyderabad,100.0,True
-Dishan Madushanka,75,bowler,Sri Lanka,Sunrisers Hyderabad,,True
-Onkar Tarmale,30,bowler,India,Sunrisers Hyderabad,30.0,True
-Amit Kumar,30,bowler,India,Sunrisers Hyderabad,30.0,True
-Shivam Mavi,75,bowler,India,Sunrisers Hyderabad,75.0,True
-Gerald Coetzee,200,bowler,Overseas,Sunrisers Hyderabad,240.0,True
-David Payne,75,bowler,England,Sunrisers Hyderabad,,True
-Shimron Hetmyer,200,batter,Overseas,Rajasthan Royals,850.0,True
-Adam Milne,200,bowler,Overseas,Rajasthan Royals,240.0,True
-Kwena Maphaka,150,bowler,Overseas,Rajasthan Royals,150.0,True
-Tushar Deshpande,200,bowler,India,Rajasthan Royals,650.0,True
-Kuldeep Sen,75,bowler,India,Rajasthan Royals,75.0,True
-Yudhvir Singh,30,allrounder,India,Rajasthan Royals,35.0,True
-Vignesh Puthur,30,bowler,India,Rajasthan Royals,30.0,True
-Ravi Singh,75,keeper,India,Rajasthan Royals,95.0,True
-Emanjot Chahal,30,allrounder,India,Rajasthan Royals,,True
-Nehal Wadhera,200,batter,India,Punjab Kings,420.0,True
-Lockie Ferguson,200,bowler,Overseas,Punjab Kings,200.0,True
-Mitchell Owen,75,allrounder,Australia,Punjab Kings,,True
-Pyla Avinash,30,batter,India,Punjab Kings,30.0,True
-Praveen Dubey,30,bowler,India,Punjab Kings,30.0,True
-Vishal Nishad,30,allrounder,India,Punjab Kings,30.0,True
-Avesh Khan,200,bowler,India,Lucknow Super Giants,975.0,True
-Matthew Breetzke,75,batter,Overseas,Lucknow Super Giants,75.0,True
-Anrich Nortje,200,bowler,Overseas,Lucknow Super Giants,200.0,True
-George Linde,75,allrounder,South Africa,Lucknow Super Giants,,True
-Wanindu Hasaranga,200,allrounder,Overseas,Lucknow Super Giants,200.0,True
-Naman Tiwari,100,bowler,India,Lucknow Super Giants,100.0,True
-Arshin Kulkarni,30,allrounder,India,Lucknow Super Giants,30.0,True
-Mitchell Starc,200,bowler,Overseas,Delhi Capitals,1175.0,True
-Nitish Rana,200,allrounder,India,Delhi Capitals,420.0,True
-Abishek Porel,30,keeper,India,Delhi Capitals,,True
-Pathum Nissanka,200,batter,Overseas,Delhi Capitals,400.0,True
-Ben Duckett,200,keeper,Overseas,Delhi Capitals,200.0,True
-Karun Nair,50,batter,India,Delhi Capitals,50.0,True
-Sahil Parakh,30,batter,India,Delhi Capitals,,True
-Dushmantha Chameera,75,bowler,Overseas,Delhi Capitals,75.0,True
-Rehan Ahmed,75,allrounder,England,Delhi Capitals,,True
-Ajay Mandal,30,allrounder,India,Delhi Capitals,30.0,True
-Trent Boult,200,bowler,Overseas,Mumbai Indians,1250.0,True
-Deepak Chahar,200,bowler,India,Mumbai Indians,925.0,True
-AM Ghazanfar,200,bowler,Afghanistan,Mumbai Indians,480.0,True
-Atharva Ankolekar,30,allrounder,India,Mumbai Indians,30.0,True
-Keshav Maharaj,75,bowler,South Africa,Mumbai Indians,,True
-Mohammed Izhar,30,bowler,India,Mumbai Indians,,True
-Danish Malewar,30,batter,India,Mumbai Indians,30.0,True
-Mayank Markande,30,bowler,India,Mumbai Indians,30.0,True
-Mayank Rawat,30,allrounder,India,Mumbai Indians,30.0,True
-Mahipal Lomror,150,allrounder,India,Mumbai Indians,170.0,True
-Robin Minz,50,batter,India,Mumbai Indians,65.0,True
-Ruchit Ahir,30,allrounder,India,Mumbai Indians,,True
-Krish Bhagat,30,allrounder,India,Mumbai Indians,,True
-Matthew Short,150,allrounder,Overseas,Chennai Super Kings,150.0,True
-Matt Henry,200,bowler,Overseas,Chennai Super Kings,200.0,True
-Spencer Johnson,200,bowler,Overseas,Chennai Super Kings,280.0,True
-Zak Foulkes,75,allrounder,Overseas,Chennai Super Kings,75.0,True
-Prashant Veer,200,allrounder,India,Chennai Super Kings,1420.0,True
-Aman Khan,30,allrounder,India,Chennai Super Kings,40.0,True
-Kuldip Yadav,30,bowler,India,Chennai Super Kings,20.0,True
-Akash Madhwal,100,bowler,India,Chennai Super Kings,120.0,True
-Dian Forrester,75,allrounder,South Africa,Chennai Super Kings,,True
-Macneil Noronha,30,allrounder,India,Chennai Super Kings,,True
+player,base_price_lakh,role,nationality,released_by,last_ipl_price_lakh,base_is_estimate,source,player_id
+Jacob Bethell,200,allrounder,Overseas,Royal Challengers Bengaluru,260.0,True,released,
+Richard Gleeson,75,bowler,England,Royal Challengers Bengaluru,,True,released,
+Mangesh Yadav,200,allrounder,India,Royal Challengers Bengaluru,520.0,True,released,
+Satvik Deswal,30,allrounder,India,Royal Challengers Bengaluru,30.0,True,released,
+Vihaan Malhotra,30,allrounder,India,Royal Challengers Bengaluru,30.0,True,released,
+Swapnil Singh,50,allrounder,India,Royal Challengers Bengaluru,50.0,True,released,
+Ishant Sharma,75,bowler,India,Gujarat Titans,75.0,True,released,
+Luke Wood,75,bowler,Overseas,Gujarat Titans,75.0,True,released,
+Kulwant Khejroliya,30,bowler,India,Gujarat Titans,30.0,True,released,
+Shahrukh Khan,200,allrounder,India,Gujarat Titans,740.0,True,released,
+Connor Esterhuizen,75,keeper,South Africa,Gujarat Titans,,True,released,
+Akash Deep,100,bowler,India,Kolkata Knight Riders,100.0,True,released,
+Blessing Muzarabani,75,bowler,Zimbabwe,Kolkata Knight Riders,,True,released,
+Daksh Kamra,30,allrounder,India,Kolkata Knight Riders,30.0,True,released,
+Luvinith Sisodia,30,keeper,India,Kolkata Knight Riders,,True,released,
+Matheesha Pathirana,200,bowler,Overseas,Kolkata Knight Riders,1800.0,True,released,
+Mustafizur Rahman,200,bowler,Overseas,Kolkata Knight Riders,920.0,True,released,
+Navdeep Saini,200,bowler,India,Kolkata Knight Riders,260.0,True,released,
+Rachin Ravindra,200,allrounder,Overseas,Kolkata Knight Riders,200.0,True,released,
+Rahul Tripathi,75,batter,India,Kolkata Knight Riders,75.0,True,released,
+Tejasvi Singh,200,keeper,India,Kolkata Knight Riders,300.0,True,released,
+Umran Malik,75,bowler,India,Kolkata Knight Riders,75.0,True,released,
+Travis Head,200,batter,Overseas,Sunrisers Hyderabad,680.0,True,released,
+Kamindu Mendis,75,allrounder,Overseas,Sunrisers Hyderabad,75.0,True,released,
+Jaydev Unadkat,100,bowler,India,Sunrisers Hyderabad,100.0,True,released,
+Dishan Madushanka,75,bowler,Sri Lanka,Sunrisers Hyderabad,,True,released,
+Onkar Tarmale,30,bowler,India,Sunrisers Hyderabad,30.0,True,released,
+Amit Kumar,30,bowler,India,Sunrisers Hyderabad,30.0,True,released,
+Shivam Mavi,75,bowler,India,Sunrisers Hyderabad,75.0,True,released,
+Gerald Coetzee,200,bowler,Overseas,Sunrisers Hyderabad,240.0,True,released,
+David Payne,75,bowler,England,Sunrisers Hyderabad,,True,released,
+Shimron Hetmyer,200,batter,Overseas,Rajasthan Royals,850.0,True,released,
+Adam Milne,200,bowler,Overseas,Rajasthan Royals,240.0,True,released,
+Kwena Maphaka,150,bowler,Overseas,Rajasthan Royals,150.0,True,released,
+Tushar Deshpande,200,bowler,India,Rajasthan Royals,650.0,True,released,
+Kuldeep Sen,75,bowler,India,Rajasthan Royals,75.0,True,released,
+Yudhvir Singh,30,allrounder,India,Rajasthan Royals,35.0,True,released,
+Vignesh Puthur,30,bowler,India,Rajasthan Royals,30.0,True,released,
+Ravi Singh,75,keeper,India,Rajasthan Royals,95.0,True,released,
+Emanjot Chahal,30,allrounder,India,Rajasthan Royals,,True,released,
+Nehal Wadhera,200,batter,India,Punjab Kings,420.0,True,released,
+Lockie Ferguson,200,bowler,Overseas,Punjab Kings,200.0,True,released,
+Mitchell Owen,75,allrounder,Australia,Punjab Kings,,True,released,
+Pyla Avinash,30,batter,India,Punjab Kings,30.0,True,released,
+Praveen Dubey,30,bowler,India,Punjab Kings,30.0,True,released,
+Vishal Nishad,30,allrounder,India,Punjab Kings,30.0,True,released,
+Avesh Khan,200,bowler,India,Lucknow Super Giants,975.0,True,released,
+Matthew Breetzke,75,batter,Overseas,Lucknow Super Giants,75.0,True,released,
+Anrich Nortje,200,bowler,Overseas,Lucknow Super Giants,200.0,True,released,
+George Linde,75,allrounder,South Africa,Lucknow Super Giants,,True,released,
+Wanindu Hasaranga,200,allrounder,Overseas,Lucknow Super Giants,200.0,True,released,
+Naman Tiwari,100,bowler,India,Lucknow Super Giants,100.0,True,released,
+Arshin Kulkarni,30,allrounder,India,Lucknow Super Giants,30.0,True,released,
+Mitchell Starc,200,bowler,Overseas,Delhi Capitals,1175.0,True,released,
+Nitish Rana,200,allrounder,India,Delhi Capitals,420.0,True,released,
+Abishek Porel,30,keeper,India,Delhi Capitals,,True,released,
+Pathum Nissanka,200,batter,Overseas,Delhi Capitals,400.0,True,released,
+Ben Duckett,200,keeper,Overseas,Delhi Capitals,200.0,True,released,
+Karun Nair,50,batter,India,Delhi Capitals,50.0,True,released,
+Sahil Parakh,30,batter,India,Delhi Capitals,,True,released,
+Dushmantha Chameera,75,bowler,Overseas,Delhi Capitals,75.0,True,released,
+Rehan Ahmed,75,allrounder,England,Delhi Capitals,,True,released,
+Ajay Mandal,30,allrounder,India,Delhi Capitals,30.0,True,released,
+Trent Boult,200,bowler,Overseas,Mumbai Indians,1250.0,True,released,
+Deepak Chahar,200,bowler,India,Mumbai Indians,925.0,True,released,
+AM Ghazanfar,200,bowler,Afghanistan,Mumbai Indians,480.0,True,released,
+Atharva Ankolekar,30,allrounder,India,Mumbai Indians,30.0,True,released,
+Keshav Maharaj,75,bowler,South Africa,Mumbai Indians,,True,released,
+Mohammed Izhar,30,bowler,India,Mumbai Indians,,True,released,
+Danish Malewar,30,batter,India,Mumbai Indians,30.0,True,released,
+Mayank Markande,30,bowler,India,Mumbai Indians,30.0,True,released,
+Mayank Rawat,30,allrounder,India,Mumbai Indians,30.0,True,released,
+Mahipal Lomror,150,allrounder,India,Mumbai Indians,170.0,True,released,
+Robin Minz,50,batter,India,Mumbai Indians,65.0,True,released,
+Ruchit Ahir,30,allrounder,India,Mumbai Indians,,True,released,
+Krish Bhagat,30,allrounder,India,Mumbai Indians,,True,released,
+Matthew Short,150,allrounder,Overseas,Chennai Super Kings,150.0,True,released,
+Matt Henry,200,bowler,Overseas,Chennai Super Kings,200.0,True,released,
+Spencer Johnson,200,bowler,Overseas,Chennai Super Kings,280.0,True,released,
+Zak Foulkes,75,allrounder,Overseas,Chennai Super Kings,75.0,True,released,
+Prashant Veer,200,allrounder,India,Chennai Super Kings,1420.0,True,released,
+Aman Khan,30,allrounder,India,Chennai Super Kings,40.0,True,released,
+Kuldip Yadav,30,bowler,India,Chennai Super Kings,20.0,True,released,
+Akash Madhwal,100,bowler,India,Chennai Super Kings,120.0,True,released,
+Dian Forrester,75,allrounder,South Africa,Chennai Super Kings,,True,released,
+Macneil Noronha,30,allrounder,India,Chennai Super Kings,,True,released,
+Vikalp Tiwari,30,batter,India,,,True,likely_domestic,16e94e65
+Yash Dhull,30,batter,India,,,True,likely_domestic,dd7e9b3b
+Rongsen Jonathan,30,batter,India,,,True,likely_domestic,d4753890
+Ankit Kumar,30,batter,India,,,True,likely_domestic,9765545f
+Mohammed Azharuddeen,30,batter,India,,,True,likely_domestic,4ae89f36
+Rohan Kunnummal,30,batter,India,,,True,likely_domestic,a6004ded
+Atharva Taide,75,batter,India,,,True,likely_domestic,1ac746c8
+Aarav Mahajan,30,batter,India,,,True,likely_domestic,f0714c6b
+Suraj Vashisht,30,batter,India,,,True,likely_domestic,7f61c403
+Shivalik Sharma,30,batter,India,,,True,likely_domestic,0ebaa16a
+Yashvardhan Dalal,30,batter,India,,,True,likely_domestic,0dc5fa25
+Deepraj Gaonkar,30,allrounder,India,,,True,likely_domestic,d3c1f849
+Salman Nizar,30,batter,India,,,True,likely_domestic,47ff3985
+Ashwin Hebbar,30,batter,India,,,True,likely_domestic,b11d8647
+Sayan Ghosh,30,bowler,India,,,True,likely_domestic,d4b8ea98
+Karan Lal,30,batter,India,,,True,likely_domestic,72147266
+Amandeep Khare,30,batter,India,,,True,likely_domestic,6c6cc94c
+Satyanarayana Raju,30,bowler,India,,,True,likely_domestic,c27b5a0e
+Abhimanyu Easwaran,30,batter,India,,,True,likely_domestic,10b58586
+Bipin Saurabh,30,batter,India,,,True,likely_domestic,4cb5e3d1
+Aryaman Singh,30,bowler,India,,,True,likely_domestic,29d8f4f5
+Pukhraj Mann,30,batter,India,,,True,likely_domestic,4a9a8c3d
+Manisankar Murasingh,30,allrounder,India,,,True,likely_domestic,52cb36a0
+Rohit Kumar,30,bowler,India,,,True,likely_domestic,999a84f9
+Qamran Iqbal,30,batter,India,,,True,likely_domestic,6375ef6a
+Aryan Juyal,30,batter,India,,,True,likely_domestic,5f2732f7
+M. D. Nidheesh,30,bowler,India,,,True,likely_domestic,96513a65
+Shivam Bhambri,30,batter,India,,,True,likely_domestic,e4bfcaad
+Shashwat Rawat,30,batter,India,,,True,likely_domestic,7e435410
+Pradipta Pramanik,30,bowler,India,,,True,likely_domestic,24e3f53e
+Arun Bamal,30,bowler,India,,,True,likely_domestic,6a58e069
+Josiah Momin,30,batter,India,,,True,likely_domestic,3dbd8ae8
+Ajinkya Rahane,75,batter,India,,,True,likely_domestic,29e95537
+Lalit Yadav,50,batter,India,,,True,likely_domestic,ad427b5c
+Abhijeet Tomar,30,batter,India,,,True,likely_domestic,aa5d8c9e
+Kunal Singh Rathore,30,batter,India,,,True,likely_domestic,e3851766
+Kawalpreet Singh,30,batter,India,,,True,likely_domestic,9a75ac07
+Mohit Ahlawat,30,batter,India,,,True,likely_domestic,791b8fac
+Shubham Khajuria,30,batter,India,,,True,likely_domestic,d8a90827
+Arjun Azad,30,batter,India,,,True,likely_domestic,05f904a0
+Bhagmender Lather,30,bowler,India,,,True,likely_domestic,44cb17b4
+Yuvraj Chaudhary,30,batter,India,,,True,likely_domestic,1730e08e
+Gaurav Choudhary,30,batter,India,,,True,likely_domestic,f21b0b6a
+Parameeswaran Sivaraman,30,batter,India,,,True,likely_domestic,fdb68cc0
+Badal Rawat,30,bowler,India,,,True,likely_domestic,5b437ef5
+Ayush Jamwal,30,allrounder,India,,,True,likely_domestic,fcd1dd35
+Utkarsh Singh,30,batter,India,,,True,likely_domestic,b2a55ac1
+Anmolpreet Singh,30,batter,India,,,True,likely_domestic,1399b39c
+Himmat Singh,30,batter,India,,,True,likely_domestic,ebcfef83
+Kumar Kartikeya,50,bowler,India,,,True,likely_domestic,f6d8a7ab
+Karthik B Nair,30,bowler,India,,,True,likely_domestic,3dc70ddd
+Ekant Sen,30,batter,India,,,True,likely_domestic,8a0ae9da
+Vishwanath Singh,30,batter,India,,,True,likely_domestic,26d76ad9
+Kunal Chandela,30,batter,India,,,True,likely_domestic,d38c03d4
+Subhranshu Senapati,30,batter,India,,,True,likely_domestic,0edcb652
+Denish Das,30,batter,India,,,True,likely_domestic,9cd9e3f4
+Hardik Tamore,30,batter,India,,,True,likely_domestic,3082eac3
+Shaik Rasheed,30,batter,India,,,True,likely_domestic,cbf58a86
+Shivam Shukla,30,bowler,India,,,True,likely_domestic,4de4c0e9
+Suraj Kashyap,30,bowler,India,,,True,likely_domestic,5f119c74
+Saahil Jain,30,batter,India,,,True,likely_domestic,a454fa21
+Chetan Sakariya,30,bowler,India,,,True,likely_domestic,2cdce1be
+Altamish Ashraf,30,batter,India,,,True,likely_domestic,f5fe9a33
+Raj Biswa,30,batter,India,,,True,likely_domestic,2df87089
+Jayant Lakhan,30,batter,India,,,True,likely_domestic,c7cd4aaf
+Avneesh Sudha,30,allrounder,India,,,True,likely_domestic,126e8cb3
+Vijay Shankar,30,batter,India,,,True,likely_domestic,0994d0ae
+Rahul Batham,30,batter,India,,,True,likely_domestic,891b9757
+Karn Sharma,30,bowler,India,,,True,likely_domestic,119678fd
+KM Asif,30,bowler,India,,,True,likely_domestic,798cc28e
+Umesh Yadav,30,bowler,India,,,True,likely_domestic,cc1e8c68
+Prerak Mankad,30,batter,India,,,True,likely_domestic,663b5e34
+Zubair Ali,30,allrounder,India,,,True,likely_domestic,4be6369e
+Manender Singh,30,batter,India,,,True,likely_domestic,7ba6ef29
+Mayank Agarwal,30,batter,India,,,True,likely_domestic,00ea847a
+Jagjit Singh,30,bowler,India,,,True,likely_domestic,d221c0cf
+Upendra Yadav,30,batter,India,,,True,likely_domestic,80ffea17
+Langlonyamba M,30,batter,India,,,True,likely_domestic,61b9410c
+Jiwanjot Singh,30,batter,India,,,True,likely_domestic,39f9e2bc
+Yawer Hassan,30,batter,India,,,True,likely_domestic,0cdf3678
+Techi Doria,30,allrounder,India,,,True,likely_domestic,dde809f3
+Mandeep Singh,30,batter,India,,,True,likely_domestic,c3a96caf
+Manan Vohra,30,batter,India,,,True,likely_domestic,c03e2850
+Sibsankar Roy,30,batter,India,,,True,likely_domestic,3d8348d0
+Mrinmoy Dutta,30,bowler,India,,,True,likely_domestic,64959652
+Ricky Bhui,30,batter,India,,,True,likely_domestic,b63e358a
+Karan Sharma,30,batter,India,,,True,likely_domestic,39ed0d2f
+Simarjeet Singh,30,bowler,India,,,True,likely_domestic,30df8c66
+Mayank Kumar,30,bowler,India,,,True,likely_domestic,404bd4e2
+Deepak Hooda,30,batter,India,,,True,likely_domestic,73ad96ed
+Steve Smith,200,batter,Australia,,,True,likely_overseas,30a45b23
+Chris Lynn,200,batter,Australia,,,True,likely_overseas,45eda7c8
+David Warner,200,batter,Australia,,,True,likely_overseas,dcce6f09
+Ottniel Baartman,150,bowler,South Africa,,,True,likely_overseas,6b9eb501
+Sam Harper,150,batter,Australia,,,True,likely_overseas,a756e61a
+Nahid Rana,150,bowler,Bangladesh,,,True,likely_overseas,5318ee68
+Kusal Mendis,100,batter,Sri Lanka,,,True,likely_overseas,5d1e7582
+Jonny Bairstow,100,batter,England,,,True,likely_overseas,abb83e27
+Ashton Turner,100,batter,Australia,,,True,likely_overseas,ff1e12a0
+Adam Zampa,100,bowler,Australia,,,True,likely_overseas,14f96089
+James Vince,100,batter,England,,,True,likely_overseas,a15618fe
+Shai Hope,100,batter,West Indies,,,True,likely_overseas,1fc6ef83
+Matt Renshaw,100,batter,Australia,,,True,likely_overseas,218d4d78
+Joel Davies,100,batter,Australia,,,True,likely_overseas,5cdf8304
+Duan Jansen,100,bowler,South Africa,,,True,likely_overseas,8dc152d1
+Tabraiz Shamsi,100,bowler,South Africa,,,True,likely_overseas,a03bba42
+Richard Ngarava,100,bowler,Zimbabwe,,,True,likely_overseas,6e3f5a5c
+Mehedi Hasan,100,bowler,Bangladesh,,,True,likely_overseas,9dad0f2e
+Rassie van der Dussen,100,batter,South Africa,,,True,likely_overseas,9948e262
+Saqib Mahmood,100,bowler,England,,,True,likely_overseas,0f6db197
+Prenelan Subrayen,100,bowler,South Africa,,,True,likely_overseas,7ec9711d
+Mark Chapman,100,batter,New Zealand,,,True,likely_overseas,7fa12533
+Nic Maddinson,100,batter,Australia,,,True,likely_overseas,44afbf2d
+Towhid Hridoy,100,batter,Bangladesh,,,True,likely_overseas,9e52a414
+Adil Rashid,100,bowler,England,,,True,likely_overseas,249d60c9
+Mohammad Saifuddin,75,bowler,Bangladesh,,,True,likely_overseas,b3a28446
+Devon Conway,75,batter,New Zealand,,,True,likely_overseas,df5a6881
+Sam Billings,75,batter,England,,,True,likely_overseas,c16d4035
+Jake Fraser-McGurk,75,batter,Australia,,,True,likely_overseas,9b6e1b3f
+Riley Meredith,75,bowler,Australia,,,True,likely_overseas,64775749
+Reeza Hendricks,75,batter,South Africa,,,True,likely_overseas,b8cc58c9
+Chris Green,75,bowler,Australia,,,True,likely_overseas,19b9f399
+Abdul Gaffar Saqlain,75,bowler,Bangladesh,,,True,likely_overseas,62a99934
+Liam Dawson,75,bowler,England,,,True,likely_overseas,4a461c24
+Kusal Perera,75,batter,Sri Lanka,,,True,likely_overseas,f21043a5
+Senuran Muthusamy,75,bowler,South Africa,,,True,likely_overseas,7dfb8890
+Colin Munro,75,batter,New Zealand,,,True,likely_overseas,af2c687b
+Jason Roy,75,batter,England,,,True,likely_overseas,d1c36f5c
+Tom Latham,75,batter,New Zealand,,,True,likely_overseas,e824e6ee
+Cameron Boyce,75,bowler,Australia,,,True,likely_overseas,51a60c16
+Ben McDermott,75,batter,Australia,,,True,likely_overseas,c41043e6
+Nasum Ahmed,75,bowler,Bangladesh,,,True,likely_overseas,37654b75
+Roston Chase,75,allrounder,West Indies,,,True,likely_overseas,3feda4fa
+Josh Philippe,75,batter,Australia,,,True,likely_overseas,39086549
+Taskin Ahmed,75,bowler,Bangladesh,,,True,likely_overseas,ef18b66e
+Lewis Gregory,75,allrounder,England,,,True,likely_overseas,06c2de82
+Kane Williamson,75,batter,New Zealand,,,True,likely_overseas,d027ba9f
+Aaron Hardie,75,batter,Australia,,,True,likely_overseas,d405c0d5
+Chamika Karunaratne,75,batter,Sri Lanka,,,True,likely_overseas,fb3e0d39
+Dinesh Chandimal,75,batter,Sri Lanka,,,True,likely_overseas,8dd02a98
+Daryl Mitchell,75,batter,New Zealand,,,True,likely_overseas,eade4650
+Tanzid Hasan,75,batter,Bangladesh,,,True,likely_overseas,80fe764d
+Gudakesh Motie,75,bowler,West Indies,,,True,likely_overseas,97bdec3d
+Bevon Jacobs,75,batter,New Zealand,,,True,likely_overseas,972f217b
+Alex Hales,75,batter,England,,,True,likely_overseas,92aeac25
+Shoriful Islam,75,bowler,Bangladesh,,,True,likely_overseas,bb34fd31
+Tom Curran,75,bowler,England,,,True,likely_overseas,e86754b2
+Rilee Rossouw,75,batter,South Africa,,,True,likely_overseas,cad00a4d
+Nikhil Chaudhary,75,batter,Australia,,,True,likely_overseas,1f84183a
+Sikandar Raza,75,allrounder,Zimbabwe,,,True,likely_overseas,26d041c4

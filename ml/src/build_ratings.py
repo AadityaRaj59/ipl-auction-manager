@@ -46,16 +46,17 @@ def roster():
     return match_names(df)
 
 
-def weighted_balls():
+def weighted_balls(season_w=None):
+    season_w = season_w or SEASON_W
     d = pd.read_parquet(PROCESSED / "deliveries.parquet",
                         columns=["competition", "season", "phase", "batter_id", "bowler_id", "runs_batter",
                                  "runs_total", "wides", "noballs", "byes", "legbyes", "wicket_kind",
                                  "player_out_id", "match_id", "batting_team", "bowling_team"])
-    d = d[d["season"].isin(SEASON_W)].copy()
+    d = d[d["season"].isin(season_w)].copy()
     comp = d["competition"].map(COMP_W).fillna(0.7)
     # Internationals against associate sides count far less than Test-nation T20Is.
     weak = d["competition"].eq("t20s") & ~(d["batting_team"].isin(FULL_MEMBERS) & d["bowling_team"].isin(FULL_MEMBERS))
-    d["w"] = d["season"].map(SEASON_W) * comp.where(~weak, 0.4)
+    d["w"] = d["season"].map(season_w) * comp.where(~weak, 0.4)
     return d
 
 
@@ -115,9 +116,8 @@ def guess_type(r):
     return "pace" if r["share_death"] + 0.6 * r["share_pp"] >= 0.33 else "spin"
 
 
-def main():
-    ros = roster()
-    d = weighted_balls()
+def rate_all(d):
+    """Batting and bowling tables (one row per player id) with a 'rating' column, from weighted balls d."""
     bat, bowl = batting(d), bowling(d)
     regular_bat = bat[bat["balls"] >= 150]
     regular_bowl = bowl[bowl["balls"] >= 180]
@@ -135,6 +135,12 @@ def main():
     bat["score"], bowl["score"] = bat_score(bat), bowl_score(bowl)
     bat["rating"] = to_scale(bat["score"].values, bat.loc[regular_bat.index, "score"].values)
     bowl["rating"] = to_scale(bowl["score"].values, bowl.loc[regular_bowl.index, "score"].values)
+    return bat, bowl
+
+
+def main():
+    ros = roster()
+    bat, bowl = rate_all(weighted_balls())
 
     fix_f = RAW / f"season_{YEAR}" / "bowling_type.csv"
     fix = pd.read_csv(fix_f).set_index("player")["type"].to_dict() if fix_f.exists() else {}

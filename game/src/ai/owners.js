@@ -68,10 +68,17 @@ export function personalityMultiplier(owner, player, ctx) {
 export function wealthMultiplier(state, team, owner) {
   if (owner.kind === "moneyball") return 1;
   const slotsLeft = Math.max(1, limit(team, state.rules, "squadMax") - team.squad.length);
-  const left = [state.lot.player, ...state.queue];
-  const avgFair = left.reduce((a, p) => a + p.fair, 0) / left.length;
-  const ratio = team.purse / slotsLeft / Math.max(avgFair, 1);
-  return Math.min(2.5, Math.max(0.8, Math.sqrt(ratio)));
+  // Compare with the players who will actually be bought: the best N left, N = open slots in the room.
+  // (A big pool full of base-price players must not make every owner feel rich.)
+  state._fairCache ??= {};
+  const key = `${state.queue.length}`;
+  if (state._fairCache.key !== key) {
+    const open = state.teams.reduce((a, t) => a + Math.max(0, limit(t, state.rules, "squadMax") - t.squad.length), 0);
+    const left = [state.lot.player, ...state.queue].map((p) => p.fair).sort((a, b) => b - a).slice(0, Math.max(1, open));
+    state._fairCache = { key, avg: left.reduce((a, b) => a + b, 0) / left.length };
+  }
+  const ratio = team.purse / slotsLeft / Math.max(state._fairCache.avg, 1);
+  return Math.min(2.0, Math.max(0.8, Math.sqrt(ratio)));
 }
 
 // Checked live on every bid (the walk-away above is fixed per lot): owners go a little further
@@ -102,6 +109,8 @@ export function walkAway(state, owner, rng) {
   const noise = owner.kind === "moneyball" ? uniform(rng, 0.9, 1.0) : uniform(rng, 0.9, 1.1);
   let max = p.fair * needMultiplier(team, p, state.rules) * personalityMultiplier(owner, p, ctx)
     * wealthMultiplier(state, team, owner) * noise;
+  // Hard ceiling so stacked multipliers can't run away: 2x fair value (2.5x for the Showman on a marquee lot).
+  max = Math.min(max, p.fair * (owner.kind === "showman" && ctx.isMarquee ? 2.5 : 2.0));
   max = Math.min(max, maxAffordable(team, state.rules));
   lot.walkAway[owner.teamId] = Math.floor(max);
   return lot.walkAway[owner.teamId];

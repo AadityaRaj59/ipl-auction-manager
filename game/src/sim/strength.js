@@ -77,6 +77,7 @@ export function dominance(squad, ratings = {}, maxOverseas = 4) {
   const parts = { batting, bowling, balance, overseas, bench: benchScore };
   for (const k of PARTS) parts[k] = Math.round(clamp(parts[k]));
   const score = Math.round(PARTS.reduce((a, k) => a + WEIGHTS[k] * parts[k], 0));
-  return { score, parts, xi: xi.map((p) => p.name), guessed: all.filter((p) => p.guessed).length,
+  return { score, parts, xi: xi.map((p) => p.name),
+           xiPlayers: xi.map(({ name, bat, bowl, type }) => ({ name, bat, bowl, type })), guessed: all.filter((p) => p.guessed).length,
            pace, spin, allrounders: ars, options: options.length };
 }

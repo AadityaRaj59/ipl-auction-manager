@@ -108,8 +108,10 @@ Two auction setups:
 - **Mini auction**: franchises start from their real retained squads, purses and open slots (2027: ₹305 cr for 67 slots).
 
 Try the auction room locally (`npm run dev`) or the hosted demo build. It runs on the real 2027 retentions and purses, with a
-**provisional** pool of the 86 players franchises released in November. Their base prices are estimated until BCCI publishes
-the official list. `python ml/src/build_provisional_pool.py && python ml/src/predict_pool.py --year 2027 --provisional`
+**provisional** pool of 236 real cricketers: the 86 players franchises released in November, plus 150 likely entrants picked
+from Cricsheet (90 Indian domestic players active in the 2026-27 Syed Mushtaq Ali Trophy or the last two IPLs, and 60
+overseas internationals from Test nations active in 2026, best ratings first). Players who have retired from the IPL or are
+banned are left out by hand. Base prices are estimated until BCCI publishes the official list, which will replace this pool. `python ml/src/build_provisional_pool.py && python ml/src/predict_pool.py --year 2027 --provisional`
 rebuilds it.
 
 ```bash
@@ -153,8 +155,29 @@ options) and bench:
 | Overseas | 15% | Best 4 overseas players |
 | Bench | 15% | Players 12 to 18 |
 
-Title and playoff chances come from 1,000 quick simulated seasons (18 league games each, top 4, IPL-style playoffs),
-where the win chance follows the dominance gap. The ball-by-ball simulator (Phase 4) will replace that match model.
+Title and playoff chances come from 1,000 simulated seasons (each team plays every other twice, top 4, IPL-style
+playoffs). The results screen shows a quick estimate first (win chance from the dominance gap), then replaces it with
+the ball-by-ball simulator below once it finishes in a Web Worker (about 1.5 s on a laptop; 400 seasons on phones).
+
+### Ball-by-ball simulator (Phase 4)
+
+`ml/src/build_sim_probs.py` measures, on 51,901 IPL balls from 2024-2026, the chance of a wicket, dot, 1, 2, 3, 4, 6,
+wide or no-ball for every combination of batter rating band × bowler rating band × phase (powerplay, middle, death),
+and writes `game/public/data/sim_probs.json`. `game/src/sim/match.js` plays each match ball by ball from those odds:
+batting order by batting rating, 6 bowlers with 4 overs each, pace up front and at the death, spin in the middle.
+
+**Check against real seasons** (`node game/scripts/check_sim.js`): each team's 11 most-used players, rated only on
+the three seasons *before*, then 1,000 simulated seasons compared with the real league table.
+
+| Season | Rank correlation, simulated vs real points | Same check with in-season ratings |
+|---|---|---|
+| 2025 | -0.05 | 0.81 |
+| 2026 | 0.10 | 0.51 |
+
+The honest reading: the match engine itself works (fed with how players actually performed that season, it puts teams in
+roughly the right order), but pre-season ratings barely predict the IPL table. Form swings, injuries and captaincy matter
+more than last year's numbers, which is also why expert pre-season predictions miss so often. Simulated innings average
+about 188 runs, in line with the real 2024-26 scoring rate (9.7 runs an over in the powerplay, 11.0 at the death).
 
 ## Brain 4: owner dialogue and relationships
 
