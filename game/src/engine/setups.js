@@ -80,3 +80,29 @@ export function quickSetup(teamsJson, values, { size = 30 } = {}) {
   return { ...base, mode: "quick", pool: orderPool(picked, { marqueeSize: 4, setSize: 4 }),
            rules: { ...base.rules, timerMs: 6000, acceleratedTimerMs: 3500 } };
 }
+
+// History replay: a real past auction (held out from model training). Every franchise starts empty with
+// what it really spent (plus a little slack), as many slots as it really filled and as many overseas
+// slots as it really used. The AI owners remember the real market: they value each player near what
+// they really went for. The AI Scout shows the model's out-of-sample price instead.
+export function historySetup(auction, { marketMemory = 0.85 } = {}) {
+  const teams = auction.teams.map((t) => ({
+    id: t.id, name: t.name, purse: t.purse_lakh, squad: [],
+    squadMax: t.slots, overseasMax: t.overseas_slots, realSpent: t.spent_lakh,
+    plan: makePlan([], t.slots, t.overseas_slots),
+  }));
+  const players = auction.players.map((v, i) => ({
+    ...toPlayer(v, i),
+    id: `h${auction.season}-${i}`,
+    fair: Math.max(v.base_lakh, Math.round(v.real_price_lakh * marketMemory)),
+    scout: v.fair_value_lakh,
+    confidence: "out of sample",
+    realTeam: v.real_team, realPrice: v.real_price_lakh,
+  }));
+  const pool = orderPool(players, { marqueeSize: auction.players.length > 120 ? 12 : 6 });
+  return { mode: "history", teams, pool, rules: { squadMin: 0, squadMax: 25, overseasMax: 8 }, season: auction.season, label: auction.label };
+}
+
+// A team's real buys at a past auction, shaped like squad entries (for "you vs the real franchise").
+export const realBuys = (auction, teamId) => auction.players.filter((p) => p.real_team === teamId)
+  .map((p) => ({ name: p.player, role: p.role, overseas: p.overseas, price: p.real_price_lakh }));

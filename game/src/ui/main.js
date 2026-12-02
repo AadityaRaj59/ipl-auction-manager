@@ -1,7 +1,7 @@
 // Auction room demo: you vs 9 AI owners, on the real engine.
 import { PHASE, createAuction, nextPlayer, placeBid, tick, summary } from "../engine/auction.js";
 import { nextBid, limit, overseasCount } from "../engine/rules.js";
-import { megaSetup, miniSetup, quickSetup } from "../engine/setups.js";
+import { historySetup, megaSetup, miniSetup, quickSetup, realBuys } from "../engine/setups.js";
 import { sound } from "./sound.js";
 import { hostRoom, joinRoom } from "../net/room.js";
 import { mulberry32 } from "../engine/random.js";
@@ -24,6 +24,7 @@ import { simulateSeasons } from "../sim/season.js";
   const ROLE = { batter: "Batter", bowler: "Bowler", allrounder: "All-rounder", keeper: "Wicketkeeper" };
   const band = (l) => [200, 150, 100, 75, 50, 30].find((b) => l >= b) ?? 30;
 
+  let history = null, histIdx = 0;
   let teamsJson = null, values = [], ratings = {}, simProbs = null, tendencies = {}, policy = null, intelLeft = 3, simWorker = null, mode = "mini";
   let s = null, owners = null, rng = null, human = null, humans = [], players = 1, picking = [];
   let stage = null, lotNo = 0, lastDom = null, career = null, careerSetup = null;
@@ -38,6 +39,12 @@ import { simulateSeasons } from "../sim/season.js";
       tendencies = await fetch("./data/tendencies.json").then((r) => (r.ok ? r.json() : { teams: {} })).then((j) => j.teams).catch(() => ({}));
       policy = await fetch("./data/policy.json").then((r) => (r.ok ? r.json() : null)).then((j) => j?.weights ?? null).catch(() => null);
       simProbs = await fetch("./data/sim_probs.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
+      history = await fetch("./data/history.json").then((r) => (r.ok ? r.json() : null)).then((j) => j?.auctions ?? null).catch(() => null);
+      if (history) {
+        histIdx = history.length - 1;
+        $("histYear").innerHTML = history.map((a, i) => `<option value="${i}">${esc(a.label)}</option>`).join("");
+        $("histYear").value = histIdx;
+      } else document.querySelector('.mode[data-mode="history"]')?.setAttribute("disabled", "");
       ratings = await fetch("./data/player_ratings.json").then((r) => (r.ok ? r.json() : { players: {} })).then((j) => j.players).catch(() => ({}));
       const rel = values.filter((v) => !v.source || v.source === "released").length;
       $("loadNote").textContent = `${values.length} real players in the provisional pool: ${rel} released by franchises in November, plus ${values.length - rel} likely entrants (Indian domestic stars and overseas internationals). Base prices are estimates until BCCI publishes the official list.`;
@@ -46,7 +53,9 @@ import { simulateSeasons } from "../sim/season.js";
       // Arrived from the cover with a franchise picked (play.html#kkr): take that seat in the 2027 mini auction.
       // The cover's 3D preview can also pick the auction type (play.html?mode=quick#kkr).
       const qm = new URLSearchParams(location.search).get("mode");
-      if (["mini", "quick", "mega"].includes(qm)) document.querySelector(`.mode[data-mode="${qm}"]`)?.click();
+      if (["mini", "quick", "mega", "history", "career"].includes(qm)) document.querySelector(`.mode[data-mode="${qm}"]`)?.click();
+      // play.html#online: straight to the private room controls.
+      if (location.hash === "#online") { $("hostBtn").scrollIntoView({ block: "center" }); $("hostBtn").focus(); $("hostBtn").classList.add("hot"); }
       const pick = location.hash.slice(1).toUpperCase();
       if (teamsJson.teams.some((t) => t.short === pick)) start(pick);
     } catch (e) {
@@ -64,9 +73,21 @@ import { simulateSeasons } from "../sim/season.js";
     return [...kept, ...values];
   }
 
+  const histAuction = () => history?.[histIdx];
   function renderTeams() {
+    $("histPick").hidden = mode !== "history";
+    if (mode === "history" && histAuction()) {
+      const a = histAuction();
+      $("teams").innerHTML = a.teams.map((t) => {
+        const real = realBuys(a, t.id).slice(0, 3).map((p) => `${p.name} ${money(p.price)}`).join(", ");
+        return `<button class="team" data-id="${esc(t.id)}"><b>${esc(t.id)}</b><span class="full">${esc(t.name)}</span>
+          <span class="money">${money(t.purse_lakh)}</span><span>${t.slots} slots · ${t.overseas_slots} overseas</span>
+          <span class="lbl">What they really bought</span><span class="habit">${esc(real)}${t.slots > 3 ? ` and ${t.slots - 3} more` : ""} (spent ${money(t.spent_lakh)})</span></button>`;
+      }).join("");
+      return;
+    }
     $("teams").innerHTML = teamsJson.teams.map((t) => {
-      const real = mode !== "mega";
+      const real = mode !== "mega";   // mini, quick and career all start from the real 2027 squads
       const purse = real ? Math.round(t.purse_cr * 100) : 13000;
       const slots = real ? t.slots_left : 25;
       const os = real ? t.overseas_slots_left : 8;
@@ -84,6 +105,7 @@ import { simulateSeasons } from "../sim/season.js";
     document.querySelectorAll(".mode").forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-checked", x === b); });
     renderTeams();
   }));
+  $("histYear")?.addEventListener("change", (e) => { histIdx = +e.target.value; renderTeams(); });
   // Pass-and-play: 2-4 friends on one device each pick a franchise, then share the screen.
   document.querySelectorAll(".pcount").forEach((b) => b.addEventListener("click", () => {
     players = +b.dataset.n; picking = [];
@@ -107,13 +129,15 @@ import { simulateSeasons } from "../sim/season.js";
     else { $("pickHint").textContent = ""; start(picking[0], picking.slice(1)); picking = []; }
   });
 
-  const MODE_NAME = { mini: "Mini auction 2027", quick: "Quick auction", mega: "What-if mega auction", career: "Career auction" };
+  const MODE_NAME = { mini: "Mini auction 2027", quick: "Quick auction", mega: "What-if mega auction", career: "Career auction", history: "History replay" };
 
   function start(teamId, friends = []) {
     const seed = (Date.now() % 100000) + 1;
     rng = mulberry32(seed);
-    const setup = careerSetup ?? (mode === "mini" ? miniSetup(teamsJson, values) : mode === "quick" ? quickSetup(teamsJson, values) : megaSetup(megaValues()));
-    if (!careerSetup) career = null;          // a fresh auction starts a fresh career
+    const setup = careerSetup ?? (mode === "mini" || mode === "career" ? miniSetup(teamsJson, values) : mode === "quick" ? quickSetup(teamsJson, values)
+      : mode === "history" ? historySetup(histAuction()) : megaSetup(megaValues()));
+    const manager = mode === "career" && !careerSetup;
+    if (!careerSetup) { career = null; if (manager) mode = "mini"; }   // a fresh auction starts a fresh career
     else mode = "career";
     careerSetup = null;
     s = createAuction(setup);
@@ -129,6 +153,8 @@ import { simulateSeasons } from "../sim/season.js";
     lotNo = 0;
     now = 0; plan = null; speed = 1; passed = false; simAll = false; pauseUntil = 0;
     $("feed").innerHTML = "";
+    if (manager) say(null, "Manager mode. Win the 2027 auction first; then pick your XI, play the season, retain and go again.");
+    if (mode === "history") say(null, `${histAuction().label}. Every team has what it really spent and as many slots as it really filled. The AI owners remember the real market. Can you build a better squad than the real ${teamName(teamId)}?`);
     if (mode === "career") say(null, `Season ${career.season} auction. Squads start from their retentions; every team has the ₹130 cr cap minus what it kept.`);
     say(null, friends.length ? `${MODE_NAME[mode]}. ${room ? "Online room" : "Pass and play"}: ${humans.map((h, i) => `Player ${i + 1} is ${h}`).join(", ")}. ${s.queue.length} players.`
       : `${MODE_NAME[mode]}. You are ${teamName(human)}. ${s.queue.length} players. Good luck.`);
@@ -247,6 +273,7 @@ import { simulateSeasons } from "../sim/season.js";
     } else {
       st.textContent = "UNSOLD"; st.className = "stamp on unsold";
     }
+    if (lot.player.realTeam && !simAll) say(null, `For real: ${lot.player.name} went to ${lot.player.realTeam} for ${money(lot.player.realPrice)}.`);
     renderLive();
     pauseUntil = performance.now() + (simAll ? 0 : 1300);
   }
@@ -259,7 +286,7 @@ import { simulateSeasons } from "../sim/season.js";
     $("pName").textContent = p.name;
     $("pMeta").textContent = `${ROLE[p.role] ?? p.role}${p.overseas ? " · Overseas" : " · India"}`;
     $("pBase").textContent = money(p.base);
-    $("pFair").textContent = money(p.fair);
+    $("pFair").textContent = money(p.scout ?? p.fair);
     $("pConf").textContent = p.confidence ?? "—";
     const rs = p.reasons || [];
     $("pWhy").innerHTML = (rs[0]?.startsWith("base price") ? rs.slice(1, 4) : rs.slice(0, 3)).map((r) => `<li>${esc(r)}</li>`).join("") || "<li>No model reasons for this player.</li>";
@@ -348,16 +375,24 @@ import { simulateSeasons } from "../sim/season.js";
   const onlineTeams = () => (room ? [...room.guests.values()].map((g) => g.team).filter(Boolean) : []);
   function lobbyMsg() {
     const taken = [hostTeam, ...onlineTeams()].filter(Boolean);
-    return { t: "lobby", teams: teamsJson.teams.map((t) => ({ id: t.short, name: t.team, taken: taken.includes(t.short) })), host: hostTeam };
+    return { t: "lobby", mode: mode === "history" ? histAuction()?.label : MODE_NAME[mode], teams: teamsJson.teams.map((t) => ({ id: t.short, name: t.team, taken: taken.includes(t.short) })), host: hostTeam };
   }
+  const joinLink = () => `${location.origin}${location.pathname}#join=${room.code}`;
   function renderLobby() {
     if (!room) return;
+    if (s) { pushRoom(); return; }     // auction running: a late or returning guest just gets the live state
     const list = [...room.guests.values()];
-    $("roomInfo").innerHTML = `Room code <b class="code">${esc(room.code)}</b>. Friends open this page on their phones, tap <b>Join a room</b> and type the code.<br>`
+    $("roomInfo").innerHTML = `Private room <b class="code">${esc(room.code)}</b> · ${esc(lobbyMsg().mode)}<br>Send your friends the link, or they can open this page, tap <b>Join a room</b> and type the code.
+      <span class="share"><input id="roomLink" readonly value="${esc(joinLink())}" aria-label="Join link"><button id="copyLink" class="btn">Copy link</button>${navigator.share ? '<button id="shareLink" class="btn">Share</button>' : ""}</span>`
       + `You: ${hostTeam ? `<b>${esc(hostTeam)}</b>` : "tap a franchise below"} · Friends joined: ${list.length ? list.map((g) => g.team ? `<b>${esc(g.team)}</b>` : "picking…").join(", ") : "none yet"}`;
+    $("copyLink").onclick = () => { $("roomLink").select(); navigator.clipboard?.writeText(joinLink()).catch(() => document.execCommand("copy")); $("copyLink").textContent = "Copied!"; };
+    if ($("shareLink")) $("shareLink").onclick = () => navigator.share({ title: "Purse & Power auction room", text: `Join my IPL auction room ${room.code}`, url: joinLink() }).catch(() => {});
     $("roomStart").disabled = !hostTeam;
     room.broadcast(() => lobbyMsg());
   }
+  const netError = (e, code) => e?.type === "not-found" ? `No room ${esc(code)} found. Check the code, and ask the host to keep the game open.`
+    : e?.type === "network" ? "Could not reach the online relay. Check your internet connection and try again."
+    : `Something went wrong (${esc(e?.type || e?.message || "unknown")}). Try again.`;
   $("hostBtn").addEventListener("click", async () => {
     room?.close();
     room = hostRoom({
@@ -373,7 +408,7 @@ import { simulateSeasons } from "../sim/season.js";
           room.send(id, { t: "bidResult", ok: r.ok, why: r.problems?.[0] ?? "" });
         }
       },
-      onError: (e) => { $("roomInfo").textContent = `Could not open a room (${e.type || e.message}). Online rooms need the game's public page; they may be blocked inside previews.`; },
+      onError: (e) => { $("roomInfo").innerHTML = `Could not open a room. ${netError(e)}`; },
     });
     $("roomPanel").hidden = false; $("roomInfo").textContent = "Opening a room…";
     players = 1; hostTeam = null;
@@ -388,11 +423,11 @@ import { simulateSeasons } from "../sim/season.js";
   function pushRoom() {
     if (!room || !s?.lot) return;
     const lot = s.lot;
-    const feedTop = $("feed").firstChild?.textContent ?? "";
+    const feedTop = ($("feed").firstChild?.innerText ?? "").replace(/\s*\n+\s*/g, " · ");
     room.broadcast((g) => {
       const t = s.teams.find((x) => x.id === g.team);
       return { t: "state", phase: s.phase, round: s.round, lot: { name: lot.player.name, role: lot.player.role, overseas: lot.player.overseas,
-        base: lot.player.base, fair: lot.player.fair, reasons: (lot.player.reasons || []).slice(0, 3) },
+        base: lot.player.base, fair: lot.player.scout ?? lot.player.fair, reasons: (lot.player.reasons || []).slice(0, 3) },
         bid: lot.currentBid, leader: lot.leader, next: nextBid(lot), left: Math.max(0, lot.deadline - now) / lot.timer, closed: lot.closed,
         you: t ? { team: t.id, purse: t.purse, slots: limit(t, s.rules, "squadMax") - t.squad.length, os: limit(t, s.rules, "overseasMax") - overseasCount(t),
           bought: t.bought.map((b) => [b.name, b.price]) } : null, feed: feedTop, sold: s.sold.length, left_lots: s.queue.length };
@@ -436,7 +471,7 @@ import { simulateSeasons } from "../sim/season.js";
   const SAVE_KEY = "pp-save-v1";
   function save() {
     try {
-      localStorage.setItem(SAVE_KEY, JSON.stringify({ v: 1, at: Date.now(), mode, human, humans, owners, lotNo, now, intelLeft, career, s: { ...s, log: [], tendencies: null } }));
+      localStorage.setItem(SAVE_KEY, JSON.stringify({ v: 1, at: Date.now(), mode, histIdx, human, humans, owners, lotNo, now, intelLeft, career, s: { ...s, log: [], tendencies: null } }));
     } catch { /* storage unavailable */ }
   }
   function loadSave() {
@@ -462,7 +497,7 @@ import { simulateSeasons } from "../sim/season.js";
     const j = loadSave();
     if (!j) return;
     career = j.career ?? null;
-    mode = j.mode; human = j.human; humans = j.humans ?? [j.human]; owners = j.owners; lotNo = j.lotNo - 1; now = j.now; s = j.s;
+    mode = j.mode; histIdx = j.histIdx ?? histIdx; human = j.human; humans = j.humans ?? [j.human]; owners = j.owners; lotNo = j.lotNo - 1; now = j.now; s = j.s;
     rng = mulberry32((Date.now() % 100000) + 1);
     const names = Object.fromEntries(Object.entries(PERSONALITIES).map(([k, v]) => [k, v.name.replace(/^The /, "")]));
     stage = buildStage($("stage"), s.teams, owners, human, names, humans.slice(1));
@@ -510,14 +545,16 @@ import { simulateSeasons } from "../sim/season.js";
     clearInterval(timer);
     const sum = summary(s);
     const sold = s.sold;
-    const value = [...sold].sort((a, b) => (b.fair - b.price) - (a.fair - a.price))[0];
-    const over = [...sold].sort((a, b) => (b.price - b.fair) - (a.price - a.fair))[0];
+    const hist = s.mode === "history";
+    const ref = (p) => (hist ? p.realPrice ?? p.fair : p.fair), refWord = hist ? "real price" : "fair";
+    const value = [...sold].sort((a, b) => (ref(b) - b.price) - (ref(a) - a.price))[0];
+    const over = [...sold].sort((a, b) => (b.price - ref(b)) - (a.price - ref(a)))[0];
     const top = [...sold].sort((a, b) => b.price - a.price)[0];
     const big = [...sum].sort((a, b) => b.spent - a.spent)[0];
     const awards = [
       ["Most expensive", top && `${top.name} to ${top.team} for ${money(top.price)}`],
-      ["Best value buy", value && `${value.name} to ${value.team}: ${money(value.price)} vs fair ${money(value.fair)}`],
-      ["Biggest overpay", over && `${over.name} to ${over.team}: ${money(over.price)} vs fair ${money(over.fair)}`],
+      ["Best value buy", value && `${value.name} to ${value.team}: ${money(value.price)} vs ${refWord} ${money(ref(value))}`],
+      ["Biggest overpay", over && `${over.name} to ${over.team}: ${money(over.price)} vs ${refWord} ${money(ref(over))}`],
       ["Biggest spender", big && `${big.id} spent ${money(big.spent)}`],
     ];
     // Fiercest rivalry: the pair of teams with the worst opinion of each other.
@@ -538,6 +575,12 @@ import { simulateSeasons } from "../sim/season.js";
       ["Title favourite", `${fav.id} · ${(100 * odds[fav.id].title).toFixed(0)}% of 1,000 simulated seasons`],
     );
     const myRank = ranked.findIndex((t) => t.id === human) + 1;
+    if (hist) {
+      // You vs what the real franchise bought at that auction, scored the same way.
+      const realDom = dominance(realBuys(histAuction(), human), ratings, s.rules.overseasXI ?? 4);
+      const diff = dom[human].score - realDom.score;
+      awards.unshift(["You vs the real " + human, `Your buys score ${dom[human].score}/100, the real ${human} buys score ${realDom.score}/100. ${diff > 0 ? `You beat history by ${diff}!` : diff < 0 ? `History wins by ${-diff}.` : "Dead level with history."}`]);
+    }
     $("radar").innerHTML = radar([[human, dom[human].parts, "me"], ...(ranked[0].id !== human ? [[ranked[0].id, dom[ranked[0].id].parts, "top"]] : [])])
       + `<p class="caption">Your squad ranks <b>${myRank} of 10</b> with ${dom[human].score}/100. Title chance ${(100 * odds[human].title).toFixed(1)}%, playoffs ${(100 * odds[human].playoffs).toFixed(0)}%.</p>`;
     $("awards").innerHTML = awards.filter((a) => a[1]).map(([h, t]) => `<div class="panel award"><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join("");
@@ -558,12 +601,12 @@ import { simulateSeasons } from "../sim/season.js";
     lastDom = dom;
     if (room) room.broadcast((g) => ({ t: "done", team: g.team, score: dom[g.team]?.score, rank: ranked.findIndex((t) => t.id === g.team) + 1,
       buys: s.teams.find((t) => t.id === g.team)?.bought.map((b) => [b.name, b.price]) ?? [] }));
-    if (humans.length === 1) {
+    if (humans.length === 1 && !hist) {
       if (s.mode === "career" && career) absorbAuction(career, s);
       else career = newCareer(s, ratings, human, 2027);
       saveCareer();
     }
-    $("seasonBtn").hidden = humans.length > 1 || !simProbs;
+    $("seasonBtn").hidden = humans.length > 1 || !simProbs || hist;
     $("seasonBtn").textContent = `Play the ${career?.season ?? 2027} season`;
     pressConference(myRank, sold);
     show("results");
@@ -725,41 +768,76 @@ import { simulateSeasons } from "../sim/season.js";
   }
 
   // ---- online room (guest side): a phone-sized controller ----
-  let guest = null, myGuestTeam = null;
-  function guestShow(html) { $("guestView").innerHTML = html; }
+  // The layout is built once and then only its text changes, so the bid button never moves under a thumb.
+  let guest = null, myGuestTeam = null, guestCode = "", guestBuilt = false;
+  function guestShow(html) { guestBuilt = false; $("guestView").innerHTML = html; }
+  function guestLobby(m) {
+    guestShow(`<h2>Room ${esc(guestCode)}</h2><p class="caption">${esc(m.mode ?? "")}${m.host ? ` · host is ${esc(m.host)}` : ""}</p>
+      <p>${myGuestTeam ? `You are <b>${esc(myGuestTeam)}</b>. Waiting for the host to start…` : "Pick your franchise:"}</p>
+      <div class="guestTeams">${m.teams.map((t) => `<button class="btn${t.id === myGuestTeam ? " hot" : ""}" data-t="${esc(t.id)}" title="${esc(t.name)}" ${t.taken && t.id !== myGuestTeam ? "disabled" : ""}>${esc(t.id)}</button>`).join("")}</div>
+      <p class="muted"><button id="gLeave" class="btn ghost">Leave room</button></p>`);
+    $("guestView").querySelectorAll("[data-t]").forEach((b) => b.addEventListener("click", () => { myGuestTeam = b.dataset.t; guest.send({ t: "pick", team: myGuestTeam }); }));
+    $("gLeave").onclick = leaveRoom;
+  }
+  function guestState(m) {
+    if (!guestBuilt) {
+      $("guestView").innerHTML = `<div class="panel gLot"><span class="caption small" id="gRound"></span><h2 id="gName"></h2><p id="gMeta"></p>
+        <p class="big"><span id="gPrice"></span> <span id="gLeader" class="leader"></span></p>
+        <div class="timer"><i id="gTimer"></i></div>
+        <button id="gBid" class="btn hot gBig"></button><p class="msg" id="gMsg" aria-live="polite"></p></div>
+        <div class="panel"><b id="gTeamName"></b> · <span id="gPurse"></span><p class="muted" id="gBought"></p><p class="muted" id="gFeed"></p></div>
+        <p class="muted"><button id="gLeave" class="btn ghost">Leave room</button></p>`;
+      $("gBid").addEventListener("click", () => { guest.send({ t: "bid" }); $("gMsg").textContent = "Bid sent…"; });
+      $("gLeave").onclick = leaveRoom;
+      guestBuilt = true;
+    }
+    const y = m.you, mine = m.leader && m.leader === y?.team;
+    $("gRound").textContent = m.round === "accelerated" ? "Accelerated round" : `${m.sold} sold · ${m.left_lots} to come`;
+    if ($("gName").textContent !== m.lot.name) $("gMsg").textContent = "";
+    $("gName").textContent = m.lot.name;
+    $("gMeta").textContent = `${ROLE[m.lot.role] ?? m.lot.role} · ${m.lot.overseas ? "Overseas" : "India"} · base ${money(m.lot.base)} · AI Scout ${money(m.lot.fair)}`;
+    $("gPrice").textContent = m.bid == null ? `Opens ${money(m.lot.base)}` : money(m.bid);
+    $("gLeader").textContent = m.leader ? (mine ? "You lead" : m.leader) : "";
+    $("gLeader").classList.toggle("me", !!mine);
+    $("gTimer").style.width = `${(m.closed ? 0 : m.left) * 100}%`;
+    const b = $("gBid");
+    b.disabled = !y || m.closed || mine;
+    b.textContent = y ? (mine ? "You lead" : `${y.team} bid ${money(m.next)}`) : "Watching (no franchise)";
+    $("gTeamName").textContent = y?.team ?? "Spectator";
+    $("gPurse").textContent = y ? `${money(y.purse)} left · ${y.slots} slots · ${y.os} overseas slots` : "";
+    $("gBought").textContent = y?.bought.length ? y.bought.map(([n, p]) => `${n} ${money(p)}`).join(", ") : y ? "No buys yet" : "";
+    $("gFeed").textContent = m.feed ?? "";
+  }
+  function leaveRoom() {
+    guest?.close(); guest = null; myGuestTeam = null;
+    if (location.hash.startsWith("#join")) window.history.replaceState(null, "", location.pathname + location.search);
+    show("pick");
+  }
   $("joinBtn").addEventListener("click", async () => {
-    const code = $("joinCode").value.trim().toUpperCase();
-    if (code.length < 4) return;
-    show("guest"); guestShow(`<p>Joining room <b>${esc(code)}</b>…</p>`);
+    const code = $("joinCode").value.trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+    if (code.length < 5) { $("joinCode").focus(); $("joinCode").setCustomValidity?.("Room codes have 5 characters"); $("joinCode").reportValidity?.(); return; }
+    guest?.close();
+    guestCode = code;
+    show("guest"); guestShow(`<p>Looking for room <b>${esc(code)}</b>…</p>`);
     guest = joinRoom(code, {
       onMessage: (m) => {
-        if (m.t === "lobby") {
-          guestShow(`<h2>Room ${esc(code)}</h2><p>Pick your franchise${myGuestTeam ? ` (you have <b>${esc(myGuestTeam)}</b>; waiting for the host to start)` : ""}:</p>
-            <div class="guestTeams">${m.teams.map((t) => `<button class="btn${t.id === myGuestTeam ? " hot" : ""}" data-t="${esc(t.id)}" ${t.taken && t.id !== myGuestTeam ? "disabled" : ""}>${esc(t.id)}</button>`).join("")}</div>`);
-          $("guestView").querySelectorAll("[data-t]").forEach((b) => b.addEventListener("click", () => { myGuestTeam = b.dataset.t; guest.send({ t: "pick", team: myGuestTeam }); }));
-        } else if (m.t === "state") {
-          const y = m.you;
-          const mine = m.leader && m.leader === y?.team;
-          guestShow(`<div class="panel gLot"><span class="caption small">${esc(m.round === "accelerated" ? "Accelerated round" : `${m.sold} sold · ${m.left_lots} to come`)}</span>
-            <h2>${esc(m.lot.name)}</h2><p>${esc(ROLE[m.lot.role] ?? m.lot.role)} · ${m.lot.overseas ? "Overseas" : "India"} · base ${money(m.lot.base)} · fair ${money(m.lot.fair)}</p>
-            <p class="big">${m.bid == null ? `Opens ${money(m.lot.base)}` : money(m.bid)} <span class="leader${mine ? " me" : ""}">${m.leader ? (mine ? "You lead" : esc(m.leader)) : ""}</span></p>
-            <div class="timer"><i style="width:${(m.closed ? 0 : m.left) * 100}%"></i></div>
-            <button id="gBid" class="btn hot gBig" ${m.closed || mine ? "disabled" : ""}>${esc(y?.team ?? "")} bid ${money(m.next)}</button>
-            <p class="msg" id="gMsg"></p></div>
-            <div class="panel"><b>${esc(y?.team ?? "")}</b> · ${money(y?.purse)} left · ${y?.slots} slots · ${y?.os} overseas slots
-            <p class="muted">${y?.bought.length ? y.bought.map(([n, p]) => `${esc(n)} ${money(p)}`).join(", ") : "No buys yet"}</p><p class="muted">${esc(m.feed)}</p></div>`);
-          $("gBid")?.addEventListener("click", () => guest.send({ t: "bid" }));
-        } else if (m.t === "bidResult" && !m.ok) {
-          const el = $("gMsg"); if (el) el.textContent = `Can't bid: ${m.why}.`;
-        } else if (m.t === "done") {
+        if (m.t === "lobby") guestLobby(m);
+        else if (m.t === "start") guestShow(`<p>The auction is starting…</p>`);
+        else if (m.t === "state") guestState(m);
+        else if (m.t === "bidResult") { const el = $("gMsg"); if (el) el.textContent = m.ok ? "Your bid is in!" : `Can't bid: ${m.why}.`; }
+        else if (m.t === "done") {
           guestShow(`<div class="panel"><h2>Hammer down</h2><p>${esc(m.team)} finished <b>${m.rank} of 10</b> with a squad score of <b>${m.score}</b>/100.</p>
-            <p>${m.buys.map(([n, p]) => `${esc(n)} ${money(p)}`).join(", ") || "No buys."}</p></div>`);
+            <p>${m.buys.map(([n, p]) => `${esc(n)} ${money(p)}`).join(", ") || "No buys."}</p><p><button id="gLeave" class="btn">Back to the start</button></p></div>`);
+          $("gLeave").onclick = leaveRoom;
         }
       },
-      onClose: () => guestShow(`<p>The host closed the room.</p>`),
-      onError: (e) => guestShow(`<p>Could not join room ${esc(code)} (${esc(e.type || e.message)}). Check the code and that the host is on the game's public page.</p>`),
+      onClose: () => { guestShow(`<p>The host closed the room.</p><p><button id="gLeave" class="btn">Back to the start</button></p>`); $("gLeave").onclick = leaveRoom; },
+      onError: (e) => { guestShow(`<p>${netError(e, code)}</p><p><button id="gRetry" class="btn hot">Try again</button> <button id="gLeave" class="btn ghost">Back</button></p>`);
+        $("gRetry").onclick = () => $("joinBtn").click(); $("gLeave").onclick = leaveRoom; },
     });
+    try { await guest.ready; if (!guestBuilt && $("guestView").textContent.startsWith("Looking")) guestShow(`<p>Connected to room <b>${esc(code)}</b>. Waiting for the host…</p>`); } catch { /* onError showed it */ }
   });
+  $("joinCode").addEventListener("input", () => $("joinCode").setCustomValidity?.(""));
 
   // Join link: play.html#join=ABCDE
   const jm = location.hash.match(/join=([A-Z0-9]+)/i);
