@@ -1,7 +1,8 @@
 // Auction room demo: you vs 9 AI owners, on the real engine.
 import { PHASE, createAuction, nextPlayer, placeBid, tick, summary } from "../engine/auction.js";
 import { nextBid, limit, overseasCount } from "../engine/rules.js";
-import { megaSetup, miniSetup } from "../engine/setups.js";
+import { megaSetup, miniSetup, quickSetup } from "../engine/setups.js";
+import { sound } from "./sound.js";
 import { mulberry32 } from "../engine/random.js";
 import { PERSONALITIES, assignOwners, planAiBid, updateGrudges } from "../ai/owners.js";
 import { line } from "../ai/lines.js";
@@ -34,6 +35,7 @@ import { simulateSeasons } from "../sim/season.js";
       const rel = values.filter((v) => !v.source || v.source === "released").length;
       $("loadNote").textContent = `${values.length} real players in the provisional pool: ${rel} released by franchises in November, plus ${values.length - rel} likely entrants (Indian domestic stars and overseas internationals). Base prices are estimates until BCCI publishes the official list.`;
       renderTeams();
+      showResume();
       // Arrived from the cover with a franchise picked (play.html#kkr): take that seat in the 2027 mini auction.
       const pick = location.hash.slice(1).toUpperCase();
       if (teamsJson.teams.some((t) => t.short === pick)) start(pick);
@@ -54,10 +56,11 @@ import { simulateSeasons } from "../sim/season.js";
 
   function renderTeams() {
     $("teams").innerHTML = teamsJson.teams.map((t) => {
-      const purse = mode === "mini" ? Math.round(t.purse_cr * 100) : 13000;
-      const slots = mode === "mini" ? t.slots_left : 25;
-      const os = mode === "mini" ? t.overseas_slots_left : 8;
-      const plan = mode === "mini" ? t.plan : makePlan([], 25, 8);
+      const real = mode !== "mega";
+      const purse = real ? Math.round(t.purse_cr * 100) : 13000;
+      const slots = real ? t.slots_left : 25;
+      const os = real ? t.overseas_slots_left : 8;
+      const plan = real ? t.plan : makePlan([], 25, 8);
       const chips = plan.map((i) => `<li class="${i.must ? "must" : ""}">${esc(itemLabel(i))}${i.must ? (i.must === i.count ? " · must" : ` · ${i.must} must`) : ""}</li>`).join("");
       return `<button class="team" data-id="${esc(t.short)}"><b>${esc(t.short)}</b><span class="full">${esc(t.team)}</span>
         <span class="money">${money(purse)}</span><span>${slots} slots · ${os} overseas</span>
@@ -72,10 +75,12 @@ import { simulateSeasons } from "../sim/season.js";
   }));
   $("teams").addEventListener("click", (e) => { const b = e.target.closest(".team"); if (b) start(b.dataset.id); });
 
+  const MODE_NAME = { mini: "Mini auction 2027", quick: "Quick auction", mega: "What-if mega auction" };
+
   function start(teamId) {
     const seed = (Date.now() % 100000) + 1;
     rng = mulberry32(seed);
-    const setup = mode === "mini" ? miniSetup(teamsJson, values) : megaSetup(megaValues());
+    const setup = mode === "mini" ? miniSetup(teamsJson, values) : mode === "quick" ? quickSetup(teamsJson, values) : megaSetup(megaValues());
     s = createAuction(setup);
     s.teams.forEach((t) => (t.startPurse = t.purse));
     human = teamId;
@@ -86,7 +91,7 @@ import { simulateSeasons } from "../sim/season.js";
     lotNo = 0;
     now = 0; plan = null; speed = 1; passed = false; simAll = false; pauseUntil = 0;
     $("feed").innerHTML = "";
-    say(null, `${mode === "mini" ? "Mini auction 2027" : "What-if mega auction"}. You are ${teamName(human)}. ${s.queue.length} players. Good luck.`);
+    say(null, `${MODE_NAME[mode]}. You are ${teamName(human)}. ${s.queue.length} players. Good luck.`);
     nextPlayer(s, now);
     show("room");
     renderLot();
@@ -122,7 +127,8 @@ import { simulateSeasons } from "../sim/season.js";
       updateGrudges(s, owners);
       passed = false; speed = simAll ? 400 : 1; plan = null;
       nextPlayer(s, now);
-      if (s.phase === PHASE.RESULTS) return finish();
+      if (s.phase === PHASE.RESULTS) { clearSave(); return finish(); }
+      if (!simAll) save();
       if (s.round === "accelerated" && !s._accSaid) {
         s._accSaid = true; say(null, "Accelerated round: unsold players come back, faster.");
       }
@@ -146,7 +152,7 @@ import { simulateSeasons } from "../sim/season.js";
     if (!plan.none && plan.at <= target && plan.at <= lot.deadline) {
       now = plan.at;
       const r = placeBid(s, plan.teamId, now);
-      if (r.ok && !simAll) stage.bid(plan.teamId, money(lot.currentBid));
+      if (r.ok && !simAll) { stage.bid(plan.teamId, money(lot.currentBid)); sound.bid(); }
       if (r.ok && !simAll && rng() < 0.35) {
         const id = plan.teamId, t = s.teams.find((x) => x.id === id);
         const prev = lot.bids.at(-2)?.team ?? "";
@@ -165,7 +171,10 @@ import { simulateSeasons } from "../sim/season.js";
   function hammerFell() {
     const lot = s.lot;
     const st = $("stamp");
-    if (!simAll) stage.hammer(s.phase === PHASE.SOLD, lot.leader === human ? "you" : lot.leader, money(lot.currentBid));
+    if (!simAll) {
+      stage.hammer(s.phase === PHASE.SOLD, lot.leader === human ? "you" : lot.leader, money(lot.currentBid));
+      (s.phase === PHASE.SOLD ? sound.sold : sound.unsold)();
+    }
     if (s.phase === PHASE.SOLD) {
       st.textContent = "SOLD!"; st.className = "stamp on";
       const w = lot.leader;
@@ -221,7 +230,11 @@ import { simulateSeasons } from "../sim/season.js";
     const bar = $("timerBar");
     bar.style.width = `${(lot.closed ? 0 : left) * 100}%`;
     bar.classList.toggle("low", left < 0.3);
-    if (!lot.closed && !simAll) stage.countdown(left, lot.leader);
+    if (!lot.closed && !simAll) {
+      stage.countdown(left, lot.leader);
+      const tickNo = Math.ceil(left * 10);   // tick on the last three tenths of the clock
+      if (left < 0.3 && tickNo !== lot._tick) { lot._tick = tickNo; sound.tick(); }
+    }
     const nb = nextBid(lot);
     const b = $("bidBtn");
     b.textContent = `Bid ${money(nb)}`;
@@ -244,7 +257,7 @@ import { simulateSeasons } from "../sim/season.js";
   $("bidBtn").addEventListener("click", () => {
     if (!s?.lot) return;
     const r = placeBid(s, human, now);
-    if (r.ok) stage.bid(human, money(s.lot.currentBid));
+    if (r.ok) { stage.bid(human, money(s.lot.currentBid)); sound.bid(); }
     $("bidMsg").textContent = r.ok ? "" : `Can't bid: ${r.problems[0]}.`;
     plan = null;
     renderLive();
@@ -253,7 +266,48 @@ import { simulateSeasons } from "../sim/season.js";
   $("simBtn").addEventListener("click", () => {
     owners[human] = { teamId: human, kind: "autopilot", grudgeAgainst: null };
     simAll = true; speed = 400; $("bidMsg").textContent = "Simulating the rest of the auction…"; });
-  $("againBtn").addEventListener("click", () => { clearInterval(timer); s = null; show("pick"); });
+  $("againBtn").addEventListener("click", () => { clearInterval(timer); s = null; show("pick"); showResume(); });
+
+  // ---- save and resume (localStorage; a blocked or full storage just means no resume) ----
+  const SAVE_KEY = "pp-save-v1";
+  function save() {
+    try {
+      localStorage.setItem(SAVE_KEY, JSON.stringify({ v: 1, at: Date.now(), mode, human, owners, lotNo, now, s: { ...s, log: [] } }));
+    } catch { /* storage unavailable */ }
+  }
+  function loadSave() {
+    try { const j = JSON.parse(localStorage.getItem(SAVE_KEY)); return j?.v === 1 && j.s?.phase !== PHASE.RESULTS ? j : null; } catch { return null; }
+  }
+  function clearSave() { try { localStorage.removeItem(SAVE_KEY); } catch { /* ignore */ } }
+  function showResume() {
+    const j = loadSave(), box = $("resumeBox");
+    if (!box) return;
+    box.hidden = !j;
+    if (j) $("resumeText").textContent = `${MODE_NAME[j.mode] ?? j.mode} as ${j.human}: ${j.s.sold.length} sold, ${j.s.queue.length + 1} to go. Saved ${new Date(j.at).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })}.`;
+  }
+  function resume() {
+    const j = loadSave();
+    if (!j) return;
+    mode = j.mode; human = j.human; owners = j.owners; lotNo = j.lotNo - 1; now = j.now; s = j.s;
+    rng = mulberry32((Date.now() % 100000) + 1);
+    const names = Object.fromEntries(Object.entries(PERSONALITIES).map(([k, v]) => [k, v.name.replace(/^The /, "")]));
+    stage = buildStage($("stage"), s.teams, owners, human, names);
+    plan = null; speed = 1; passed = false; simAll = false; pauseUntil = 0;
+    // Restart the current lot cleanly: nobody has bid on it yet.
+    if (s.lot && !s.lot.closed) Object.assign(s.lot, { currentBid: null, leader: null, bids: [], deadline: now + s.lot.timer, walkAway: undefined });
+    $("feed").innerHTML = "";
+    say(null, `Welcome back. ${MODE_NAME[mode]}, you are ${teamName(human)}.`);
+    show("room"); renderLot();
+    clearInterval(timer); timer = setInterval(loop, 100);
+  }
+  $("resumeBtn")?.addEventListener("click", resume);
+  $("discardBtn")?.addEventListener("click", () => { clearSave(); showResume(); });
+  const muteBtn = $("muteBtn");
+  if (muteBtn) {
+    const label = () => (muteBtn.textContent = sound.muted ? "Sound off" : "Sound on");
+    label();
+    muteBtn.addEventListener("click", () => { sound.toggle(); label(); });
+  }
 
   function planScore(team) {
     const n = openNeeds(team);

@@ -67,3 +67,16 @@ export function miniSetup(teamsJson, values) {
   const pool = orderPool(values.map(toPlayer), { marqueeSize: 6 });
   return { mode: "mini", teams, pool, rules };
 }
+
+// Quick auction: the 2027 mini auction cut to 30 players (the best of each role) with faster timers.
+// About 10 minutes for a human.
+export function quickSetup(teamsJson, values, { size = 30 } = {}) {
+  const base = miniSetup(teamsJson, values);
+  const byRole = Object.fromEntries(ROLE_ORDER.map((r) => [r, base.pool.filter((p) => p.role === r).sort((a, b) => b.fair - a.fair)]));
+  const share = { batter: 0.3, keeper: 0.1, allrounder: 0.25, bowler: 0.35 };
+  let picked = ROLE_ORDER.flatMap((r) => byRole[r].slice(0, Math.round(size * share[r])));
+  const rest = base.pool.filter((p) => !picked.includes(p)).sort((a, b) => b.fair - a.fair);
+  picked = [...picked, ...rest].slice(0, size);
+  return { ...base, mode: "quick", pool: orderPool(picked, { marqueeSize: 4, setSize: 4 }),
+           rules: { ...base.rules, timerMs: 6000, acceleratedTimerMs: 3500 } };
+}

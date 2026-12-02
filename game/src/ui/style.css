@@ -148,3 +148,10 @@ tr.me{background:var(--sky)}
 td.parts{white-space:nowrap}
 td.parts span{display:inline-block;min-width:2.2em;text-align:right;font-variant-numeric:tabular-nums}
 @media(max-width:520px){.radar{grid-template-columns:1fr}.radar .caption{grid-column:1;grid-row:auto}}
+.resume{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 16px}
+.resume span{flex:1 1 260px}
+.stage.slam{animation:flash .6s ease-out}
+@keyframes flash{0%{background-color:var(--yellow)}100%{background-color:inherit}}
+.seat.won{animation:won .9s ease-out}
+@keyframes won{0%,60%{filter:drop-shadow(0 0 0 var(--orange)) drop-shadow(0 0 14px var(--orange))}100%{filter:none}}
+@media(prefers-reduced-motion:reduce){.stage.slam,.seat.won{animation:none}}

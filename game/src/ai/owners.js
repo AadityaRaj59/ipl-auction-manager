@@ -128,7 +128,9 @@ export function planAiBid(state, owners, now, rng) {
   if (!keen.length) return null;
   const pick = keen[Math.floor(rng() * keen.length)];
   // Owners wait 0.5-2 s so the room feels human; the Old Fox waits longer.
-  const wait = uniform(rng, 500, 2000) * (pick.kind === "oldfox" ? 1.5 : 1);
+  // Faster clocks (quick auction) mean faster paddles.
+  const pace = Math.min(1, (state.rules.timerMs ?? 10000) / 10000);
+  const wait = uniform(rng, 500, 2000) * pace * (pick.kind === "oldfox" ? 1.5 : 1);
   return { teamId: pick.teamId, at: now + wait, amount };
 }
 

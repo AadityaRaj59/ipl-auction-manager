@@ -139,7 +139,11 @@ export function buildStage(el, teams, owners, humanId, names) {
     },
     hammer(sold, id, priceText) {
       el.classList.remove("slam"); void el.offsetWidth; el.classList.add("slam");
-      if (sold) sayA(`SOLD to ${id} for ${priceText}!`);
+      if (sold) {
+        sayA(`SOLD to ${id} for ${priceText}!`);
+        const w = seat(id === "you" ? humanId : id);
+        if (w) { w.classList.remove("won"); void w.offsetWidth; w.classList.add("won"); }
+      }
       else sayA("No bids? Unsold!");
       const bang = el.querySelector("#aBang");
       bang.textContent = sold ? "BANG!" : "THUD.";
