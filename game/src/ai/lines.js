@@ -250,6 +250,25 @@ export const LINES = {
       "Nicely done, {team}. Very nicely.",
     ],
   },
+  learner: {
+    bid: ["Policy says {price}.", "{price}. Trained on this exact spot.", "Bidding {price}. Confidence: high.", "Practice auctions say {price}.",
+          "{price}. I have seen this lot a thousand times.", "Updating estimate... {price}.", "{price}. The gradient points up.",
+          "My training says {player} is worth it. {price}."],
+    taunt: ["{team}, you bid like an untrained model. {price}.", "{team} is predictable. {price}.", "I simulated {team} folding here. {price}.",
+            "{team}, I learned from your mistakes. {price}.", "Expected behaviour from {team}. Countered. {price}."],
+    win: ["{player} acquired. Reward up.", "As trained.", "{player} at {price}. Policy validated.", "One more data point in my favour.",
+          "Signed. Squad strength increasing.", "{player}. Learned that move in practice."],
+    lose: ["Above my learned limit. Released.", "{team} overpaid by my estimate.", "Noted. Retraining tonight.", "{price} exceeds policy.",
+           "Fine. The next lot has higher expected value.", "Walk-away reached. No regrets, no feelings."],
+    praise: ["Efficient, {team}. I will copy that.", "{team} played that well.", "Good move, {team}. Adding it to my training data.",
+             "{team} found the optimal bid."],
+    panic: ["Squad constraint active. Raising limit. {price}.", "Must fill slots. {price}.", "Empty slots lower my reward. {price}.",
+            "Constraint mode: {price}."],
+    overpay: ["{team} paid {price}. My model says {fair}.", "That bid by {team} was outside the training range.", "{team} just funded my bargains.",
+              "Recording {team}'s overpay for future use."],
+    bargain: ["{player} at {price}. That one got past me.", "{team} found value I missed.", "Bargain detected after the fact. Recalibrating.",
+              "Good price, {team}."],
+  },
 };
 
 // Pick a line for this owner kind and event, avoiding the last few lines it used.

@@ -4,8 +4,9 @@
 //   capped at what the team can afford while keeping money for its minimum squad.
 import { limit, maxAffordable, nextBid, overseasCount, canBid } from "../engine/rules.js";
 import { uniform } from "../engine/random.js";
-import { planMultiplier } from "./plan.js";
+import { planItemFor, planMultiplier } from "./plan.js";
 import { updateRelations } from "./relations.js";
+import { bluffBid, dealBlocks, tendencyMultiplier } from "./mind.js";
 
 export const PERSONALITIES = {
   showman:   { name: "The Showman",       style: "Loud, star-obsessed" },
@@ -15,13 +16,15 @@ export const PERSONALITIES = {
   youth:     { name: "The Youth Scout",   style: "Patient" },
   oldfox:    { name: "The Old Fox",       style: "Quiet, cunning" },
 };
+PERSONALITIES.learner = { name: "The Machine", style: "Self-taught over thousands of practice auctions" };
 const ORDER = Object.keys(PERSONALITIES);
 // Plays the human's team when they choose "Sim to the end": follows the plan, no personality.
 PERSONALITIES.autopilot = { name: "Autopilot (you)", style: "Follows your shopping list" };
 
 // Give the 9 AI teams personalities (each of the 6 used at least once).
 export function assignOwners(teams, humanTeamId, rng) {
-  const ai = teams.filter((t) => t.id !== humanTeamId);
+  const humans = new Set([].concat(humanTeamId ?? []));   // one human, or several on one device
+  const ai = teams.filter((t) => !humans.has(t.id));
   const kinds = [...ORDER, ...ORDER].slice(0, ai.length);
   for (let i = kinds.length - 1; i > 0; i--) {           // seeded shuffle
     const j = Math.floor(rng() * (i + 1));
@@ -90,6 +93,24 @@ export function rivalryMultiplier(state, owner, leader) {
   return v < -30 ? 1 + Math.min(0.1, (-v - 30) / 500) : 1;
 }
 
+// The Machine: a walk-away rule whose weights were learned by self-play (scripts/train_bidder.js ->
+// policy.json). walk-away = fair x exp(weights . features).
+export const POLICY_FEATURES = ["bias", "must", "onList", "offList", "wealth", "marquee", "late", "mustFill"];
+export const DEFAULT_POLICY = [0, 0.4, 0.25, -0.35, 0.5, 0, 0.1, 0.2];
+export function learnedFeatures(state, team, player, ctx) {
+  const item = planItemFor(team, player);
+  const belowMin = limit(team, state.rules, "squadMin") - team.squad.length;
+  const w = wealthMultiplier(state, team, { kind: "x" });
+  return [1, item && item.mustLeft > 0 ? 1 : 0, item && item.role !== "any" ? 1 : 0, item ? 0 : 1,
+          Math.log(w * w), ctx.isMarquee ? 1 : 0, ctx.lateInAuction ? 1 : 0, belowMin > 0 && belowMin >= ctx.slotsLeft - 1 ? 1 : 0];
+}
+export function learnedMultiplier(state, team, owner, player, ctx) {
+  if (needMultiplier(team, player, state.rules) === 0) return 0;   // no slot / overseas cap reached
+  const wts = state.policy ?? DEFAULT_POLICY;
+  const f = learnedFeatures(state, team, player, ctx);
+  return Math.exp(f.reduce((a, x, i) => a + x * (wts[i] ?? 0), 0));
+}
+
 // Walk-away price for this owner on the current lot (computed once per lot, then cached).
 export function walkAway(state, owner, rng) {
   const lot = state.lot;
@@ -106,9 +127,14 @@ export function walkAway(state, owner, rng) {
     accelerated: state.round === "accelerated",
     lateInAuction: state.sold.length / total > 0.7,
   };
+  if (owner.kind === "learner") {
+    const max = Math.min(p.fair * learnedMultiplier(state, team, owner, p, ctx), p.fair * 2.5, maxAffordable(team, state.rules));
+    lot.walkAway[owner.teamId] = Math.floor(max);
+    return lot.walkAway[owner.teamId];
+  }
   const noise = owner.kind === "moneyball" ? uniform(rng, 0.9, 1.0) : uniform(rng, 0.9, 1.1);
   let max = p.fair * needMultiplier(team, p, state.rules) * personalityMultiplier(owner, p, ctx)
-    * wealthMultiplier(state, team, owner) * noise;
+    * wealthMultiplier(state, team, owner) * tendencyMultiplier(state, owner, p) * noise;
   // Hard ceiling so stacked multipliers can't run away: 2x fair value (2.5x for the Showman on a marquee lot).
   max = Math.min(max, p.fair * (owner.kind === "showman" && ctx.isMarquee ? 2.5 : 2.0));
   max = Math.min(max, maxAffordable(team, state.rules));
@@ -123,9 +149,13 @@ export function planAiBid(state, owners, now, rng) {
   const amount = nextBid(lot);
   const keen = Object.values(owners).filter((o) => {
     const team = state.teams.find((t) => t.id === o.teamId);
-    return canBid(team, lot, amount, state.rules) && walkAway(state, o, rng) * rivalryMultiplier(state, o, lot.leader) >= amount;
+    return canBid(team, lot, amount, state.rules) && !dealBlocks(state, o)
+      && walkAway(state, o, rng) * rivalryMultiplier(state, o, lot.leader) >= amount;
   });
-  if (!keen.length) return null;
+  if (!keen.length) {
+    const b = state.mindGames ? bluffBid(state, owners, (o) => walkAway(state, o, rng), rng) : null;
+    return b ? { ...b, at: now + uniform(rng, 600, 1500) } : null;
+  }
   const pick = keen[Math.floor(rng() * keen.length)];
   // Owners wait 0.5-2 s so the room feels human; the Old Fox waits longer.
   // Faster clocks (quick auction) mean faster paddles.

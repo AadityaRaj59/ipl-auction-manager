@@ -7,9 +7,12 @@ import { mulberry32 } from "../engine/random.js";
 import { PERSONALITIES, assignOwners, planAiBid, updateGrudges } from "../ai/owners.js";
 import { line } from "../ai/lines.js";
 import { bidMood, createRelations, opinion } from "../ai/relations.js";
+import { checkDeals, intelReport, offerDeal } from "../ai/mind.js";
+import { walkAway } from "../ai/owners.js";
 import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
 import { buildStage } from "./stage.js";
-import { PARTS, PART_LABEL, dominance } from "../sim/strength.js";
+import { PARTS, PART_LABEL, dominance, ratePlayer } from "../sim/strength.js";
+import { lineup, playMatch, prepareProbs } from "../sim/match.js";
 import { simulateSeasons } from "../sim/season.js";
 
 {
@@ -19,9 +22,9 @@ import { simulateSeasons } from "../sim/season.js";
   const ROLE = { batter: "Batter", bowler: "Bowler", allrounder: "All-rounder", keeper: "Wicketkeeper" };
   const band = (l) => [200, 150, 100, 75, 50, 30].find((b) => l >= b) ?? 30;
 
-  let teamsJson = null, values = [], ratings = {}, simProbs = null, simWorker = null, mode = "mini";
-  let s = null, owners = null, rng = null, human = null;
-  let stage = null, lotNo = 0;
+  let teamsJson = null, values = [], ratings = {}, simProbs = null, tendencies = {}, policy = null, intelLeft = 3, simWorker = null, mode = "mini";
+  let s = null, owners = null, rng = null, human = null, humans = [], players = 1, picking = [];
+  let stage = null, lotNo = 0, lastDom = null;
   let now = 0, plan = null, speed = 1, passed = false, simAll = false, pauseUntil = 0, timer = null;
 
   async function load() {
@@ -30,6 +33,8 @@ import { simulateSeasons } from "../sim/season.js";
       teamsJson = await t.json();
       values = await v.json();
       // Ratings are optional: without them the results screen guesses from roles.
+      tendencies = await fetch("./data/tendencies.json").then((r) => (r.ok ? r.json() : { teams: {} })).then((j) => j.teams).catch(() => ({}));
+      policy = await fetch("./data/policy.json").then((r) => (r.ok ? r.json() : null)).then((j) => j?.weights ?? null).catch(() => null);
       simProbs = await fetch("./data/sim_probs.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
       ratings = await fetch("./data/player_ratings.json").then((r) => (r.ok ? r.json() : { players: {} })).then((j) => j.players).catch(() => ({}));
       const rel = values.filter((v) => !v.source || v.source === "released").length;
@@ -64,7 +69,8 @@ import { simulateSeasons } from "../sim/season.js";
       const chips = plan.map((i) => `<li class="${i.must ? "must" : ""}">${esc(itemLabel(i))}${i.must ? (i.must === i.count ? " · must" : ` · ${i.must} must`) : ""}</li>`).join("");
       return `<button class="team" data-id="${esc(t.short)}"><b>${esc(t.short)}</b><span class="full">${esc(t.team)}</span>
         <span class="money">${money(purse)}</span><span>${slots} slots · ${os} overseas</span>
-        <span class="lbl">Shopping list</span><ul class="plan">${chips}</ul></button>`;
+        <span class="lbl">Shopping list</span><ul class="plan">${chips}</ul>
+        ${tendencies[t.short]?.known_for?.length ? `<span class="habit">Auction habit: ${esc(tendencies[t.short].known_for[0])}</span>` : ""}</button>`;
     }).join("");
   }
 
@@ -73,27 +79,49 @@ import { simulateSeasons } from "../sim/season.js";
     document.querySelectorAll(".mode").forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-checked", x === b); });
     renderTeams();
   }));
-  $("teams").addEventListener("click", (e) => { const b = e.target.closest(".team"); if (b) start(b.dataset.id); });
+  // Pass-and-play: 2-4 friends on one device each pick a franchise, then share the screen.
+  document.querySelectorAll(".pcount").forEach((b) => b.addEventListener("click", () => {
+    players = +b.dataset.n; picking = [];
+    document.querySelectorAll(".pcount").forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-checked", x === b); });
+    document.querySelectorAll(".team").forEach((x) => x.classList.remove("picked"));
+    $("pickHint").textContent = players > 1 ? `Player 1, pick your franchise (then pass the device).` : "";
+  }));
+  $("teams").addEventListener("click", (e) => {
+    const b = e.target.closest(".team");
+    if (!b) return;
+    if (players === 1) return start(b.dataset.id);
+    if (picking.includes(b.dataset.id)) return;
+    picking.push(b.dataset.id); b.classList.add("picked");
+    if (picking.length < players) $("pickHint").textContent = `Player ${picking.length + 1}, pick your franchise.`;
+    else { $("pickHint").textContent = ""; start(picking[0], picking.slice(1)); picking = []; }
+  });
 
   const MODE_NAME = { mini: "Mini auction 2027", quick: "Quick auction", mega: "What-if mega auction" };
 
-  function start(teamId) {
+  function start(teamId, friends = []) {
     const seed = (Date.now() % 100000) + 1;
     rng = mulberry32(seed);
     const setup = mode === "mini" ? miniSetup(teamsJson, values) : mode === "quick" ? quickSetup(teamsJson, values) : megaSetup(megaValues());
     s = createAuction(setup);
     s.teams.forEach((t) => (t.startPurse = t.purse));
-    human = teamId;
-    owners = assignOwners(s.teams, human, rng);
+    human = teamId; humans = [teamId, ...friends];
+    owners = assignOwners(s.teams, humans, rng);
     s.relations = createRelations(s.teams.map((t) => t.id));
+    s.tendencies = tendencies; s.policy = policy; s.mindGames = true; s.deals = [];
+    intelLeft = mode === "quick" ? 2 : 3;
     const names = Object.fromEntries(Object.entries(PERSONALITIES).map(([k, v]) => [k, v.name.replace(/^The /, "")]));
-    stage = buildStage($("stage"), s.teams, owners, human, names);
+    stage = buildStage($("stage"), s.teams, owners, human, names, friends);
+    renderFriendButtons();
     lotNo = 0;
     now = 0; plan = null; speed = 1; passed = false; simAll = false; pauseUntil = 0;
     $("feed").innerHTML = "";
-    say(null, `${MODE_NAME[mode]}. You are ${teamName(human)}. ${s.queue.length} players. Good luck.`);
+    say(null, friends.length ? `${MODE_NAME[mode]}. Pass and play: ${humans.map((h, i) => `Player ${i + 1} is ${h}`).join(", ")}. ${s.queue.length} players.`
+      : `${MODE_NAME[mode]}. You are ${teamName(human)}. ${s.queue.length} players. Good luck.`);
     nextPlayer(s, now);
     show("room");
+    const deal = friends.length ? null : offerDeal(s, owners, human, rng);
+    if (deal) { s.deals.push(deal); }
+    renderDeal();
     renderLot();
     clearInterval(timer);
     timer = setInterval(loop, 100);
@@ -103,7 +131,7 @@ import { simulateSeasons } from "../sim/season.js";
   const me = () => s.teams.find((t) => t.id === human);
 
   function show(id) {
-    ["pick", "room", "results"].forEach((x) => ($(x).hidden = x !== id));
+    ["pick", "room", "results", "season"].forEach((x) => ($(x).hidden = x !== id));
     window.scrollTo({ top: 0 });
   }
 
@@ -153,7 +181,14 @@ import { simulateSeasons } from "../sim/season.js";
       now = plan.at;
       const r = placeBid(s, plan.teamId, now);
       if (r.ok && !simAll) { stage.bid(plan.teamId, money(lot.currentBid)); sound.bid(); }
-      if (r.ok && !simAll && rng() < 0.35) {
+      if (r.ok) {
+        const ev = checkDeals(s, plan.teamId, human);
+        if (ev && !simAll) { say(plan.teamId, `Deal? What deal? ${lot.player.name} is fair game.`); say(null, `${plan.teamId} broke your backroom deal. Your relationship with them drops.`); renderDeal(); }
+      }
+      if (r.ok && !simAll && plan.bluff) {
+        const prev = lot.bids.at(-2)?.team ?? "";
+        say(plan.teamId, line(owners[plan.teamId].kind, "taunt", { player: lot.player.name, price: money(lot.currentBid), fair: money(lot.player.fair), team: prev === human ? "you" : prev }, rng));
+      } else if (r.ok && !simAll && rng() < 0.35) {
         const id = plan.teamId, t = s.teams.find((x) => x.id === id);
         const prev = lot.bids.at(-2)?.team ?? "";
         const short = limit(t, s.rules, "squadMax") - t.squad.length <= 2 || t.purse / t.startPurse < 0.12;
@@ -214,7 +249,10 @@ import { simulateSeasons } from "../sim/season.js";
     $("bidMsg").textContent = "";
     const fits = s.teams.filter((t) => t.id !== human && planItemFor(t, p) && planItemFor(t, p).role !== "any").map((t) => t.id);
     const mine = planItemFor(me(), p);
-    $("pFit").innerHTML = (mine && mine.role !== "any" ? `<span class="fitMe">On your list: ${esc(itemLabel(mine, 1))}</span> ` : "")
+    const promised = (s.deals ?? []).find((d) => d.status === "active" && d.aiPlayer === p.id);
+    $("intelBtn").textContent = `Intel (${intelLeft})`; $("intelBtn").disabled = intelLeft <= 0;
+    $("pFit").innerHTML = (promised ? `<span class="warn">You promised ${esc(promised.ai)} you'd leave this player.</span> ` : "")
+      + (mine && mine.role !== "any" ? `<span class="fitMe">On your list: ${esc(itemLabel(mine, 1))}</span> ` : "")
       + (fits.length ? `Also on the lists of ${fits.map(esc).join(", ")}` : "Not on any rival's list");
     renderLive();
   }
@@ -237,7 +275,7 @@ import { simulateSeasons } from "../sim/season.js";
     }
     const nb = nextBid(lot);
     const b = $("bidBtn");
-    b.textContent = `Bid ${money(nb)}`;
+    b.textContent = humans.length > 1 ? `${human} bid ${money(nb)}` : `Bid ${money(nb)}`;
     b.disabled = lot.closed || lot.leader === human || simAll;
     $("passBtn").disabled = lot.closed || simAll;
     const t = me();
@@ -249,7 +287,12 @@ import { simulateSeasons } from "../sim/season.js";
       ${i.left === 0 ? "✓ " : ""}${esc(itemLabel(i))} <span>${i.count - i.left}/${i.count}${i.mustLeft ? " · must" : ""}</span></li>`).join("");
     $("youBuys").innerHTML = t.bought.map((p) => `<li>${esc(p.name)} · ${money(p.price)}</li>`).join("") || "<li>No buys yet</li>";
     const max = Math.max(...s.teams.map((x) => x.startPurse));
-    $("purses").innerHTML = s.teams.map((x) => `<div class="row${x.id === human ? " me" : ""}"><b>${esc(x.id)}</b>
+    document.querySelectorAll("[data-friend]").forEach((b) => {
+      const id = b.dataset.friend;
+      b.textContent = `${id} bid ${money(nb)}`;
+      b.disabled = lot.closed || lot.leader === id || simAll;
+    });
+    $("purses").innerHTML = s.teams.map((x) => `<div class="row${humans.includes(x.id) ? " me" : ""}"><b>${esc(x.id)}</b>
       <span class="bar"><i style="width:${(100 * x.purse / max).toFixed(1)}%"></i></span>
       <span class="num">${money(x.purse)}</span><span class="num slots">${limit(x, s.rules, "squadMax") - x.squad.length} slots</span></div>`).join("");
   }
@@ -257,14 +300,59 @@ import { simulateSeasons } from "../sim/season.js";
   $("bidBtn").addEventListener("click", () => {
     if (!s?.lot) return;
     const r = placeBid(s, human, now);
-    if (r.ok) { stage.bid(human, money(s.lot.currentBid)); sound.bid(); }
+    if (r.ok) {
+      stage.bid(human, money(s.lot.currentBid)); sound.bid();
+      const ev = checkDeals(s, human, human);
+      if (ev) { say(ev.deal.ai, `We had a deal on ${s.lot.player.name}! I won't forget this.`); renderDeal(); }
+    }
     $("bidMsg").textContent = r.ok ? "" : `Can't bid: ${r.problems[0]}.`;
     plan = null;
     renderLive();
   });
+  function renderFriendButtons() {
+    const box = $("friendBids");
+    box.innerHTML = humans.slice(1).map((id) => `<button class="btn hot" data-friend="${esc(id)}"></button>`).join("");
+    box.hidden = humans.length < 2;
+    $("bidBtn").dataset.label = humans.length > 1 ? human : "";
+    box.querySelectorAll("[data-friend]").forEach((b) => b.addEventListener("click", () => {
+      if (!s?.lot) return;
+      const r = placeBid(s, b.dataset.friend, now);
+      if (r.ok) { stage.bid(b.dataset.friend, money(s.lot.currentBid)); sound.bid(); }
+      $("bidMsg").textContent = r.ok ? "" : `${b.dataset.friend} can't bid: ${r.problems[0]}.`;
+      plan = null; renderLive();
+    }));
+  }
+
+  // ---- mind games UI ----
+  function renderDeal() {
+    const box = $("dealBox"), d = (s?.deals ?? [])[0];
+    if (!box) return;
+    box.hidden = !d;
+    if (!d) return;
+    const who = `${d.ai} · ${PERSONALITIES[d.kind].name}`;
+    const text = {
+      offered: `<b>Backroom offer from ${esc(who)}</b><p>"Leave ${esc(d.aiPlayerName)} to me and I won't bid on ${esc(d.humanPlayerName)}."</p>`,
+      active: `<b>Deal with ${esc(d.ai)}</b><p>You leave ${esc(d.aiPlayerName)}; they leave ${esc(d.humanPlayerName)}. They might not keep their word.</p>`,
+      declined: `<b>No deal</b><p>You turned ${esc(d.ai)} down.</p>`,
+      betrayed: `<b>Betrayed!</b><p>${esc(d.ai)} bid on ${esc(d.humanPlayerName)} anyway.</p>`,
+      broken: `<b>You broke the deal</b><p>${esc(d.ai)} will remember that.</p>`,
+    }[d.status];
+    box.innerHTML = text + (d.status === "offered" ? `<div class="controls"><button class="btn hot" id="dealYes">Shake on it</button><button class="btn" id="dealNo">Decline</button></div>` : "");
+    $("dealYes")?.addEventListener("click", () => { d.status = "active"; say(d.ai, "Pleasure doing business."); renderDeal(); renderLot(); });
+    $("dealNo")?.addEventListener("click", () => { d.status = "declined"; say(d.ai, line(d.kind, "lose", { team: "you", price: "", player: "" }, rng)); renderDeal(); });
+  }
+  $("intelBtn").addEventListener("click", () => {
+    if (!s?.lot || intelLeft <= 0 || s.lot.closed) return;
+    intelLeft--;
+    const r = intelReport(s, owners, (o) => walkAway(s, o, rng), human);
+    const msg = r ? `Scout report: ${r.team} (${PERSONALITIES[r.kind].name}) is the keenest rival here and would go to about ${money(r.max)}. `
+      + (r.musts.length ? `They still must buy: ${r.musts.join(", ")}.` : `Their list: ${r.needs.slice(0, 3).join(", ") || "nearly full"}.`) : "Scout report: nobody else wants this player.";
+    say(null, msg); $("bidMsg").textContent = msg;
+    $("intelBtn").textContent = `Intel (${intelLeft})`; $("intelBtn").disabled = intelLeft <= 0;
+  });
   $("passBtn").addEventListener("click", () => { passed = true; speed = 6; $("bidMsg").textContent = "Passed. Fast-forwarding this lot."; });
   $("simBtn").addEventListener("click", () => {
-    owners[human] = { teamId: human, kind: "autopilot", grudgeAgainst: null };
+    for (const h of humans) owners[h] = { teamId: h, kind: "autopilot", grudgeAgainst: null };
     simAll = true; speed = 400; $("bidMsg").textContent = "Simulating the rest of the auction…"; });
   $("againBtn").addEventListener("click", () => { clearInterval(timer); s = null; show("pick"); showResume(); });
 
@@ -272,7 +360,7 @@ import { simulateSeasons } from "../sim/season.js";
   const SAVE_KEY = "pp-save-v1";
   function save() {
     try {
-      localStorage.setItem(SAVE_KEY, JSON.stringify({ v: 1, at: Date.now(), mode, human, owners, lotNo, now, s: { ...s, log: [] } }));
+      localStorage.setItem(SAVE_KEY, JSON.stringify({ v: 1, at: Date.now(), mode, human, humans, owners, lotNo, now, intelLeft, s: { ...s, log: [], tendencies: null } }));
     } catch { /* storage unavailable */ }
   }
   function loadSave() {
@@ -288,15 +376,17 @@ import { simulateSeasons } from "../sim/season.js";
   function resume() {
     const j = loadSave();
     if (!j) return;
-    mode = j.mode; human = j.human; owners = j.owners; lotNo = j.lotNo - 1; now = j.now; s = j.s;
+    mode = j.mode; human = j.human; humans = j.humans ?? [j.human]; owners = j.owners; lotNo = j.lotNo - 1; now = j.now; s = j.s;
     rng = mulberry32((Date.now() % 100000) + 1);
     const names = Object.fromEntries(Object.entries(PERSONALITIES).map(([k, v]) => [k, v.name.replace(/^The /, "")]));
-    stage = buildStage($("stage"), s.teams, owners, human, names);
+    stage = buildStage($("stage"), s.teams, owners, human, names, humans.slice(1));
+    renderFriendButtons();
     plan = null; speed = 1; passed = false; simAll = false; pauseUntil = 0;
     // Restart the current lot cleanly: nobody has bid on it yet.
     if (s.lot && !s.lot.closed) Object.assign(s.lot, { currentBid: null, leader: null, bids: [], deadline: now + s.lot.timer, walkAway: undefined });
     $("feed").innerHTML = "";
     say(null, `Welcome back. ${MODE_NAME[mode]}, you are ${teamName(human)}.`);
+    intelLeft = j.intelLeft ?? 0; s.tendencies = tendencies; s.policy = policy; renderDeal();
     show("room"); renderLot();
     clearInterval(timer); timer = setInterval(loop, 100);
   }
@@ -372,14 +462,122 @@ import { simulateSeasons } from "../sim/season.js";
       const o = owners[t.id];
       const d = dom[t.id];
       const tip = PARTS.map((k) => `${PART_LABEL[k]} ${d.parts[k]}`).join(" · ");
-      return `<tr class="${t.id === human ? "me" : ""}"><td class="n">${order[t.id] + 1}</td><td><b>${esc(t.id)}</b></td><td>${o ? esc(PERSONALITIES[o.kind].name) : "You"}</td>
+      return `<tr class="${t.id === human ? "me" : ""}"><td class="n">${order[t.id] + 1}</td><td><b>${esc(t.id)}</b></td><td>${o && !humans.includes(t.id) ? esc(PERSONALITIES[o.kind].name) : humans.length > 1 ? `Player ${humans.indexOf(t.id) + 1}` : "You"}</td>
         <td class="n" title="${esc(tip)}"><b>${d.score}</b></td><td class="parts">${PARTS.map((k) => `<span title="${PART_LABEL[k]}">${d.parts[k]}</span>`).join("")}</td>
         <td class="n" data-title="${esc(t.id)}">${(100 * odds[t.id].title).toFixed(1)}%</td><td class="n" data-po="${esc(t.id)}">${(100 * odds[t.id].playoffs).toFixed(0)}%</td>
         <td class="n">${team.bought.length}</td><td class="n">${t.squad}</td><td class="n">${money(t.spent)}</td><td class="n">${money(t.purseLeft)}</td>
         <td>${best ? `${esc(best.name)} (${money(best.price)})` : "—"}</td><td class="n">${planScore(team)}</td></tr>`;
     }).join("");
+    lastDom = dom;
+    pressConference(myRank, sold);
     show("results");
     ballByBall(dom, myRank);
+  }
+
+  // ---- manager mode (V3 preview): pick your XI and play one season ball by ball ----
+  const ROLE_SHORT = { batter: "BAT", bowler: "BOWL", allrounder: "AR", keeper: "WK" };
+  function openSeason() {
+    if (!simProbs || !lastDom) return;
+    const team = me();
+    const squad = team.squad.map((p) => ratePlayer(p, ratings));
+    const picked = new Set(lastDom[human].xi);
+    const draw = () => {
+      const xi = squad.filter((p) => picked.has(p.name));
+      const os = xi.filter((p) => p.overseas).length, wk = xi.filter((p) => p.role === "keeper").length;
+      const bowlers = xi.filter((p) => p.bowl >= 35).length;
+      const ok = xi.length === 11 && os <= 4;
+      $("xiList").innerHTML = squad.sort((a, b) => b.value - a.value).map((p) => `<label class="xiRow${picked.has(p.name) ? " on" : ""}">
+        <input type="checkbox" data-n="${esc(p.name)}" ${picked.has(p.name) ? "checked" : ""}>
+        <b>${esc(p.name)}</b><span>${ROLE_SHORT[p.role] ?? ""}${p.overseas ? " · OS" : ""}</span><span class="n">Bat ${p.bat}</span><span class="n">Bowl ${p.bowl}</span></label>`).join("");
+      $("xiInfo").innerHTML = `<b>${xi.length}/11</b> picked · ${os}/4 overseas · ${wk ? "keeper ✓" : "<span class='warn'>no keeper</span>"} · ${bowlers} bowling options${bowlers < 5 ? " <span class='warn'>need 5</span>" : ""}`;
+      $("playSeason").disabled = !ok;
+      $("xiList").querySelectorAll("input").forEach((c) => c.addEventListener("change", () => {
+        if (c.checked) picked.add(c.dataset.n); else picked.delete(c.dataset.n);
+        draw();
+      }));
+    };
+    $("seasonOut").innerHTML = "";
+    $("playSeason").onclick = () => playSeason(squad.filter((p) => picked.has(p.name)));
+    draw();
+    show("season");
+  }
+
+  function playSeason(myXi) {
+    const P = prepareProbs(simProbs);
+    const R = mulberry32((Date.now() % 100000) + 1);
+    const ids = s.teams.map((t) => t.id);
+    const L = Object.fromEntries(ids.map((id) => [id, lineup(id === human ? myXi : lastDom[id].xiPlayers, P.bands)]));
+    const pts = Object.fromEntries(ids.map((id) => [id, 0])), nrr = Object.fromEntries(ids.map((id) => [id, 0]));
+    const mine = [];
+    const game = (a, b, label) => {
+      const m = playMatch(L[a], L[b], P, R);
+      const w = m.winner === "a" ? a : b;
+      // who batted first is not returned directly: infer from which innings belongs to the winner/loser
+      const sc = (r) => `${r.runs}/${r.wkts}`;
+      if (a === human || b === human) {
+        const opp = a === human ? b : a;
+        const margin = m.second.runs > m.first.runs ? `${10 - m.second.wkts} wicket${10 - m.second.wkts === 1 ? "" : "s"}` : m.first.runs === m.second.runs ? "super over" : `${m.first.runs - m.second.runs} run${m.first.runs - m.second.runs === 1 ? "" : "s"}`;
+        mine.push(`<li class="${w === human ? "w" : "l"}">${label ? `<b>${label}</b> ` : ""}vs ${esc(opp)}: ${w === human ? "won" : "lost"} by ${margin} <span class="muted">(${sc(m.first)} and ${sc(m.second)})</span></li>`);
+      }
+      return w;
+    };
+    for (let i = 0; i < ids.length; i++) for (let j = i + 1; j < ids.length; j++) for (let g = 0; g < 2; g++) {
+      const w = game(ids[i], ids[j]); pts[w] += 2;
+    }
+    const table = [...ids].sort((a, b) => pts[b] - pts[a] || R() - 0.5);
+    const [t1, t2, t3, t4] = table;
+    const q1 = game(t1, t2, "Qualifier 1"), el = game(t3, t4, "Eliminator");
+    const q2 = game(q1 === t1 ? t2 : t1, el, "Qualifier 2"), champ = game(q1, q2, "Final");
+    const pos = table.indexOf(human) + 1;
+    $("seasonOut").innerHTML = `<div class="panel"><h3>${champ === human ? "Champions! 🏆" : pos <= 4 ? `Finished ${pos}, made the playoffs` : `Finished ${pos} of 10`}</h3>
+      <p class="caption">${esc(champ)} won the title.</p>
+      <table class="tbl"><thead><tr><th>#</th><th>Team</th><th>Pts</th></tr></thead><tbody>${table.map((id, i) => `<tr class="${id === human ? "me" : ""}"><td class="n">${i + 1}</td><td>${esc(id)}</td><td class="n">${pts[id]}</td></tr>`).join("")}</tbody></table>
+      <span class="lbl">Your matches</span><ol class="games">${mine.join("")}</ol></div>`;
+    $("seasonOut").scrollIntoView({ behavior: "smooth" });
+  }
+  $("seasonBtn").addEventListener("click", openSeason);
+  $("backResults").addEventListener("click", () => show("results"));
+
+  // ---- press conference + relationships (Phase 5) ----
+  function pressConference(myRank, sold) {
+    const box = $("press");
+    if (!box) return;
+    const mine = sold.filter((p) => p.team === human).sort((a, b) => b.price - a.price)[0];
+    // How each owner feels about YOU.
+    const rels = Object.keys(s.relations).filter((id) => id !== human).map((id) => [id, s.relations[id][human] ?? 0]).sort((a, b) => a[1] - b[1]);
+    const rival = rels[0]?.[1] < 0 ? rels[0][0] : null;
+    let mood = Math.max(10, Math.min(90, 50 + (5 - myRank) * 4));
+    const qs = [
+      mine ? { q: `You paid ${money(mine.price)} for ${mine.name}. Worth it?`, a: [
+        ["Every rupee. Watch him.", 6, null, 0], ["Ask me in May.", 0, null, 0],
+        ["Maybe we got carried away.", -6, null, 0]] }
+        : { q: "You didn't buy anyone big. Was that the plan?", a: [["Yes. The squad was already strong.", 3, null, 0], ["We were outbid. It happens.", -3, null, 0]] },
+      rival ? { q: `${rival} kept bidding against you. Any message for them?`, a: [
+        ["Respect. They fought hard.", 0, rival, 20], ["They'll regret it.", 5, rival, -15], ["No comment.", 0, null, 0]] } : null,
+      { q: `Your squad ranks ${myRank} of 10. Is the title on?`, a: [
+        ["We're the team to beat.", myRank <= 3 ? 8 : -6, null, 0], ["Playoffs first.", 3, null, 0],
+        ["We're building for the future.", myRank <= 3 ? -6 : 5, null, 0]] },
+    ].filter(Boolean);
+    const relList = () => rels.map(([id]) => {
+      const v = Math.round(s.relations[id][human] ?? 0);
+      const word = v <= -50 ? "enemy" : v <= -15 ? "rival" : v >= 30 ? "friend" : "neutral";
+      return `<li><b>${esc(id)}</b> <span class="relbar"><i style="left:${50 + v / 2}%"></i></span> ${v} · ${word}</li>`;
+    }).join("");
+    let i = 0;
+    const draw = () => {
+      const q = qs[i];
+      box.innerHTML = `<h3>Press conference</h3><p class="caption">Fan mood <b>${mood}</b>/100</p>`
+        + (q ? `<p><b>${esc(q.q)}</b></p><div class="controls">${q.a.map((a, k) => `<button class="btn" data-a="${k}">${esc(a[0])}</button>`).join("")}</div>`
+             : `<p>That's a wrap. The fans are ${mood >= 65 ? "buzzing" : mood >= 45 ? "hopeful" : "worried"}.</p>`)
+        + `<span class="lbl">How the other owners feel about you</span><ul class="rels">${relList()}</ul>`;
+      box.querySelectorAll("[data-a]").forEach((b) => b.addEventListener("click", () => {
+        const [, fan, who, rel] = q.a[+b.dataset.a];
+        mood = Math.max(0, Math.min(100, mood + fan));
+        if (who) { for (const [a, c] of [[human, who], [who, human]]) if (s.relations[a]) s.relations[a][c] = Math.max(-100, Math.min(100, (s.relations[a][c] ?? 0) + rel)); }
+        i++; draw();
+      }));
+    };
+    draw();
   }
 
   // Replace the quick odds with 1,000 seasons played ball by ball (Web Worker; fewer seasons on phones).

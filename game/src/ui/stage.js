@@ -10,6 +10,7 @@ const LOOKS = {
   panicker:  { suit: "#6BA368", tie: "#FFD23F", hair: "#C9792B", skin: "#F6D2B0", hat: "none", extra: "sweat", brows: "worried", mouth: "o" },
   youth:     { suit: "#2E9E57", tie: "#FFFFFF", hair: "#141414", skin: "#C98E62", hat: "backcap", extra: "none", brows: "flat", mouth: "smile" },
   oldfox:    { suit: "#2C2C44", tie: "#B79BEA", hair: "#DDDDDD", skin: "#F0C8A8", hat: "top", extra: "monocle", brows: "flat", mouth: "smirk", prop: "catalog" },
+  learner:   { suit: "#8A97A8", tie: "#5CC8F0", hair: "#141414", skin: "#D7A982", hat: "none", extra: "glasses", brows: "flat", mouth: "flat", prop: "tablet" },
   autopilot: { suit: "#1E56D9", tie: "#FFD23F", hair: "#1E1E2E", skin: "#E3B08A", hat: "none", extra: "none", brows: "up", mouth: "smile" },
   you:       { suit: "#1E56D9", tie: "#FFD23F", hair: "#1E1E2E", skin: "#E3B08A", hat: "none", extra: "none", brows: "up", mouth: "smile" },
 };
@@ -101,7 +102,8 @@ export function auctioneerSVG() {
   </svg>`;
 }
 
-export function buildStage(el, teams, owners, humanId, names) {
+export function buildStage(el, teams, owners, humanId, names, others = []) {
+  const isHuman = (id) => id === humanId || others.includes(id);
   const paddle = (i) => [7, 15, 23, 31, 43, 58, 77, 88, 102, 119][i % 10];
   el.innerHTML = `
     <div class="podium"><span class="caption small tagA">Auctioneer</span>${auctioneerSVG()}
@@ -109,10 +111,10 @@ export function buildStage(el, teams, owners, humanId, names) {
       <div class="burst bang" id="aBang">BANG!</div></div>
     <div class="seats">${teams.map((t, i) => {
       const o = owners[t.id];
-      const kind = t.id === humanId ? "you" : o?.kind;
-      return `<div class="seat${t.id === humanId ? " me" : ""}" data-id="${t.id}">
+      const kind = isHuman(t.id) ? "you" : o?.kind;
+      return `<div class="seat${isHuman(t.id) ? " me" : ""}" data-id="${t.id}">
         <div class="burst bid">BID!</div>${ownerSVG(kind, paddle(i))}
-        <span class="ntag"><b>${t.id}</b>${t.id === humanId ? "You" : names[kind] ?? ""}</span></div>`;
+        <span class="ntag"><b>${t.id}</b>${t.id === humanId ? (others.length ? "Player 1" : "You") : isHuman(t.id) ? `Player ${others.indexOf(t.id) + 2}` : names[kind] ?? ""}</span></div>`;
     }).join("")}</div>`;
   const seat = (id) => el.querySelector(`.seat[data-id="${id}"]`);
   const bubble = el.querySelector("#aBubble");

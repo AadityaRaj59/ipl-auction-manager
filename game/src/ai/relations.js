@@ -43,7 +43,8 @@ function decay(rel, owners, skip = new Set()) {
     const slow = owners?.[a]?.kind === "grudge";
     for (const b of Object.keys(rel[a])) {
       const v = rel[a][b];
-      if (v !== 0 && !slow) rel[a][b] = v > 0 ? v - 1 : v + 1;
+      // Cool off by a quarter point per lot: a big fight is still felt 50-100 lots later.
+      if (v !== 0 && !slow) rel[a][b] = Math.abs(v) <= 0.25 ? 0 : v > 0 ? v - 0.25 : v + 0.25;
     }
   }
 }

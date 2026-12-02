@@ -2,7 +2,8 @@
 
 **Run an IPL franchise in a live auction against 9 AI owners, then see how dominant every squad is. Free, in the browser, built for ₹0.**
 
-> 🚧 **Work in progress.** The game is not playable yet. Right now the focus is the ML price model.
+> **Playable.** All five phases of the plan are built. The 2027 pool is provisional until BCCI publishes the
+> official list. Play it on GitHub Pages once Pages is switched on for this repo (Settings → Pages → Source: GitHub Actions).
 
 ## The first goal: predict the real IPL 2027 auction before it happens
 
@@ -97,7 +98,7 @@ default because it did not beat the plain model in the 2026 dry run.
 
 Auction history CSVs go in `data/raw/auctions/` (sources listed in `data/raw/auctions/SOURCES.md`).
 
-## The game engine (Phase 2, in progress)
+## The game engine (Phase 2)
 
 The auction runs as a small state machine with no screen code, so every rule is unit-tested:
 `SETUP → PLAYER_UP → BIDDING → SOLD / UNSOLD → … → ACCELERATED → RESULTS`.
@@ -120,6 +121,8 @@ npm run dev                    # auction room in the browser
 npm test                       # rules + state machine + full simulated auctions
 npm run sim -- mega 3          # headless mega auction with 10 AI owners
 npm run sim -- mini 5          # headless 2027 mini auction from the real retentions
+node scripts/check_sim.js      # ball-by-ball simulator vs the real 2025 and 2026 seasons
+node scripts/train_bidder.js   # retrain The Machine (writes public/data/policy.json)
 ```
 
 The AI owners are fictional characters (the Showman, the Moneyball Nerd, the Grudge-holder, the Panicker, the Youth Scout and
@@ -186,6 +189,43 @@ overpay, bargain). The engine picks the event, the bank only picks the words. Ev
 (-100 to +100) with every other team. It drops when they fight over a player (losing hurts twice as much as winning a
 pricey fight), and drifts back to 0 otherwise. The Grudge-holder feels it double and never forgets. Below -30 an owner taunts
 that team and bids up to 10% harder against it. The results screen names the fiercest rivalry.
+
+## Game modes and features (Phases 4 and 5)
+
+| Feature | What it does |
+|---|---|
+| Mini auction 2027 | Real retained squads and purses, 236-player provisional pool |
+| Quick auction | Same squads, the best 30 players across roles, 6-second clock, about 10 minutes |
+| What-if mega auction | Everyone starts empty with ₹130 cr |
+| Pass and play | 2 to 4 friends on one device, each with a franchise and their own bid button, against the AI for the rest |
+| Save and resume | The auction is saved to the browser after every lot; Resume or Discard on the pick screen |
+| Sounds and drama | Synthesized bid blips, countdown ticks and a gavel thud (mute button), stage flash, winner glow |
+| Learned habits | `ml/src/build_tendencies.py` measures what each real franchise has overspent on in 2018-2026 auctions (for example DC: 42% more on batters; RR: 43% more on bowlers). Its AI owner bids up to 20% harder or 15% softer in line with that |
+| Backroom deal | Before the auction an AI owner may offer "leave my target and I'll leave yours". Some owners betray deals (the Grudge-holder 30% of the time); breaking or betraying a deal costs 40 relationship points |
+| Bluffs | An owner who dislikes the leading team may push the price up to drain their purse, and can get stuck with the player |
+| Intel cards | 3 per auction (2 in quick): reveal the keenest rival on a lot, roughly how far they will go, and what they still must buy |
+| Press conference | Three post-auction questions; answers move fan mood and relationships. Shows how every owner feels about you |
+| Manager mode (preview) | After the auction, pick your XI and play one season ball by ball, with every match result and the playoffs |
+| The Machine | A seventh AI owner whose walk-away rule was learned by self-play (below) |
+
+### The Machine: a self-taught bidder
+
+`game/scripts/train_bidder.js` searches for the 8 weights of a walk-away rule (fair value × e^(weights · features):
+must-buy, on the list, off the list, money per slot, marquee, late in the auction, squad minimum) with the
+cross-entropy method. Each candidate plays the real 2027 mini auction against the six personality owners; the reward is
+how much the auction added to its squad's dominance score, minus a penalty for leaving purse unspent. 30 rounds of
+32 candidates × 12 auctions take about a minute on a laptop CPU. On 100 fresh auctions the learned rule scores
+1.96 vs 1.43 for the hand-set starting rule. Most of the gain is that it learned to spend its money (3.6% of purse left
+unspent vs 5.7%); squad strength added is level. The real reinforcement-learning version from the plan (PettingZoo +
+PPO on Kaggle) is still to do.
+
+### Not built yet (honest list)
+
+- **Online friends room** (room codes, phones): needs PeerJS or Firebase; pass-and-play is the free fallback that ships now.
+- **PPO reinforcement-learning bidders**: The Machine is the CPU-only stand-in.
+- **WebLLM dialogue**: a 1-4 GB model download in the browser; the plan keeps it off by default, and the template bank is the fallback.
+- **Full manager mode** (retentions, next auction): the season-with-your-XI preview is in.
+- **Demo GIF**: needs a screen recorder on a real machine.
 
 ### What is simplified from the real IPL rules
 
