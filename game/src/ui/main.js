@@ -44,6 +44,9 @@ import { simulateSeasons } from "../sim/season.js";
       renderTeams();
       showResume();
       // Arrived from the cover with a franchise picked (play.html#kkr): take that seat in the 2027 mini auction.
+      // The cover's 3D preview can also pick the auction type (play.html?mode=quick#kkr).
+      const qm = new URLSearchParams(location.search).get("mode");
+      if (["mini", "quick", "mega"].includes(qm)) document.querySelector(`.mode[data-mode="${qm}"]`)?.click();
       const pick = location.hash.slice(1).toUpperCase();
       if (teamsJson.teams.some((t) => t.short === pick)) start(pick);
     } catch (e) {
