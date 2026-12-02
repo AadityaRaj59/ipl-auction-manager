@@ -26,3 +26,20 @@ for (const t of summary) {
     + `  overseas ${t.overseas}  spent ${cr(t.spent).padStart(11)}  left ${cr(t.purseLeft).padStart(11)}`
     + (t.belowMinimum ? "  BELOW MINIMUM" : ""));
 }
+
+// Squad strength after the auction (Brain 3): dominance score + 1,000 quick seasons.
+const ratingsPath = new URL("../public/data/player_ratings.json", import.meta.url);
+if (existsSync(ratingsPath)) {
+  const { dominance } = await import("../src/sim/strength.js");
+  const { simulateSeasons } = await import("../src/sim/season.js");
+  const ratings = JSON.parse(readFileSync(ratingsPath)).players;
+  const dom = Object.fromEntries(state.teams.map((t) => [t.id, dominance(t.squad, ratings)]));
+  const odds = simulateSeasons(Object.fromEntries(Object.entries(dom).map(([k, v]) => [k, v.score])));
+  console.log("\nSquad strength (bat / bowl / balance / overseas / bench) and title odds:");
+  for (const [id, d] of Object.entries(dom).sort((a, b) => b[1].score - a[1].score)) {
+    const p = d.parts;
+    console.log(`  ${id.padEnd(5)} ${String(d.score).padStart(3)}   ${[p.batting, p.bowling, p.balance, p.overseas, p.bench].map((x) => String(x).padStart(3)).join(" ")}`
+      + `   title ${(100 * odds[id].title).toFixed(1).padStart(5)}%  playoffs ${(100 * odds[id].playoffs).toFixed(0).padStart(3)}%`
+      + `  pace ${d.pace} spin ${d.spin}${d.guessed ? `  (${d.guessed} unrated)` : ""}`);
+  }
+}

@@ -5,8 +5,11 @@ import { megaSetup, miniSetup } from "../engine/setups.js";
 import { mulberry32 } from "../engine/random.js";
 import { PERSONALITIES, assignOwners, planAiBid, updateGrudges } from "../ai/owners.js";
 import { line } from "../ai/lines.js";
+import { bidMood, createRelations, opinion } from "../ai/relations.js";
 import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
 import { buildStage } from "./stage.js";
+import { PARTS, PART_LABEL, dominance } from "../sim/strength.js";
+import { simulateSeasons } from "../sim/season.js";
 
 {
   const $ = (id) => document.getElementById(id);
@@ -15,7 +18,7 @@ import { buildStage } from "./stage.js";
   const ROLE = { batter: "Batter", bowler: "Bowler", allrounder: "All-rounder", keeper: "Wicketkeeper" };
   const band = (l) => [200, 150, 100, 75, 50, 30].find((b) => l >= b) ?? 30;
 
-  let teamsJson = null, values = [], mode = "mini";
+  let teamsJson = null, values = [], ratings = {}, mode = "mini";
   let s = null, owners = null, rng = null, human = null;
   let stage = null, lotNo = 0;
   let now = 0, plan = null, speed = 1, passed = false, simAll = false, pauseUntil = 0, timer = null;
@@ -25,6 +28,8 @@ import { buildStage } from "./stage.js";
       const [t, v] = await Promise.all([fetch("./data/teams_2027.json"), fetch("./data/player_values.json")]);
       teamsJson = await t.json();
       values = await v.json();
+      // Ratings are optional: without them the results screen guesses from roles.
+      ratings = await fetch("./data/player_ratings.json").then((r) => (r.ok ? r.json() : { players: {} })).then((j) => j.players).catch(() => ({}));
       $("loadNote").textContent = `${values.length} released players in the provisional pool. Base prices are estimates until the official list.`;
       renderTeams();
       // Arrived from the cover with a franchise picked (play.html#kkr): take that seat in the 2027 mini auction.
@@ -73,6 +78,7 @@ import { buildStage } from "./stage.js";
     s.teams.forEach((t) => (t.startPurse = t.purse));
     human = teamId;
     owners = assignOwners(s.teams, human, rng);
+    s.relations = createRelations(s.teams.map((t) => t.id));
     const names = Object.fromEntries(Object.entries(PERSONALITIES).map(([k, v]) => [k, v.name.replace(/^The /, "")]));
     stage = buildStage($("stage"), s.teams, owners, human, names);
     lotNo = 0;
@@ -139,7 +145,13 @@ import { buildStage } from "./stage.js";
       now = plan.at;
       const r = placeBid(s, plan.teamId, now);
       if (r.ok && !simAll) stage.bid(plan.teamId, money(lot.currentBid));
-      if (r.ok && !simAll && rng() < 0.35) say(plan.teamId, line(owners[plan.teamId].kind, "bid", { player: lot.player.name, price: money(lot.currentBid), team: lot.bids.at(-2)?.team ?? "" }, rng));
+      if (r.ok && !simAll && rng() < 0.35) {
+        const id = plan.teamId, t = s.teams.find((x) => x.id === id);
+        const prev = lot.bids.at(-2)?.team ?? "";
+        const short = limit(t, s.rules, "squadMax") - t.squad.length <= 2 || t.purse / t.startPurse < 0.12;
+        const ev = short ? "panic" : prev ? bidMood(s.relations, id, prev) : "bid";
+        say(id, line(owners[id].kind, ev, { player: lot.player.name, price: money(lot.currentBid), fair: money(lot.player.fair), team: prev === human ? "you" : prev }, rng));
+      }
       plan = null;
       return;
     }
@@ -157,9 +169,17 @@ import { buildStage } from "./stage.js";
       const w = lot.leader;
       if (!simAll) {
         if (w === human) say(null, `You signed ${lot.player.name} for ${money(lot.currentBid)}.`);
-        else say(w, line(owners[w].kind, "win", { player: lot.player.name, price: money(lot.currentBid) }, rng));
+        else say(w, line(owners[w].kind, "win", { player: lot.player.name, price: money(lot.currentBid), fair: money(lot.player.fair) }, rng));
+        const vars = { player: lot.player.name, price: money(lot.currentBid), fair: money(lot.player.fair), team: w === human ? "you" : w };
         const under = [...lot.bids].reverse().find((b) => b.team !== w)?.team;
-        if (under && under !== human && rng() < 0.5) say(under, line(owners[under].kind, "lose", { price: money(lot.currentBid), team: w }, rng));
+        if (under && under !== human && rng() < 0.5) say(under, line(owners[under].kind, opinion(s.relations, under, w) > 30 ? "praise" : "lose", vars, rng));
+        // A bystander comments on a wild overpay or a steal.
+        const ratio = lot.currentBid / Math.max(lot.player.fair, 1);
+        const watchers = Object.keys(owners).filter((id) => id !== w && id !== under && owners[id].kind !== "autopilot");
+        if ((ratio > 1.6 || ratio < 0.7) && watchers.length && rng() < 0.6) {
+          const who = watchers[Math.floor(rng() * watchers.length)];
+          say(who, line(owners[who].kind, ratio > 1.6 ? "overpay" : "bargain", vars, rng));
+        }
       }
     } else {
       st.textContent = "UNSOLD"; st.className = "stamp on unsold";
@@ -240,6 +260,19 @@ import { buildStage } from "./stage.js";
     return `${done}/${total}${musts ? ` · ${musts} must missed` : ""}`;
   }
 
+  // Five-axis radar as plain SVG (Chart.js can come with the UI pass).
+  function radar(series) {
+    const R = 80, c = 110, n = PARTS.length;
+    const pt = (i, v) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / n; return [c + Math.cos(a) * R * v / 100, c + Math.sin(a) * R * v / 100]; };
+    const ring = (v) => PARTS.map((_, i) => pt(i, v).join(",")).join(" ");
+    const grid = [25, 50, 75, 100].map((v) => `<polygon points="${ring(v)}" class="grid"/>`).join("");
+    const axes = PARTS.map((k, i) => { const [x, y] = pt(i, 100); const [lx, ly] = pt(i, 122);
+      return `<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" class="grid"/><text x="${lx}" y="${ly}">${PART_LABEL[k]}</text>`; }).join("");
+    const shapes = series.map(([, parts, cls]) => `<polygon class="${cls}" points="${PARTS.map((k, i) => pt(i, parts[k]).join(",")).join(" ")}"/>`).join("");
+    const key = series.map(([id, , cls]) => `<span class="key ${cls}">${esc(id === human ? "You" : id)}</span>`).join("");
+    return `<svg viewBox="0 0 220 220" class="radarSvg" role="img" aria-label="Squad strength radar">${grid}${axes}${shapes}</svg><div class="keys">${key}</div>`;
+  }
+
   function finish() {
     clearInterval(timer);
     const sum = summary(s);
@@ -254,13 +287,38 @@ import { buildStage } from "./stage.js";
       ["Biggest overpay", over && `${over.name} to ${over.team}: ${money(over.price)} vs fair ${money(over.fair)}`],
       ["Biggest spender", big && `${big.id} spent ${money(big.spent)}`],
     ];
+    // Fiercest rivalry: the pair of teams with the worst opinion of each other.
+    const ids = s.teams.map((t) => t.id);
+    let feud = null;
+    for (const a of ids) for (const b of ids) if (a < b) {
+      const v = opinion(s.relations, a, b) + opinion(s.relations, b, a);
+      if (v < 0 && (!feud || v < feud[2])) feud = [a, b, v];
+    }
+    if (feud) awards.push(["Fiercest rivalry", `${feud[0]} vs ${feud[1]} (relationship ${Math.round(feud[2] / 2)} of -100)`]);
+    // Squad strength + 1,000 quick seasons.
+    const dom = Object.fromEntries(s.teams.map((t) => [t.id, dominance(t.squad, ratings, s.rules.overseasXI ?? 4)]));
+    const odds = simulateSeasons(Object.fromEntries(Object.entries(dom).map(([k, v]) => [k, v.score])), { seed: lotNo + 1 });
+    const ranked = [...s.teams].sort((a, b) => dom[b.id].score - dom[a.id].score);
+    const fav = [...s.teams].sort((a, b) => odds[b.id].title - odds[a.id].title)[0];
+    awards.unshift(
+      ["Most dominant squad", `${ranked[0].id} · score ${dom[ranked[0].id].score}/100`],
+      ["Title favourite", `${fav.id} · ${(100 * odds[fav.id].title).toFixed(0)}% of 1,000 simulated seasons`],
+    );
+    const myRank = ranked.findIndex((t) => t.id === human) + 1;
+    $("radar").innerHTML = radar([[human, dom[human].parts, "me"], ...(ranked[0].id !== human ? [[ranked[0].id, dom[ranked[0].id].parts, "top"]] : [])])
+      + `<p class="caption">Your squad ranks <b>${myRank} of 10</b> with ${dom[human].score}/100. Title chance ${(100 * odds[human].title).toFixed(1)}%, playoffs ${(100 * odds[human].playoffs).toFixed(0)}%.</p>`;
     $("awards").innerHTML = awards.filter((a) => a[1]).map(([h, t]) => `<div class="panel award"><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join("");
-    $("resNote").textContent = `${sold.length} players sold. Squad strength scores and season simulation come in a later build.`;
-    $("resTable").tBodies[0].innerHTML = sum.map((t) => {
+    $("resNote").textContent = `${sold.length} players sold. Squads ranked by dominance score (batting 25%, bowling 25%, balance 20%, overseas 15%, bench 15%). Title odds from 1,000 quick simulated seasons.`;
+    const order = Object.fromEntries(ranked.map((t, i) => [t.id, i]));
+    $("resTable").tBodies[0].innerHTML = [...sum].sort((a, b) => order[a.id] - order[b.id]).map((t) => {
       const team = s.teams.find((x) => x.id === t.id);
       const best = [...team.bought].sort((a, b) => (b.fair - b.price) - (a.fair - a.price))[0];
       const o = owners[t.id];
-      return `<tr class="${t.id === human ? "me" : ""}"><td><b>${esc(t.id)}</b></td><td>${o ? esc(PERSONALITIES[o.kind].name) : "You"}</td>
+      const d = dom[t.id];
+      const tip = PARTS.map((k) => `${PART_LABEL[k]} ${d.parts[k]}`).join(" · ");
+      return `<tr class="${t.id === human ? "me" : ""}"><td class="n">${order[t.id] + 1}</td><td><b>${esc(t.id)}</b></td><td>${o ? esc(PERSONALITIES[o.kind].name) : "You"}</td>
+        <td class="n" title="${esc(tip)}"><b>${d.score}</b></td><td class="parts">${PARTS.map((k) => `<span title="${PART_LABEL[k]}">${d.parts[k]}</span>`).join("")}</td>
+        <td class="n">${(100 * odds[t.id].title).toFixed(1)}%</td><td class="n">${(100 * odds[t.id].playoffs).toFixed(0)}%</td>
         <td class="n">${team.bought.length}</td><td class="n">${t.squad}</td><td class="n">${money(t.spent)}</td><td class="n">${money(t.purseLeft)}</td>
         <td>${best ? `${esc(best.name)} (${money(best.price)})` : "—"}</td><td class="n">${planScore(team)}</td></tr>`;
     }).join("");

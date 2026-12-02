@@ -5,6 +5,7 @@
 import { limit, maxAffordable, nextBid, overseasCount, canBid } from "../engine/rules.js";
 import { uniform } from "../engine/random.js";
 import { planMultiplier } from "./plan.js";
+import { updateRelations } from "./relations.js";
 
 export const PERSONALITIES = {
   showman:   { name: "The Showman",       style: "Loud, star-obsessed" },
@@ -54,7 +55,7 @@ export function personalityMultiplier(owner, player, ctx) {
   switch (owner.kind) {
     case "showman":   return ctx.isMarquee ? 1.4 : 1.0;
     case "moneyball": return 1.0;
-    case "grudge":    return ctx.leader && ctx.leader === owner.grudgeAgainst ? 1.25 : 1.05;
+    case "grudge":    return 1.05;   // + up to 1.25 total against his target while it leads: rivalryMultiplier
     case "panicker":  return ctx.slotsLeft <= 3 || ctx.purseShare < 0.15 ? 1.35 : 0.95;
     case "youth":     return player.capped === false || player.fair <= 100 ? 1.3 : 0.75;
     case "oldfox":    return ctx.accelerated || ctx.lateInAuction ? 1.2 : 0.85;
@@ -71,6 +72,15 @@ export function wealthMultiplier(state, team, owner) {
   const avgFair = left.reduce((a, p) => a + p.fair, 0) / left.length;
   const ratio = team.purse / slotsLeft / Math.max(avgFair, 1);
   return Math.min(2.5, Math.max(0.8, Math.sqrt(ratio)));
+}
+
+// Checked live on every bid (the walk-away above is fixed per lot): owners go a little further
+// when the team leading is one they dislike. The Grudge-holder goes much further against his target.
+export function rivalryMultiplier(state, owner, leader) {
+  if (!leader || owner.kind === "moneyball") return 1;
+  if (owner.kind === "grudge") return leader === owner.grudgeAgainst ? 1.25 / 1.05 : 1;
+  const v = state.relations?.[owner.teamId]?.[leader] ?? 0;
+  return v < -30 ? 1 + Math.min(0.1, (-v - 30) / 500) : 1;
 }
 
 // Walk-away price for this owner on the current lot (computed once per lot, then cached).
@@ -104,7 +114,7 @@ export function planAiBid(state, owners, now, rng) {
   const amount = nextBid(lot);
   const keen = Object.values(owners).filter((o) => {
     const team = state.teams.find((t) => t.id === o.teamId);
-    return canBid(team, lot, amount, state.rules) && walkAway(state, o, rng) >= amount;
+    return canBid(team, lot, amount, state.rules) && walkAway(state, o, rng) * rivalryMultiplier(state, o, lot.leader) >= amount;
   });
   if (!keen.length) return null;
   const pick = keen[Math.floor(rng() * keen.length)];
@@ -113,8 +123,13 @@ export function planAiBid(state, owners, now, rng) {
   return { teamId: pick.teamId, at: now + wait, amount };
 }
 
-// After a lot closes: whoever outbid the Grudge-holder becomes his target.
+// After a lot closes: whoever outbid the Grudge-holder becomes his target, and every owner's
+// relationship scores move (see relations.js).
 export function updateGrudges(state, owners) {
+  if (state.relations && state.lot && !state.lot._relDone) {
+    state.lot._relDone = true;
+    updateRelations(state.relations, owners, state.lot, state.lot.leader != null && state.lot.closed);
+  }
   const bids = state.lot?.bids ?? [];
   for (const o of Object.values(owners)) {
     if (o.kind !== "grudge") continue;

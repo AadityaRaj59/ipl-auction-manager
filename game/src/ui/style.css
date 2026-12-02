@@ -133,3 +133,18 @@ tr.me{background:var(--sky)}
 @media(max-width:820px){.stage{grid-template-columns:minmax(0,1fr)}.podium{min-height:260px}.podium>svg{max-height:200px}}
 @media(max-width:520px){.seats{gap:4px}.ntag{font-size:0;padding:0 4px}.ntag b{font-size:14px}.burst.bid{font-size:18px}.bubble{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.seat .arm,.stage.slam .gavel,.burst.on,.bubble.pop{animation:none!important;transition:none!important}}
+
+/* ---- results: strength ---- */
+.radar{display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:16px;align-items:center;margin:14px 0}
+.radarSvg{width:100%;height:auto;overflow:visible}
+.radarSvg .grid{fill:none;stroke:var(--ink);stroke-opacity:.2}
+.radarSvg text{font-size:9px;text-anchor:middle;dominant-baseline:middle;fill:var(--ink)}
+.radarSvg polygon.me{fill:var(--blue);fill-opacity:.3;stroke:var(--blue);stroke-width:2}
+.radarSvg polygon.top{fill:var(--orange);fill-opacity:.25;stroke:var(--orange);stroke-width:2}
+.radar .keys{display:flex;gap:10px;grid-column:1}
+.radar .key::before{content:"";display:inline-block;width:10px;height:10px;margin-right:4px;border:2px solid var(--ink)}
+.radar .key.me::before{background:var(--blue)}.radar .key.top::before{background:var(--orange)}
+.radar .caption{grid-column:2;grid-row:1}
+td.parts{white-space:nowrap}
+td.parts span{display:inline-block;min-width:2.2em;text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:520px){.radar{grid-template-columns:1fr}.radar .caption{grid-column:1;grid-row:auto}}

@@ -19,7 +19,7 @@ The real auction is on **16 December 2026**. Before then, this repo will publish
 
 All models are trained offline on a laptop or free notebooks and shipped to the game as small JSON files. No servers, no paid APIs, no API keys.
 
-## Brain 1 results: the valuation model (first pass, 1 Dec 2026)
+## Brain 1 results: the valuation model (updated 2 Dec 2026)
 
 The model was trained on 1,317 players sold in IPL auctions from 2008 to 2023. It was then tested, without peeking, on all 330 players sold in the 2024, 2025 and 2026 auctions. Every stat comes from matches played *before* the auction date, so the model never sees the future.
 
@@ -29,7 +29,7 @@ The model was trained on 1,317 players sold in IPL auctions from 2008 to 2023. I
 |---|---|---|---|---|
 | Naive: sells at base price | 0.00 | 2.37 | 55% | 59% |
 | Baseline: linear regression | 0.65 | 2.14 | 15% | 61% |
-| LightGBM | 0.42 | 2.03 | 47% | 66% |
+| LightGBM | 0.51 | 2.00 | 46% | 70% |
 
 **Players who went above base price** (49% of the test set, the ones with a real bidding war)
 
@@ -37,14 +37,15 @@ The model was trained on 1,317 players sold in IPL auctions from 2008 to 2023. I
 |---|---|---|---|---|
 | Naive: sells at base price | 3.17 | 4.83 | 7% | 17% |
 | Baseline: linear regression | 2.19 | 3.74 | 25% | 48% |
-| LightGBM | 2.38 | 3.74 | 23% | 41% |
+| LightGBM | 2.10 | 3.57 | 25% | 51% |
 
 ![Predicted vs actual](docs/images/pred_vs_actual.png)
 
 **Takeaways**
 
 - About half of all players sell at their base price, so "predict the base price" is unbeatable on the median. That is why the mean error and the "within 2x" share matter more here.
-- LightGBM has the lowest mean error and gets the most players within 2x. On the contested lots it is level with the linear baseline, so there is real work left.
+- LightGBM has the lowest mean error and gets the most players within 2x, and now edges the linear baseline on the contested lots too.
+- 2 Dec update: a spot-check found 8 wrong name matches (for example Finn Allen had been joined to Fabian Allen's stats, and Kuldip Yadav to Kuldeep Yadav's). They are fixed in `data/processed/name_map.csv` and the model was retrained.
 - The biggest misses are the bidding wars for stars: Starc 2024 (₹24.75 cr actual vs ₹2.8 cr predicted), Pant and Shreyas Iyer 2025, Cummins 2024 and Green 2026. Stats alone cannot see a franchise that needs a captain, or a purse that is still mostly unspent.
 - Every prediction comes with SHAP reasons for the AI Scout tip. For example, Cameron Green 2026: *base price ₹2.00 cr; recent IPL matches (13) +30%; IPL strike rate (154) +19%; recent powerplay strike rate (155) +12%*.
 
@@ -132,6 +133,36 @@ open slots and overseas slots. Gaps that leave it short of a playable XI (1 keep
 1 Indian all-rounder. AI owners bid harder for players on their list (×1.5 for a must, ×1.3 otherwise) and softer
 for players off it (×0.7). Retained players' roles come from auction history, with hand-filled roles in
 `data/raw/season_2027/role_overrides.csv`.
+
+## Brain 3: squad strength (Phase 3)
+
+`ml/src/build_ratings.py` rates every player the 2027 game can field (268: retained squads plus the pool) from Cricsheet
+balls in 2024-2026, across 12 men's T20 competitions. Recent seasons and stronger competitions count more, and T20Is
+against associate teams count less. Small samples are pulled towards an average player. Economy is judged against the
+overs a bowler is given (powerplay and death overs cost more). 50 is an average regular T20 player; 66 is one spread
+better. Pace or spin is guessed from when a bowler bowls, with hand fixes in `data/raw/season_2027/bowling_type.csv`.
+
+After the auction every squad gets a **dominance score** (0-100) from its best XI (max 4 overseas, a keeper, 5+ bowling
+options) and bench:
+
+| Part | Weight | Measures |
+|---|---|---|
+| Batting | 25% | Top-7 ratings, best powerplay and death strike rates |
+| Bowling | 25% | Top-5 ratings, best powerplay and death economies |
+| Balance | 20% | Keeper, all-rounders, pace options, spin options, 6th bowler |
+| Overseas | 15% | Best 4 overseas players |
+| Bench | 15% | Players 12 to 18 |
+
+Title and playoff chances come from 1,000 quick simulated seasons (18 league games each, top 4, IPL-style playoffs),
+where the win chance follows the dominance gap. The ball-by-ball simulator (Phase 4) will replace that match model.
+
+## Brain 4: owner dialogue and relationships
+
+`game/src/ai/lines.js` holds about 500 template lines: 6 owners × 8 events (bid, taunt, win, lose, praise, panic,
+overpay, bargain). The engine picks the event, the bank only picks the words. Every team keeps a relationship score
+(-100 to +100) with every other team. It drops when they fight over a player (losing hurts twice as much as winning a
+pricey fight), and drifts back to 0 otherwise. The Grudge-holder feels it double and never forgets. Below -30 an owner taunts
+that team and bids up to 10% harder against it. The results screen names the fiercest rivalry.
 
 ### What is simplified from the real IPL rules
 

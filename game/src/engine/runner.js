@@ -4,12 +4,14 @@
 import { PHASE, createAuction, hammer, nextPlayer, placeBid, summary } from "./auction.js";
 import { mulberry32 } from "./random.js";
 import { assignOwners, planAiBid, updateGrudges } from "../ai/owners.js";
+import { createRelations } from "../ai/relations.js";
 
 export function runAuction(setup, { seed = 7, humanTeamId = null, human = null, maxSteps = 1e6 } = {}) {
   const rng = mulberry32(seed);
   const s = createAuction(setup);
   s.teams.forEach((t) => (t.startPurse = t.purse));
   const owners = assignOwners(s.teams, humanTeamId, rng);
+  s.relations = createRelations(s.teams.map((t) => t.id));
   let now = 0;
   let steps = 0;
   nextPlayer(s, now);
