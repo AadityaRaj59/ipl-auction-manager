@@ -22,10 +22,11 @@ const econScore = (e) => clamp(((12 - e) / 6) * 100);
 export function ratePlayer(p, ratings = {}) {
   const r = ratings[p.name];
   const g = GUESS[p.role] ?? GUESS.allrounder;
-  const bat = r?.bat ?? g.bat, bowl = r?.bowl ?? g.bowl;
+  // Career mode carries updated ratings on the player itself; otherwise use the ratings table.
+  const bat = p.bat ?? r?.bat ?? g.bat, bowl = p.bowl ?? r?.bowl ?? g.bowl;
   return {
     name: p.name, role: p.role ?? r?.role ?? "allrounder", overseas: !!p.overseas,
-    bat, bowl, type: r?.bowl_type ?? null, guessed: !r,
+    bat, bowl, type: p.type ?? r?.bowl_type ?? null, guessed: !r && p.bat == null,
     sr_pp: r?.sr_pp ?? null, sr_death: r?.sr_death ?? null,
     econ_pp: r?.econ_pp ?? null, econ_death: r?.econ_death ?? null,
     value: Math.max(bat, bowl) + 0.35 * Math.min(bat, bowl),

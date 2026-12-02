@@ -175,3 +175,14 @@ td.parts span{display:inline-block;min-width:2.2em;text-align:right;font-variant
 .games{padding-left:1.4em}.games li.w{color:var(--green)}.games li.l{color:#b23a1e}
 .tbl{border-collapse:collapse;margin:8px 0}.tbl td,.tbl th{padding:2px 10px;text-align:left}.tbl tr.me{background:var(--sky)}
 @media(max-width:520px){.xiRow{grid-template-columns:24px 1fr 4em;font-size:15px}.xiRow span.n{display:none}}
+.seasonGrid{display:grid;grid-template-columns:minmax(180px,240px) 1fr;gap:18px}
+.formList{columns:2;padding-left:1.2em}.up{color:var(--green);font-weight:700}.down{color:#b23a1e;font-weight:700}
+.retainRow{grid-template-columns:24px 1fr 9em 8em 8em}
+@media(max-width:620px){.seasonGrid{grid-template-columns:1fr}.formList{columns:1}.retainRow{grid-template-columns:24px 1fr 7em}.retainRow span.n:last-child{display:none}}
+.online{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.online input{font:inherit;font-weight:700;letter-spacing:.15em;text-transform:uppercase;width:8em;padding:6px 10px;border:3px solid var(--ink)}
+.online .or{color:var(--mute)}
+.code{font-family:Bangers,Impact,sans-serif;font-size:28px;letter-spacing:.12em;color:var(--orange)}
+.guestTeams{display:flex;flex-wrap:wrap;gap:8px}
+.gLot .big{font-family:Bangers,Impact,sans-serif;font-size:40px;margin:.2em 0}
+.gBig{width:100%;font-size:26px;padding:18px;margin-top:12px}

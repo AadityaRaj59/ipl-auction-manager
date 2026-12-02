@@ -32,6 +32,12 @@
         <button class="pcount" data-n="3" role="radio" aria-checked="false">3</button>
         <button class="pcount" data-n="4" role="radio" aria-checked="false">4</button>
         <span id="pickHint" class="caption small"></span></div>
+      <div class="online"><button id="hostBtn" class="btn">Host an online room</button>
+        <span class="or">or</span><input id="joinCode" maxlength="6" placeholder="Room code" aria-label="Room code" autocapitalize="characters">
+        <button id="joinBtn" class="btn">Join a room</button></div>
+      <div id="roomPanel" class="panel resume" hidden><span id="roomInfo"></span><button id="roomStart" class="btn hot" disabled>Start the auction</button></div>
+      <div id="careerBox" class="panel resume" hidden><b>Your career</b> <span id="careerText"></span>
+        <button id="careerBtn" class="btn hot">Continue career</button> <button id="careerEnd" class="btn ghost">End career</button></div>
       <div id="resumeBox" class="panel resume" hidden><b>Unfinished auction</b> <span id="resumeText"></span>
         <button id="resumeBtn" class="btn hot">Resume</button> <button id="discardBtn" class="btn ghost">Discard</button></div>
       <div id="teams" class="teams"></div>
@@ -98,12 +104,24 @@
     </div>
   </section>
 
+  <section id="guest" class="band" hidden>
+    <div class="wrap"><div id="guestView"></div></div>
+  </section>
+
   <section id="season" class="band" hidden>
     <div class="wrap">
-      <div class="head"><h1>Manager mode</h1><p class="caption">Pick your playing XI (max 4 overseas), then play one season ball by ball against the other nine squads.</p></div>
-      <div class="panel"><p id="xiInfo"></p><div id="xiList" class="xiList"></div>
+      <div class="head"><h1 id="seasonHead">Season</h1><p class="caption">Career mode. Pick your playing XI (max 4 overseas), then play the season ball by ball against the other nine squads. Ratings move with form afterwards.</p></div>
+      <div id="xiPanel" class="panel"><p id="xiInfo"></p><div id="xiList" class="xiList"></div>
         <div class="controls"><button id="playSeason" class="btn hot">Play the season</button><button id="backResults" class="btn ghost">Back to results</button></div></div>
       <div id="seasonOut"></div>
+    </div>
+  </section>
+
+  <section id="retain" class="band" hidden>
+    <div class="wrap">
+      <div class="head"><h1 id="retainHead">Retentions</h1><p class="caption">Keep up to 6 players (max 2 overseas) at their current salary. Everyone else goes back into the auction, along with the other teams' releases. The AI owners keep their best-value players.</p></div>
+      <div class="panel"><p id="retainInfo"></p><div id="retainList" class="xiList"></div>
+        <div class="controls"><button id="goAuction" class="btn hot">Go to the auction</button></div></div>
     </div>
   </section>
 </main>

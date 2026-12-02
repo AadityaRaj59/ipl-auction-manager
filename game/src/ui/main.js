@@ -3,6 +3,7 @@ import { PHASE, createAuction, nextPlayer, placeBid, tick, summary } from "../en
 import { nextBid, limit, overseasCount } from "../engine/rules.js";
 import { megaSetup, miniSetup, quickSetup } from "../engine/setups.js";
 import { sound } from "./sound.js";
+import { hostRoom, joinRoom } from "../net/room.js";
 import { mulberry32 } from "../engine/random.js";
 import { PERSONALITIES, assignOwners, planAiBid, updateGrudges } from "../ai/owners.js";
 import { line } from "../ai/lines.js";
@@ -12,7 +13,8 @@ import { walkAway } from "../ai/owners.js";
 import { itemLabel, makePlan, openNeeds, planItemFor } from "../ai/plan.js";
 import { buildStage } from "./stage.js";
 import { PARTS, PART_LABEL, dominance, ratePlayer } from "../sim/strength.js";
-import { lineup, playMatch, prepareProbs } from "../sim/match.js";
+import { prepareProbs } from "../sim/match.js";
+import { CAP_LAKH, MAX_RETAIN, absorbAuction, bestXI, fairValue, newCareer, nextAuction, playLeague, retentionProblems, updateForm } from "../career/career.js";
 import { simulateSeasons } from "../sim/season.js";
 
 {
@@ -24,7 +26,7 @@ import { simulateSeasons } from "../sim/season.js";
 
   let teamsJson = null, values = [], ratings = {}, simProbs = null, tendencies = {}, policy = null, intelLeft = 3, simWorker = null, mode = "mini";
   let s = null, owners = null, rng = null, human = null, humans = [], players = 1, picking = [];
-  let stage = null, lotNo = 0, lastDom = null;
+  let stage = null, lotNo = 0, lastDom = null, career = null, careerSetup = null;
   let now = 0, plan = null, speed = 1, passed = false, simAll = false, pauseUntil = 0, timer = null;
 
   async function load() {
@@ -89,6 +91,12 @@ import { simulateSeasons } from "../sim/season.js";
   $("teams").addEventListener("click", (e) => {
     const b = e.target.closest(".team");
     if (!b) return;
+    if (room && !s) {
+      if (onlineTeams().includes(b.dataset.id)) return;
+      hostTeam = b.dataset.id;
+      document.querySelectorAll(".team").forEach((x) => x.classList.toggle("picked", x.dataset.id === hostTeam));
+      return renderLobby();
+    }
     if (players === 1) return start(b.dataset.id);
     if (picking.includes(b.dataset.id)) return;
     picking.push(b.dataset.id); b.classList.add("picked");
@@ -96,12 +104,15 @@ import { simulateSeasons } from "../sim/season.js";
     else { $("pickHint").textContent = ""; start(picking[0], picking.slice(1)); picking = []; }
   });
 
-  const MODE_NAME = { mini: "Mini auction 2027", quick: "Quick auction", mega: "What-if mega auction" };
+  const MODE_NAME = { mini: "Mini auction 2027", quick: "Quick auction", mega: "What-if mega auction", career: "Career auction" };
 
   function start(teamId, friends = []) {
     const seed = (Date.now() % 100000) + 1;
     rng = mulberry32(seed);
-    const setup = mode === "mini" ? miniSetup(teamsJson, values) : mode === "quick" ? quickSetup(teamsJson, values) : megaSetup(megaValues());
+    const setup = careerSetup ?? (mode === "mini" ? miniSetup(teamsJson, values) : mode === "quick" ? quickSetup(teamsJson, values) : megaSetup(megaValues()));
+    if (!careerSetup) career = null;          // a fresh auction starts a fresh career
+    else mode = "career";
+    careerSetup = null;
     s = createAuction(setup);
     s.teams.forEach((t) => (t.startPurse = t.purse));
     human = teamId; humans = [teamId, ...friends];
@@ -115,7 +126,8 @@ import { simulateSeasons } from "../sim/season.js";
     lotNo = 0;
     now = 0; plan = null; speed = 1; passed = false; simAll = false; pauseUntil = 0;
     $("feed").innerHTML = "";
-    say(null, friends.length ? `${MODE_NAME[mode]}. Pass and play: ${humans.map((h, i) => `Player ${i + 1} is ${h}`).join(", ")}. ${s.queue.length} players.`
+    if (mode === "career") say(null, `Season ${career.season} auction. Squads start from their retentions; every team has the ₹130 cr cap minus what it kept.`);
+    say(null, friends.length ? `${MODE_NAME[mode]}. ${room ? "Online room" : "Pass and play"}: ${humans.map((h, i) => `Player ${i + 1} is ${h}`).join(", ")}. ${s.queue.length} players.`
       : `${MODE_NAME[mode]}. You are ${teamName(human)}. ${s.queue.length} players. Good luck.`);
     nextPlayer(s, now);
     show("room");
@@ -131,7 +143,7 @@ import { simulateSeasons } from "../sim/season.js";
   const me = () => s.teams.find((t) => t.id === human);
 
   function show(id) {
-    ["pick", "room", "results", "season"].forEach((x) => ($(x).hidden = x !== id));
+    ["pick", "room", "results", "season", "retain", "guest"].forEach((x) => ($(x).hidden = x !== id));
     window.scrollTo({ top: 0 });
   }
 
@@ -166,7 +178,9 @@ import { simulateSeasons } from "../sim/season.js";
     const steps = simAll ? 50 : 1;
     for (let i = 0; i < steps && (s.phase === PHASE.PLAYER_UP || s.phase === PHASE.BIDDING); i++) step(simAll ? 2000 : 100 * speed);
     renderLive();
+    if (room && ++pushTick % 3 === 0) pushRoom();
   }
+  let pushTick = 0;
 
   function step(dt) {
     const lot = s.lot;
@@ -309,18 +323,77 @@ import { simulateSeasons } from "../sim/season.js";
     plan = null;
     renderLive();
   });
+  // A bid for another human team: a pass-and-play button on this screen, or a friend's phone online.
+  function friendBid(id) {
+    if (!s?.lot) return { ok: false, problems: ["no lot"] };
+    const r = placeBid(s, id, now);
+    if (r.ok) { stage.bid(id, money(s.lot.currentBid)); sound.bid(); }
+    $("bidMsg").textContent = r.ok ? "" : `${id} can't bid: ${r.problems[0]}.`;
+    plan = null; renderLive();
+    return r;
+  }
   function renderFriendButtons() {
     const box = $("friendBids");
-    box.innerHTML = humans.slice(1).map((id) => `<button class="btn hot" data-friend="${esc(id)}"></button>`).join("");
+    box.innerHTML = humans.slice(1).filter((id) => !onlineTeams().includes(id)).map((id) => `<button class="btn hot" data-friend="${esc(id)}"></button>`).join("");
     box.hidden = humans.length < 2;
     $("bidBtn").dataset.label = humans.length > 1 ? human : "";
-    box.querySelectorAll("[data-friend]").forEach((b) => b.addEventListener("click", () => {
-      if (!s?.lot) return;
-      const r = placeBid(s, b.dataset.friend, now);
-      if (r.ok) { stage.bid(b.dataset.friend, money(s.lot.currentBid)); sound.bid(); }
-      $("bidMsg").textContent = r.ok ? "" : `${b.dataset.friend} can't bid: ${r.problems[0]}.`;
-      plan = null; renderLive();
-    }));
+    box.querySelectorAll("[data-friend]").forEach((b) => b.addEventListener("click", () => friendBid(b.dataset.friend)));
+  }
+
+  // ---- online room (host side) ----
+  let room = null, hostTeam = null;
+  const onlineTeams = () => (room ? [...room.guests.values()].map((g) => g.team).filter(Boolean) : []);
+  function lobbyMsg() {
+    const taken = [hostTeam, ...onlineTeams()].filter(Boolean);
+    return { t: "lobby", teams: teamsJson.teams.map((t) => ({ id: t.short, name: t.team, taken: taken.includes(t.short) })), host: hostTeam };
+  }
+  function renderLobby() {
+    if (!room) return;
+    const list = [...room.guests.values()];
+    $("roomInfo").innerHTML = `Room code <b class="code">${esc(room.code)}</b>. Friends open this page on their phones, tap <b>Join a room</b> and type the code.<br>`
+      + `You: ${hostTeam ? `<b>${esc(hostTeam)}</b>` : "tap a franchise below"} · Friends joined: ${list.length ? list.map((g) => g.team ? `<b>${esc(g.team)}</b>` : "picking…").join(", ") : "none yet"}`;
+    $("roomStart").disabled = !hostTeam;
+    room.broadcast(() => lobbyMsg());
+  }
+  $("hostBtn").addEventListener("click", async () => {
+    room?.close();
+    room = hostRoom({
+      onGuest: () => renderLobby(),
+      onMessage: (id, m, guests) => {
+        const g = guests.get(id);
+        if (m.t === "pick" && !s) {
+          const taken = [hostTeam, ...onlineTeams()];
+          if (!taken.includes(m.team) && teamsJson.teams.some((t) => t.short === m.team)) g.team = m.team;
+          renderLobby();
+        } else if (m.t === "bid" && g?.team && s?.lot) {
+          const r = friendBid(g.team);
+          room.send(id, { t: "bidResult", ok: r.ok, why: r.problems?.[0] ?? "" });
+        }
+      },
+      onError: (e) => { $("roomInfo").textContent = `Could not open a room (${e.type || e.message}). Online rooms need the game's public page; they may be blocked inside previews.`; },
+    });
+    $("roomPanel").hidden = false; $("roomInfo").textContent = "Opening a room…";
+    players = 1; hostTeam = null;
+    try { await room.ready; renderLobby(); } catch { /* onError already showed it */ }
+  });
+  $("roomStart").addEventListener("click", () => {
+    if (!room || !hostTeam) return;
+    start(hostTeam, onlineTeams());
+    room.broadcast(() => ({ t: "start" }));
+  });
+  // Push the live auction to every guest a few times a second.
+  function pushRoom() {
+    if (!room || !s?.lot) return;
+    const lot = s.lot;
+    const feedTop = $("feed").firstChild?.textContent ?? "";
+    room.broadcast((g) => {
+      const t = s.teams.find((x) => x.id === g.team);
+      return { t: "state", phase: s.phase, round: s.round, lot: { name: lot.player.name, role: lot.player.role, overseas: lot.player.overseas,
+        base: lot.player.base, fair: lot.player.fair, reasons: (lot.player.reasons || []).slice(0, 3) },
+        bid: lot.currentBid, leader: lot.leader, next: nextBid(lot), left: Math.max(0, lot.deadline - now) / lot.timer, closed: lot.closed,
+        you: t ? { team: t.id, purse: t.purse, slots: limit(t, s.rules, "squadMax") - t.squad.length, os: limit(t, s.rules, "overseasMax") - overseasCount(t),
+          bought: t.bought.map((b) => [b.name, b.price]) } : null, feed: feedTop, sold: s.sold.length, left_lots: s.queue.length };
+    });
   }
 
   // ---- mind games UI ----
@@ -360,7 +433,7 @@ import { simulateSeasons } from "../sim/season.js";
   const SAVE_KEY = "pp-save-v1";
   function save() {
     try {
-      localStorage.setItem(SAVE_KEY, JSON.stringify({ v: 1, at: Date.now(), mode, human, humans, owners, lotNo, now, intelLeft, s: { ...s, log: [], tendencies: null } }));
+      localStorage.setItem(SAVE_KEY, JSON.stringify({ v: 1, at: Date.now(), mode, human, humans, owners, lotNo, now, intelLeft, career, s: { ...s, log: [], tendencies: null } }));
     } catch { /* storage unavailable */ }
   }
   function loadSave() {
@@ -370,12 +443,22 @@ import { simulateSeasons } from "../sim/season.js";
   function showResume() {
     const j = loadSave(), box = $("resumeBox");
     if (!box) return;
+    let c = null;
+    try { c = JSON.parse(localStorage.getItem(CAREER_KEY)); } catch { /* ignore */ }
+    const cbox = $("careerBox");
+    cbox.hidden = !c || !!j;
+    if (c && !j) {
+      const done = c.history.at(-1)?.season === c.season;
+      $("careerText").textContent = `${c.human}, season ${c.season}: ${done ? `season played (finished ${c.history.at(-1).finish}), retentions next` : "squad ready, season next"}. ${c.history.filter((h) => h.champion === c.human).length} titles so far.`;
+      $("careerBtn").onclick = () => { career = c; human = c.human; humans = [c.human]; done ? openRetentions() : openSeason(); };
+    }
     box.hidden = !j;
     if (j) $("resumeText").textContent = `${MODE_NAME[j.mode] ?? j.mode} as ${j.human}: ${j.s.sold.length} sold, ${j.s.queue.length + 1} to go. Saved ${new Date(j.at).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })}.`;
   }
   function resume() {
     const j = loadSave();
     if (!j) return;
+    career = j.career ?? null;
     mode = j.mode; human = j.human; humans = j.humans ?? [j.human]; owners = j.owners; lotNo = j.lotNo - 1; now = j.now; s = j.s;
     rng = mulberry32((Date.now() % 100000) + 1);
     const names = Object.fromEntries(Object.entries(PERSONALITIES).map(([k, v]) => [k, v.name.replace(/^The /, "")]));
@@ -392,6 +475,7 @@ import { simulateSeasons } from "../sim/season.js";
   }
   $("resumeBtn")?.addEventListener("click", resume);
   $("discardBtn")?.addEventListener("click", () => { clearSave(); showResume(); });
+  $("careerEnd")?.addEventListener("click", () => { try { localStorage.removeItem(CAREER_KEY); } catch { /* ignore */ } showResume(); });
   const muteBtn = $("muteBtn");
   if (muteBtn) {
     const label = () => (muteBtn.textContent = sound.muted ? "Sound off" : "Sound on");
@@ -469,71 +553,100 @@ import { simulateSeasons } from "../sim/season.js";
         <td>${best ? `${esc(best.name)} (${money(best.price)})` : "—"}</td><td class="n">${planScore(team)}</td></tr>`;
     }).join("");
     lastDom = dom;
+    if (room) room.broadcast((g) => ({ t: "done", team: g.team, score: dom[g.team]?.score, rank: ranked.findIndex((t) => t.id === g.team) + 1,
+      buys: s.teams.find((t) => t.id === g.team)?.bought.map((b) => [b.name, b.price]) ?? [] }));
+    if (humans.length === 1) {
+      if (s.mode === "career" && career) absorbAuction(career, s);
+      else career = newCareer(s, ratings, human, 2027);
+      saveCareer();
+    }
+    $("seasonBtn").hidden = humans.length > 1 || !simProbs;
+    $("seasonBtn").textContent = `Play the ${career?.season ?? 2027} season`;
     pressConference(myRank, sold);
     show("results");
     ballByBall(dom, myRank);
   }
 
-  // ---- manager mode (V3 preview): pick your XI and play one season ball by ball ----
+  // ---- career mode: season with your XI -> form -> retentions -> next auction ----
   const ROLE_SHORT = { batter: "BAT", bowler: "BOWL", allrounder: "AR", keeper: "WK" };
+  const CAREER_KEY = "pp-career-v1";
+  function saveCareer() { try { localStorage.setItem(CAREER_KEY, JSON.stringify(career)); } catch { /* storage unavailable */ } }
+  const myTeam = () => career.teams.find((t) => t.id === career.human);
+
   function openSeason() {
-    if (!simProbs || !lastDom) return;
-    const team = me();
-    const squad = team.squad.map((p) => ratePlayer(p, ratings));
-    const picked = new Set(lastDom[human].xi);
+    if (!simProbs || !career) return;
+    const squad = [...myTeam().squad].sort((a, b) => Math.max(b.bat, b.bowl) - Math.max(a.bat, a.bowl));
+    const picked = new Set(bestXI(myTeam()).map((p) => p.name));
+    $("seasonHead").textContent = `Season ${career.season}`;
     const draw = () => {
       const xi = squad.filter((p) => picked.has(p.name));
       const os = xi.filter((p) => p.overseas).length, wk = xi.filter((p) => p.role === "keeper").length;
       const bowlers = xi.filter((p) => p.bowl >= 35).length;
-      const ok = xi.length === 11 && os <= 4;
-      $("xiList").innerHTML = squad.sort((a, b) => b.value - a.value).map((p) => `<label class="xiRow${picked.has(p.name) ? " on" : ""}">
+      $("xiList").innerHTML = squad.map((p) => `<label class="xiRow${picked.has(p.name) ? " on" : ""}">
         <input type="checkbox" data-n="${esc(p.name)}" ${picked.has(p.name) ? "checked" : ""}>
         <b>${esc(p.name)}</b><span>${ROLE_SHORT[p.role] ?? ""}${p.overseas ? " · OS" : ""}</span><span class="n">Bat ${p.bat}</span><span class="n">Bowl ${p.bowl}</span></label>`).join("");
       $("xiInfo").innerHTML = `<b>${xi.length}/11</b> picked · ${os}/4 overseas · ${wk ? "keeper ✓" : "<span class='warn'>no keeper</span>"} · ${bowlers} bowling options${bowlers < 5 ? " <span class='warn'>need 5</span>" : ""}`;
-      $("playSeason").disabled = !ok;
-      $("xiList").querySelectorAll("input").forEach((c) => c.addEventListener("change", () => {
-        if (c.checked) picked.add(c.dataset.n); else picked.delete(c.dataset.n);
-        draw();
-      }));
+      $("playSeason").disabled = !(xi.length === 11 && os <= 4);
+      $("xiList").querySelectorAll("input").forEach((c) => c.addEventListener("change", () => { if (c.checked) picked.add(c.dataset.n); else picked.delete(c.dataset.n); draw(); }));
     };
-    $("seasonOut").innerHTML = "";
-    $("playSeason").onclick = () => playSeason(squad.filter((p) => picked.has(p.name)));
+    $("seasonOut").innerHTML = ""; $("xiPanel").hidden = false;
+    $("playSeason").onclick = () => playSeasonNow(squad.filter((p) => picked.has(p.name)));
     draw();
     show("season");
   }
 
-  function playSeason(myXi) {
+  function playSeasonNow(myXi) {
     const P = prepareProbs(simProbs);
     const R = mulberry32((Date.now() % 100000) + 1);
-    const ids = s.teams.map((t) => t.id);
-    const L = Object.fromEntries(ids.map((id) => [id, lineup(id === human ? myXi : lastDom[id].xiPlayers, P.bands)]));
-    const pts = Object.fromEntries(ids.map((id) => [id, 0])), nrr = Object.fromEntries(ids.map((id) => [id, 0]));
-    const mine = [];
-    const game = (a, b, label) => {
-      const m = playMatch(L[a], L[b], P, R);
-      const w = m.winner === "a" ? a : b;
-      // who batted first is not returned directly: infer from which innings belongs to the winner/loser
-      const sc = (r) => `${r.runs}/${r.wkts}`;
-      if (a === human || b === human) {
-        const opp = a === human ? b : a;
-        const margin = m.second.runs > m.first.runs ? `${10 - m.second.wkts} wicket${10 - m.second.wkts === 1 ? "" : "s"}` : m.first.runs === m.second.runs ? "super over" : `${m.first.runs - m.second.runs} run${m.first.runs - m.second.runs === 1 ? "" : "s"}`;
-        mine.push(`<li class="${w === human ? "w" : "l"}">${label ? `<b>${label}</b> ` : ""}vs ${esc(opp)}: ${w === human ? "won" : "lost"} by ${margin} <span class="muted">(${sc(m.first)} and ${sc(m.second)})</span></li>`);
-      }
-      return w;
-    };
-    for (let i = 0; i < ids.length; i++) for (let j = i + 1; j < ids.length; j++) for (let g = 0; g < 2; g++) {
-      const w = game(ids[i], ids[j]); pts[w] += 2;
-    }
-    const table = [...ids].sort((a, b) => pts[b] - pts[a] || R() - 0.5);
-    const [t1, t2, t3, t4] = table;
-    const q1 = game(t1, t2, "Qualifier 1"), el = game(t3, t4, "Eliminator");
-    const q2 = game(q1 === t1 ? t2 : t1, el, "Qualifier 2"), champ = game(q1, q2, "Final");
-    const pos = table.indexOf(human) + 1;
-    $("seasonOut").innerHTML = `<div class="panel"><h3>${champ === human ? "Champions! 🏆" : pos <= 4 ? `Finished ${pos}, made the playoffs` : `Finished ${pos} of 10`}</h3>
-      <p class="caption">${esc(champ)} won the title.</p>
-      <table class="tbl"><thead><tr><th>#</th><th>Team</th><th>Pts</th></tr></thead><tbody>${table.map((id, i) => `<tr class="${id === human ? "me" : ""}"><td class="n">${i + 1}</td><td>${esc(id)}</td><td class="n">${pts[id]}</td></tr>`).join("")}</tbody></table>
-      <span class="lbl">Your matches</span><ol class="games">${mine.join("")}</ol></div>`;
+    const xis = Object.fromEntries(career.teams.map((t) => [t.id, t.id === career.human ? myXi : bestXI(t)]));
+    const r = playLeague(career, xis, P, R);
+    const changes = updateForm(career, r.stats, R);
+    const pos = r.table.indexOf(career.human) + 1;
+    career.history.push({ season: career.season, champion: r.champion, finish: pos, points: r.pts[career.human] });
+    saveCareer();
+    const sc = (x) => `${x.runs}/${x.wkts}`;
+    const mv = changes.map((c) => ({ ...c, d: (c.bat[1] - c.bat[0]) + (c.bowl[1] - c.bowl[0]) })).sort((a, b) => b.d - a.d);
+    const arrow = (a, b) => (b > a ? `<span class="up">▲${b - a}</span>` : b < a ? `<span class="down">▼${a - b}</span>` : "");
+    const cap = (list, k) => list.map((x) => `${esc(x.name)} ${x[k]}`).join(", ");
+    $("xiPanel").hidden = true;
+    $("seasonOut").innerHTML = `<div class="panel"><h3>${r.champion === career.human ? `Champions ${career.season}! 🏆` : pos <= 4 ? `Finished ${pos}, made the playoffs` : `Finished ${pos} of 10`}</h3>
+      <p class="caption">${esc(r.champion)} won the ${career.season} title. Orange cap: ${cap(r.orangeCap, "runs")}. Purple cap: ${cap(r.purpleCap, "wkts")}.</p>
+      <div class="seasonGrid"><div><table class="tbl"><thead><tr><th>#</th><th>Team</th><th>Pts</th></tr></thead><tbody>${r.table.map((id, i) => `<tr class="${id === career.human ? "me" : ""}"><td class="n">${i + 1}</td><td>${esc(id)}</td><td class="n">${r.pts[id]}</td></tr>`).join("")}</tbody></table></div>
+      <div><span class="lbl">Your matches</span><ol class="games">${r.mine.map((m) => `<li class="${m.won ? "w" : "l"}">${m.label ? `<b>${esc(m.label)}</b> ` : ""}vs ${esc(m.opp)}: ${m.won ? "won" : "lost"} by ${m.margin} <span class="muted">(${sc(m.first)} and ${sc(m.second)})</span></li>`).join("")}</ol></div></div>
+      <span class="lbl">Form: how your players' ratings moved</span>
+      <ul class="formList">${mv.filter((c) => c.d !== 0).slice(0, 6).concat(mv.filter((c) => c.d !== 0).slice(-4)).filter((c, i, a) => a.indexOf(c) === i)
+        .map((c) => `<li><b>${esc(c.name)}</b> bat ${c.bat[1]} ${arrow(...c.bat)} · bowl ${c.bowl[1]} ${arrow(...c.bowl)}</li>`).join("")}</ul>
+      <span class="lbl">Career so far</span><ol class="games">${career.history.map((h) => `<li>${h.season}: finished ${h.finish}${h.champion === career.human ? " · champions" : ` · ${esc(h.champion)} won`}</li>`).join("")}</ol>
+      <div class="controls"><button id="toRetain" class="btn hot">Retentions for ${career.season + 1}</button></div></div>`;
+    $("toRetain").addEventListener("click", openRetentions);
     $("seasonOut").scrollIntoView({ behavior: "smooth" });
+  }
+
+  function openRetentions() {
+    const team = myTeam();
+    const keep = new Set();
+    const squad = [...team.squad].sort((a, b) => fairValue(b) - fairValue(a));
+    $("retainHead").textContent = `Retentions for ${career.season + 1}`;
+    const draw = () => {
+      const kept = squad.filter((p) => keep.has(p.name));
+      const cost = kept.reduce((a, p) => a + p.price, 0);
+      const probs = retentionProblems(team, [...keep]);
+      $("retainList").innerHTML = squad.map((p) => `<label class="xiRow retainRow${keep.has(p.name) ? " on" : ""}">
+        <input type="checkbox" data-n="${esc(p.name)}" ${keep.has(p.name) ? "checked" : ""}>
+        <b>${esc(p.name)}</b><span>${ROLE_SHORT[p.role] ?? ""}${p.overseas ? " · OS" : ""} · ${p.bat}/${p.bowl}</span><span class="n">Salary ${money(p.price)}</span><span class="n">Worth ${money(fairValue(p))}</span></label>`).join("");
+      $("retainInfo").innerHTML = `<b>${kept.length}/${MAX_RETAIN}</b> kept · costs ${money(cost)} · auction purse ${money(CAP_LAKH - cost)}`
+        + (probs.length ? ` · <span class="warn">${esc(probs.join("; "))}</span>` : "");
+      $("goAuction").disabled = probs.length > 0;
+      $("goAuction").textContent = `Go to the ${career.season + 1} auction`;
+      $("retainList").querySelectorAll("input").forEach((c) => c.addEventListener("change", () => { if (c.checked) keep.add(c.dataset.n); else keep.delete(c.dataset.n); draw(); }));
+    };
+    $("goAuction").onclick = () => {
+      careerSetup = nextAuction(career, [...keep]);
+      saveCareer();
+      start(career.human);
+    };
+    draw();
+    show("retain");
   }
   $("seasonBtn").addEventListener("click", openSeason);
   $("backResults").addEventListener("click", () => show("results"));
@@ -607,6 +720,47 @@ import { simulateSeasons } from "../sim/season.js";
     simWorker.onerror = () => { $("resNote").textContent = `${base} Title odds are the quick estimate (the ball-by-ball simulator could not start).`; };
     simWorker.postMessage({ xis, sp: simProbs, seasons, seed: lotNo + 1 });
   }
+
+  // ---- online room (guest side): a phone-sized controller ----
+  let guest = null, myGuestTeam = null;
+  function guestShow(html) { $("guestView").innerHTML = html; }
+  $("joinBtn").addEventListener("click", async () => {
+    const code = $("joinCode").value.trim().toUpperCase();
+    if (code.length < 4) return;
+    show("guest"); guestShow(`<p>Joining room <b>${esc(code)}</b>…</p>`);
+    guest = joinRoom(code, {
+      onMessage: (m) => {
+        if (m.t === "lobby") {
+          guestShow(`<h2>Room ${esc(code)}</h2><p>Pick your franchise${myGuestTeam ? ` (you have <b>${esc(myGuestTeam)}</b>; waiting for the host to start)` : ""}:</p>
+            <div class="guestTeams">${m.teams.map((t) => `<button class="btn${t.id === myGuestTeam ? " hot" : ""}" data-t="${esc(t.id)}" ${t.taken && t.id !== myGuestTeam ? "disabled" : ""}>${esc(t.id)}</button>`).join("")}</div>`);
+          $("guestView").querySelectorAll("[data-t]").forEach((b) => b.addEventListener("click", () => { myGuestTeam = b.dataset.t; guest.send({ t: "pick", team: myGuestTeam }); }));
+        } else if (m.t === "state") {
+          const y = m.you;
+          const mine = m.leader && m.leader === y?.team;
+          guestShow(`<div class="panel gLot"><span class="caption small">${esc(m.round === "accelerated" ? "Accelerated round" : `${m.sold} sold · ${m.left_lots} to come`)}</span>
+            <h2>${esc(m.lot.name)}</h2><p>${esc(ROLE[m.lot.role] ?? m.lot.role)} · ${m.lot.overseas ? "Overseas" : "India"} · base ${money(m.lot.base)} · fair ${money(m.lot.fair)}</p>
+            <p class="big">${m.bid == null ? `Opens ${money(m.lot.base)}` : money(m.bid)} <span class="leader${mine ? " me" : ""}">${m.leader ? (mine ? "You lead" : esc(m.leader)) : ""}</span></p>
+            <div class="timer"><i style="width:${(m.closed ? 0 : m.left) * 100}%"></i></div>
+            <button id="gBid" class="btn hot gBig" ${m.closed || mine ? "disabled" : ""}>${esc(y?.team ?? "")} bid ${money(m.next)}</button>
+            <p class="msg" id="gMsg"></p></div>
+            <div class="panel"><b>${esc(y?.team ?? "")}</b> · ${money(y?.purse)} left · ${y?.slots} slots · ${y?.os} overseas slots
+            <p class="muted">${y?.bought.length ? y.bought.map(([n, p]) => `${esc(n)} ${money(p)}`).join(", ") : "No buys yet"}</p><p class="muted">${esc(m.feed)}</p></div>`);
+          $("gBid")?.addEventListener("click", () => guest.send({ t: "bid" }));
+        } else if (m.t === "bidResult" && !m.ok) {
+          const el = $("gMsg"); if (el) el.textContent = `Can't bid: ${m.why}.`;
+        } else if (m.t === "done") {
+          guestShow(`<div class="panel"><h2>Hammer down</h2><p>${esc(m.team)} finished <b>${m.rank} of 10</b> with a squad score of <b>${m.score}</b>/100.</p>
+            <p>${m.buys.map(([n, p]) => `${esc(n)} ${money(p)}`).join(", ") || "No buys."}</p></div>`);
+        }
+      },
+      onClose: () => guestShow(`<p>The host closed the room.</p>`),
+      onError: (e) => guestShow(`<p>Could not join room ${esc(code)} (${esc(e.type || e.message)}). Check the code and that the host is on the game's public page.</p>`),
+    });
+  });
+
+  // Join link: play.html#join=ABCDE
+  const jm = location.hash.match(/join=([A-Z0-9]+)/i);
+  if (jm) { $("joinCode").value = jm[1]; setTimeout(() => $("joinBtn").click(), 0); }
 
   load();
 }

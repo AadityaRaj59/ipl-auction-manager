@@ -5,6 +5,8 @@
 > **Playable.** All five phases of the plan are built. The 2027 pool is provisional until BCCI publishes the
 > official list. Play it on GitHub Pages once Pages is switched on for this repo (Settings → Pages → Source: GitHub Actions).
 
+![A bidding war in the auction room](docs/images/bidding_war.gif)
+
 ## The first goal: predict the real IPL 2027 auction before it happens
 
 The real auction is on **16 December 2026**. Before then, this repo will publish a predicted price for every player in the official pool, each with the top 3 reasons behind it, in [`predictions/2027_auction.md`](predictions/2027_auction.md). After the auction, the same file gets the actual prices and an honest write-up of what the model got wrong.
@@ -205,7 +207,8 @@ that team and bids up to 10% harder against it. The results screen names the fie
 | Bluffs | An owner who dislikes the leading team may push the price up to drain their purse, and can get stuck with the player |
 | Intel cards | 3 per auction (2 in quick): reveal the keenest rival on a lot, roughly how far they will go, and what they still must buy |
 | Press conference | Three post-auction questions; answers move fan mood and relationships. Shows how every owner feels about you |
-| Manager mode (preview) | After the auction, pick your XI and play one season ball by ball, with every match result and the playoffs |
+| Career mode | After the auction, pick your XI and play the season ball by ball (every result, playoffs, orange and purple caps). Ratings then move with form. Retain up to 6 players (max 2 overseas, at most 60% of the cap), the AI owners keep their best-value players, and everyone else goes into next season's auction under the ₹130 cr cap. Repeat for as many seasons as you like; the career is saved in the browser |
+| Online room | Host a room and share the 5-letter code (or a `play.html#join=CODE` link). Friends join from their own phones, pick a franchise and bid with one big button; the host's browser runs the auction. Peer-to-peer over WebRTC with PeerJS's free public broker, no server of ours. Tested end to end with a local broker (`?peerhost=127.0.0.1:9000`) |
 | The Machine | A seventh AI owner whose walk-away rule was learned by self-play (below) |
 
 ### The Machine: a self-taught bidder
@@ -221,11 +224,9 @@ PPO on Kaggle) is still to do.
 
 ### Not built yet (honest list)
 
-- **Online friends room** (room codes, phones): needs PeerJS or Firebase; pass-and-play is the free fallback that ships now.
 - **PPO reinforcement-learning bidders**: The Machine is the CPU-only stand-in.
 - **WebLLM dialogue**: a 1-4 GB model download in the browser; the plan keeps it off by default, and the template bank is the fallback.
-- **Full manager mode** (retentions, next auction): the season-with-your-XI preview is in.
-- **Demo GIF**: needs a screen recorder on a real machine.
+- **Player ageing and new real players in later career seasons**: career seasons reuse the real players already in the game; nobody retires yet.
 
 ### What is simplified from the real IPL rules
 

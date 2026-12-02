@@ -48,7 +48,10 @@ function pickBowler(attack, left, last, over) {
   return best;
 }
 
-export function innings(bat, bowl, P, rng, target = Infinity) {
+// `stats` (optional): name -> { runs, balls, outs, wkts, bowled, conceded }, filled in as the innings goes.
+export function innings(bat, bowl, P, rng, target = Infinity, stats = null) {
+  const st = (p) => (stats[p.name] ??= { runs: 0, balls: 0, outs: 0, wkts: 0, bowled: 0, conceded: 0, inns: 0 });
+  if (stats) { st(bat.order[0]).inns++; st(bat.order[1]).inns++; }
   const left = bowl.attack.map(() => 4);
   let runs = 0, wkts = 0, striker = 0, non = 1, next = 2, last = -1;
   for (let over = 0; over < 20; over++) {
@@ -63,12 +66,17 @@ export function innings(bat, bowl, P, rng, target = Infinity) {
       while (k < c.length - 1 && u > c[k]) k++;
       const o = P.outcomes[k];
       runs += RUNS[o];
+      if (stats) {
+        const bw = st(bowl.attack[bi]); bw.conceded += RUNS[o];
+        if (o !== "wd" && o !== "nb") { bw.bowled++; const bt = st(bat.order[striker]); bt.balls++; bt.runs += RUNS[o]; if (o === "W") { bt.outs++; bw.wkts++; } }
+      }
       if (o === "wd" || o === "nb") continue;
       legal++;
       if (o === "W") {
         wkts++;
         if (wkts >= 10 || next >= bat.order.length) return { runs, wkts, balls: over * 6 + legal };
         striker = next++;
+        if (stats) st(bat.order[striker]).inns++;
       } else if (RUNS[o] % 2 === 1) [striker, non] = [non, striker];
       if (runs > target) return { runs, wkts, balls: over * 6 + legal };
     }
@@ -78,13 +86,13 @@ export function innings(bat, bowl, P, rng, target = Infinity) {
 }
 
 // Returns the winner's key ("a" or "b") and the scores. Toss decides who bats first.
-export function playMatch(A, B, P, rng) {
+export function playMatch(A, B, P, rng, stats = null) {
   const aFirst = rng() < 0.5;
   const [first, second] = aFirst ? [A, B] : [B, A];
-  const i1 = innings(first, second, P, rng);
-  const i2 = innings(second, first, P, rng, i1.runs);
+  const i1 = innings(first, second, P, rng, Infinity, stats);
+  const i2 = innings(second, first, P, rng, i1.runs, stats);
   let firstWins = i1.runs > i2.runs;
   if (i1.runs === i2.runs) firstWins = rng() < 0.5;    // super over, as a coin flip
   const aWins = firstWins === aFirst;
-  return { winner: aWins ? "a" : "b", first: i1, second: i2 };
+  return { winner: aWins ? "a" : "b", first: i1, second: i2, aFirst };
 }
