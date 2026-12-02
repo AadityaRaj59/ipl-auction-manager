@@ -186,3 +186,6 @@ td.parts span{display:inline-block;min-width:2.2em;text-align:right;font-variant
 .guestTeams{display:flex;flex-wrap:wrap;gap:8px}
 .gLot .big{font-family:Bangers,Impact,sans-serif;font-size:40px;margin:.2em 0}
 .gBig{width:100%;font-size:26px;padding:18px;margin-top:12px}
+.share{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.share input{flex:1 1 220px;min-width:0;font:inherit;padding:6px 10px;border:3px solid var(--ink)}
+#histPick select{font:inherit;padding:6px 10px;border:3px solid var(--ink);margin-left:8px}

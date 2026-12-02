@@ -145,7 +145,8 @@ nav .btn{min-height:46px;font-size:22px;padding:0 18px}
 .strip .num{position:absolute;top:8px;left:8px;background:var(--ink);color:#fff;font-family:Bangers;font-size:22px;padding:2px 10px}
 .strip p{margin-top:6px;font-size:17px}
 .modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px}
-.mode{padding:22px;display:flex;flex-direction:column;gap:10px}
+.mode{padding:22px;display:flex;flex-direction:column;gap:10px;color:inherit;text-decoration:none;transition:transform .15s}
+a.mode:hover,a.mode:focus-visible{transform:translate(-3px,-3px)}
 .mode .stick{align-self:flex-start;font-family:Bangers;font-size:20px;letter-spacing:.05em;background:var(--green);color:#fff;border:3px solid var(--ink);padding:2px 10px;transform:rotate(-3deg)}
 .mode.later{background:#EFE7D2;box-shadow:7px 7px 0 rgba(20,20,20,.35);border-style:dashed}
 .mode.later .stick{background:#fff;color:var(--ink)}
@@ -512,12 +513,13 @@ body.playing #game{display:block}
   <div class="wrap">
     <div class="secHead reveal"><h2>Pick your game mode</h2></div>
     <div class="modes">
-      <div class="panel mode reveal"><span class="stick">At launch!</span><h3>Solo vs AI</h3><p>You and nine AI franchises, from the marquee set to the accelerated round.</p></div>
-      <div class="panel mode reveal"><span class="stick">At launch!</span><h3>Quick auction</h3><p>Thirty players, faster timers. A full fight in about ten minutes.</p></div>
-      <div class="panel mode reveal"><span class="stick">At launch!</span><h3>Predict the real auction</h3><p>The real 2027 pool, priced by the model before the hammer falls.</p></div>
-      <div class="panel mode later reveal"><span class="stick">Coming soon</span><h3>Friends room</h3><p>Share a room code. Everyone bids live from their own phone.</p></div>
-      <div class="panel mode later reveal"><span class="stick">Coming soon</span><h3>History replay</h3><p>Take a seat at a past auction and do it better.</p></div>
-      <div class="panel mode later reveal"><span class="stick">Coming soon</span><h3>Manager mode</h3><p>Pick your XI, play the season, retain, release and go again.</p></div>
+      <a class="panel mode reveal" href="play.html?mode=mini"><span class="stick">Play now</span><h3>Solo vs AI</h3><p>The real 2027 mini auction: real retained squads and purses, you against nine AI owners.</p></a>
+      <a class="panel mode reveal" href="play.html?mode=quick"><span class="stick">Play now</span><h3>Quick auction</h3><p>Thirty real players and a faster clock. A full fight in about ten minutes.</p></a>
+      <a class="panel mode reveal" href="play.html?mode=mega"><span class="stick">Play now</span><h3>What-if mega auction</h3><p>Everyone starts empty with ₹130 Cr and every 2027 player goes back in the pool.</p></a>
+      <a class="panel mode reveal" href="play.html?mode=mini#online"><span class="stick">Play now</span><h3>Friends room</h3><p>Host a private room and send the link. Everyone bids live from their own phone.</p></a>
+      <a class="panel mode reveal" href="play.html?mode=history"><span class="stick">Play now</span><h3>History replay</h3><p>Take a seat at the real 2024, 2025 or 2026 auction and beat what your franchise really bought.</p></a>
+      <a class="panel mode reveal" href="play.html?mode=career"><span class="stick">Play now</span><h3>Manager mode</h3><p>Win the auction, pick your XI, play the season ball by ball, retain, release and go again.</p></a>
+      <a class="panel mode reveal" href="#predict"><span class="stick">Read it</span><h3>Predict the real auction</h3><p>The real 2027 pool, priced by the model before the hammer falls on 16 December.</p></a>
     </div>
   </div>
 </section>
@@ -535,7 +537,7 @@ body.playing #game{display:block}
 <section class="band" id="predict" style="padding-top:0">
   <div class="wrap">
     <div class="panel predict reveal">
-      <div><h2>The AI prices the real auction first!</h2><p>Before the IPL 2027 auction, the model publishes a fair value for every player in the pool. Early prices for the 86 released players are out now; the full list drops 15 December. After the hammer, every miss gets explained in public.</p><a class="btn hot" href="https://github.com/AadityaRaj59/ipl-auction-manager/blob/phase2-engine/predictions/2027_auction_provisional.md">See the early predictions</a></div>
+      <div><h2>The AI prices the real auction first!</h2><p>Before the IPL 2027 auction, the model publishes a fair value for every player in the pool. Early prices for 236 players (the 86 released ones plus likely entrants) are out now; the full list follows once BCCI publishes the official pool. After the hammer, every miss gets explained in public.</p><a class="btn hot" href="https://github.com/AadityaRaj59/ipl-auction-manager/blob/main/predictions/2027_auction_provisional.md">See the early predictions</a></div>
       <svg class="dateBurst wob" viewBox="0 0 300 260" role="img" aria-label="Auction day, 16 December 2026"><polygon points="150,6 178,58 240,26 226,88 296,96 238,134 286,190 214,180 214,252 166,206 130,254 116,190 46,214 74,150 6,128 70,98 34,40 104,62 122,8" fill="#FFD23F" stroke="#141414" stroke-width="6"/><text x="150" y="146" text-anchor="middle" font-family="Bangers, Impact" font-size="92" fill="#141414">16 DEC</text><text x="150" y="182" text-anchor="middle" font-family="Comic Neue, sans-serif" font-weight="700" font-size="20" fill="#141414">Auction day · 2026</text></svg>
     </div>
   </div>
@@ -543,7 +545,7 @@ body.playing #game{display:block}
 
 <footer>
   <div class="wrap">
-    <div><a class="logo" href="#top">Purse <span>&amp;</span> Power</a><p style="margin-top:8px">An unofficial fan project. Not affiliated with the IPL, the BCCI or any franchise. All owners and preview players are fictional.</p></div>
+    <div><a class="logo" href="#top">Purse <span>&amp;</span> Power</a><p style="margin-top:8px">An unofficial fan project. Not affiliated with the IPL, the BCCI or any franchise. All owners are fictional; player names and stats are real, team names are plain text only.</p></div>
     <p>Match data from Cricsheet. Built only with free and open-source tools, hosted on GitHub Pages.</p>
   </div>
 </footer>
