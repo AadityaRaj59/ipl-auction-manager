@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "window": "IPL auctions 2018-2026, recent years weighted more",
+  "range": [
+   0.85,
+   1.2
+  ]
+ },
+ "teams": {
+  "CSK": {
+   "mult": {
+    "batter": 0.85,
+    "keeper": 1.2,
+    "allrounder": 1.17,
+    "bowler": 0.891,
+    "overseas": 0.87,
+    "star": 0.98
+   },
+   "known_for": [
+    "spends 73% more than average on wicketkeepers",
+    "spends 44% less than average on batters"
+   ],
+   "lots": 97,
+   "spend_cr": 267.9
+  },
+  "DC": {
+   "mult": {
+    "batter": 1.191,
+    "keeper": 1.106,
+    "allrounder": 0.85,
+    "bowler": 1.03,
+    "overseas": 0.983,
+    "star": 0.886
+   },
+   "known_for": [
+    "spends 42% more than average on batters",
+    "spends 32% less than average on all-rounders"
+   ],
+   "lots": 108,
+   "spend_cr": 264.4
+  },
+  "GT": {
+   "mult": {
+    "batter": 0.892,
+    "keeper": 0.999,
+    "allrounder": 0.915,
+    "bowler": 1.135,
+    "overseas": 0.985,
+    "star": 0.969
+   },
+   "known_for": [
+    "spends 29% more than average on bowlers",
+    "spends 20% less than average on batters"
+   ],
+   "lots": 60,
+   "spend_cr": 176.8
+  },
+  "KKR": {
+   "mult": {
+    "batter": 1.114,
+    "keeper": 0.963,
+    "allrounder": 0.937,
+    "bowler": 1.026,
+    "overseas": 1.114,
+    "star": 1.128
+   },
+   "known_for": [
+    "spends 27% more than average on star lots",
+    "spends 24% more than average on batters"
+   ],
+   "lots": 109,
+   "spend_cr": 301.9
+  },
+  "LSG": {
+   "mult": {
+    "batter": 1.17,
+    "keeper": 1.174,
+    "allrounder": 0.854,
+    "bowler": 0.93,
+    "overseas": 0.916,
+    "star": 0.976
+   },
+   "known_for": [
+    "spends 38% more than average on wicketkeepers",
+    "spends 37% more than average on batters"
+   ],
+   "lots": 58,
+   "spend_cr": 179.6
+  },
+  "MI": {
+   "mult": {
+    "batter": 0.868,
+    "keeper": 1.2,
+    "allrounder": 0.969,
+    "bowler": 1.09,
+    "overseas": 1.097,
+    "star": 0.892
+   },
+   "known_for": [
+    "spends 50% more than average on wicketkeepers",
+    "spends 25% less than average on batters"
+   ],
+   "lots": 101,
+   "spend_cr": 208.9
+  },
+  "PBKS": {
+   "mult": {
+    "batter": 0.976,
+    "keeper": 0.85,
+    "allrounder": 1.128,
+    "bowler": 0.936,
+    "overseas": 0.978,
+    "star": 1.151
+   },
+   "known_for": [
+    "spends 63% less than average on wicketkeepers",
+    "spends 33% more than average on star lots"
+   ],
+   "lots": 115,
+   "spend_cr": 392.1
+  },
+  "RCB": {
+   "mult": {
+    "batter": 0.92,
+    "keeper": 0.85,
+    "allrounder": 1.129,
+    "bowler": 0.984,
+    "overseas": 1.06,
+    "star": 0.986
+   },
+   "known_for": [
+    "spends 37% less than average on wicketkeepers",
+    "spends 27% more than average on all-rounders"
+   ],
+   "lots": 106,
+   "spend_cr": 307.9
+  },
+  "RR": {
+   "mult": {
+    "batter": 0.911,
+    "keeper": 0.85,
+    "allrounder": 0.85,
+    "bowler": 1.197,
+    "overseas": 0.977,
+    "star": 0.877
+   },
+   "known_for": [
+    "spends 45% less than average on all-rounders",
+    "spends 43% more than average on bowlers"
+   ],
+   "lots": 108,
+   "spend_cr": 257.0
+  },
+  "SRH": {
+   "mult": {
+    "batter": 1.093,
+    "keeper": 0.953,
+    "allrounder": 1.093,
+    "bowler": 0.85,
+    "overseas": 0.989,
+    "star": 0.989
+   },
+   "known_for": [
+    "spends 34% less than average on bowlers"
+   ],
+   "lots": 100,
+   "spend_cr": 272.7
+  }
+ }
+}

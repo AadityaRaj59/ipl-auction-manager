@@ -14,7 +14,7 @@ from common import CRICSHEET_RAW
 BASE = "https://cricsheet.org"
 ZIPS = [
     "ipl_json.zip",   # Indian Premier League
-    "t20s_json.zip",  # T20 internationals
+    "t20s_male_json.zip",  # T20 internationals (men only)
     "bbl_json.zip",   # Big Bash League
     "psl_json.zip",   # Pakistan Super League
     "cpl_json.zip",   # Caribbean Premier League

@@ -1,0 +1,190 @@
+{
+ "features": [
+  "bias",
+  "must",
+  "onList",
+  "offList",
+  "wealth",
+  "marquee",
+  "late",
+  "mustFill"
+ ],
+ "weights": [
+  0.086,
+  -0.156,
+  0.321,
+  -0.134,
+  1.113,
+  -0.095,
+  0.392,
+  0.182
+ ],
+ "history": [
+  {
+   "iter": 1,
+   "best_reward": 7.35,
+   "elite_reward": 5.79
+  },
+  {
+   "iter": 2,
+   "best_reward": 6.41,
+   "elite_reward": 5.75
+  },
+  {
+   "iter": 3,
+   "best_reward": 6.57,
+   "elite_reward": 5.93
+  },
+  {
+   "iter": 4,
+   "best_reward": 6.84,
+   "elite_reward": 6.38
+  },
+  {
+   "iter": 5,
+   "best_reward": 6.86,
+   "elite_reward": 6.25
+  },
+  {
+   "iter": 6,
+   "best_reward": 7.88,
+   "elite_reward": 6.78
+  },
+  {
+   "iter": 7,
+   "best_reward": 6.93,
+   "elite_reward": 6.38
+  },
+  {
+   "iter": 8,
+   "best_reward": 7.39,
+   "elite_reward": 6.87
+  },
+  {
+   "iter": 9,
+   "best_reward": 7.17,
+   "elite_reward": 6.62
+  },
+  {
+   "iter": 10,
+   "best_reward": 8.64,
+   "elite_reward": 7.2
+  },
+  {
+   "iter": 11,
+   "best_reward": 7.12,
+   "elite_reward": 6.79
+  },
+  {
+   "iter": 12,
+   "best_reward": 8.17,
+   "elite_reward": 7.35
+  },
+  {
+   "iter": 13,
+   "best_reward": 7.54,
+   "elite_reward": 6.89
+  },
+  {
+   "iter": 14,
+   "best_reward": 8.03,
+   "elite_reward": 7.21
+  },
+  {
+   "iter": 15,
+   "best_reward": 8.53,
+   "elite_reward": 7.58
+  },
+  {
+   "iter": 16,
+   "best_reward": 7.66,
+   "elite_reward": 7.33
+  },
+  {
+   "iter": 17,
+   "best_reward": 8.63,
+   "elite_reward": 7.65
+  },
+  {
+   "iter": 18,
+   "best_reward": 7.96,
+   "elite_reward": 7.35
+  },
+  {
+   "iter": 19,
+   "best_reward": 7.5,
+   "elite_reward": 7.1
+  },
+  {
+   "iter": 20,
+   "best_reward": 8.87,
+   "elite_reward": 7.25
+  },
+  {
+   "iter": 21,
+   "best_reward": 7.76,
+   "elite_reward": 7.49
+  },
+  {
+   "iter": 22,
+   "best_reward": 7.63,
+   "elite_reward": 7.03
+  },
+  {
+   "iter": 23,
+   "best_reward": 7.97,
+   "elite_reward": 7.13
+  },
+  {
+   "iter": 24,
+   "best_reward": 7.9,
+   "elite_reward": 7.43
+  },
+  {
+   "iter": 25,
+   "best_reward": 7.97,
+   "elite_reward": 7.22
+  },
+  {
+   "iter": 26,
+   "best_reward": 7.73,
+   "elite_reward": 7.39
+  },
+  {
+   "iter": 27,
+   "best_reward": 8.31,
+   "elite_reward": 7.61
+  },
+  {
+   "iter": 28,
+   "best_reward": 7.9,
+   "elite_reward": 7.5
+  },
+  {
+   "iter": 29,
+   "best_reward": 8.63,
+   "elite_reward": 7.98
+  },
+  {
+   "iter": 30,
+   "best_reward": 8.34,
+   "elite_reward": 7.61
+  }
+ ],
+ "held_out": {
+  "auctions": 100,
+  "start": {
+   "reward": 1.4348943766237139,
+   "gain": 2.86,
+   "rank": 3.84,
+   "left": 0.057004224935051466
+  },
+  "learned": {
+   "reward": 1.9565588087087358,
+   "gain": 2.85,
+   "rank": 3.8,
+   "left": 0.03573764765165057
+  }
+ },
+ "method": "Cross-entropy method, self-play vs the six personality owners on the 2027 mini auction"
+}

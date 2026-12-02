@@ -17,3 +17,13 @@ mlruns/
 # node
 node_modules/
 dist/
+# no licence on this source: keep it local only
+data/raw/auctions/auction_unified.csv
+data/raw/auctions/wikipedia_snapshots/
+# derived from unlicensed rows, or large
+data/processed/auctions.csv
+data/processed/features.csv
+data/processed/player_seasons.csv
+data/processed/players.csv
+data/processed/unmatched_names.csv
+ml/models/*.joblib

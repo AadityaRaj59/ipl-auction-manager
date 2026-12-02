@@ -83,13 +83,21 @@ def fmt_value(feat, v):
     return f"{v:.2f}" if abs(v) < 10 else f"{v:.0f}"
 
 
+BASE_FEATURES = ("log_base", "base_to_purse")
+
+
 def reasons(model, X, pred_lakh, k=3):
     """Top-k SHAP drivers per row, phrased for the AI Scout tip."""
     sv = shap.TreeExplainer(model).shap_values(X[FEATURES])
     out = []
     for i in range(len(X)):
-        idx = np.argsort(-np.abs(sv[i]))[:k]
-        parts = []
+        # Base price drives most of every prediction; the Scout tip names it once, then the
+        # top k drivers beyond it.
+        order = [j for j in np.argsort(-np.abs(sv[i])) if FEATURES[j] not in BASE_FEATURES]
+        idx = order[:k]
+        base_push = (np.exp(sum(sv[i, FEATURES.index(b)] for b in BASE_FEATURES)) - 1) * 100
+        parts = [f"base price {fmt_value('log_base', X.iloc[i]['log_base'])} "
+                 f"({'+' if base_push >= 0 else ''}{base_push:.0f}% vs an average lot)"]
         for j in idx:
             f, s = FEATURES[j], sv[i, j]
             # SHAP is in log space: express each driver as a % push on the price.
@@ -131,6 +139,13 @@ def main():
     p_lgb = np.exp(lg.predict(d.loc[te, FEATURES]))
     res["lightgbm"] = metrics(actual, p_lgb)
     res["lightgbm_params"] = best
+    # Players who went above base price (a real bidding war). The naive model can't price these.
+    cont = (d.loc[te, "sold_price_lakh"] > 1.05 * d.loc[te, "base_price_lakh"]).values
+    res["contested_only"] = {
+        "share_of_test": round(float(cont.mean()), 3),
+        "naive_base_price": metrics(actual[cont], d.loc[te, "base_price_lakh"].fillna(20).values[cont]),
+        "baseline_ridge": metrics(actual[cont], p_ridge[cont]),
+        "lightgbm": metrics(actual[cont], p_lgb[cont])}
     res["lightgbm_by_year"] = {int(yr): metrics(actual[(years[te] == yr).values], p_lgb[(years[te] == yr).values])
                                for yr in sorted(years[te].unique())}
 
@@ -154,7 +169,8 @@ def main():
     joblib.dump(final_ridge, MODELS / "valuation_ridge.joblib")
 
     (MODELS / "metrics.json").write_text(json.dumps(res, indent=2))
-    print(json.dumps({k: res[k] for k in ("naive_base_price", "baseline_ridge", "lightgbm")}, indent=2))
+    print(json.dumps({k: res[k] for k in ("naive_base_price", "baseline_ridge", "lightgbm", "contested_only",
+                                          "lightgbm_by_year", "top_features_gain")}, indent=2))
 
     try:
         import matplotlib

@@ -1,0 +1,104 @@
+player,auction_year,team,base_price_lakh,sold_price_lakh,status,role,nationality,base_price_usd,sold_price_usd,auction_set,source_url,source_revid
+Shane Warne,2008,Rajasthan Royals,,,sold,Bowler,Australia,450000,450000,Auction-1 cat A,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+MS Dhoni,2008,Chennai Super Kings,,,sold,Wicketkeeper,India,400000,1500000,Auction-1 cat A,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Adam Gilchrist,2008,Deccan Chargers,,,sold,Wicketkeeper,Australia,300000,700000,Auction-1 cat A,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Shoaib Akhtar,2008,Kolkata Knight Riders,,,sold,Bowler,Pakistan,250000,425000,Auction-1 cat A,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Mahela Jayawardene,2008,Kings XI Punjab,,,sold,Batter,Sri Lanka,250000,475000,Auction-1 cat A,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Muttiah Muralitharan,2008,Chennai Super Kings,,,sold,Bowler,Sri Lanka,250000,600000,Auction-1 cat A,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Anil Kumble,2008,Royal Challengers Bangalore,,,sold,Bowler,India,250000,500000,Auction-1 cat B,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Glenn McGrath,2008,Delhi Daredevils,,,sold,Bowler,Australia,350000,350000,Auction-1 cat B,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Mohammed Yousuf,2008,,,,unsold,Batter,Pakistan,350000,,Auction-1 cat B,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Harbhajan Singh,2008,Mumbai Indians,,,sold,Bowler,India,250000,850000,Auction-1 cat B,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Sanath Jayasuriya,2008,Mumbai Indians,,,sold,All-rounder,Sri Lanka,250000,975000,Auction-1 cat B,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Kumar Sangakkara,2008,Kings XI Punjab,,,sold,Wicketkeeper,Sri Lanka,250000,700000,Auction-1 cat B,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Ricky Ponting,2008,Kolkata Knight Riders,,,sold,Batter,Australia,335000,400000,Auction-1 cat C,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Brett Lee,2008,Kings XI Punjab,,,sold,Bowler,Australia,300000,900000,Auction-1 cat C,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Andrew Symonds,2008,Deccan Chargers,,,sold,All-rounder,Australia,250000,1350000,Auction-1 cat C,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Michael Hussey,2008,Chennai Super Kings,,,sold,Batter,Australia,250000,250000,Auction-1 cat C,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Daniel Vettori,2008,Delhi Daredevils,,,sold,Bowler,New Zealand,250000,625000,Auction-1 cat C,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Matthew Hayden,2008,Chennai Super Kings,,,sold,Batter,Australia,225000,375000,Auction-1 cat C,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Brendon McCullum,2008,Kolkata Knight Riders,,,sold,Wicketkeeper,New Zealand,175000,700000,Auction-1 cat C,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Jacob Oram,2008,Chennai Super Kings,,,sold,All-rounder,New Zealand,200000,675000,Auction-1 cat C,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Stephen Fleming,2008,Chennai Super Kings,,,sold,Batter,New Zealand,350000,350000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Graeme Smith,2008,Rajasthan Royals,,,sold,Batter,South Africa,250000,250000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Herschelle Gibbs,2008,Deccan Chargers,,,sold,Batter,South Africa,250000,575000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Chris Gayle,2008,Kolkata Knight Riders,,,sold,All-rounder,West Indies,250000,800000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Shoaib Malik,2008,Delhi Daredevils,,,sold,All-rounder,Pakistan,300000,500000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Shahid Afridi,2008,Deccan Chargers,,,sold,All-rounder,Pakistan,225000,675000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Younis Khan,2008,Rajasthan Royals,,,sold,Batter,Pakistan,225000,225000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Mohammad Asif,2008,Delhi Daredevils,,,sold,Bowler,Pakistan,225000,650000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Jacques Kallis,2008,Royal Challengers Bangalore,,,sold,All-rounder,South Africa,225000,900000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Zaheer Khan,2008,Royal Challengers Bangalore,,,sold,Bowler,India,200000,450000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Sreesanth,2008,Kings XI Punjab,,,sold,Bowler,India,200000,625000,Auction-1 cat D,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Dinesh Karthik,2008,Delhi Daredevils,,,sold,Wicketkeeper,India,200000,525000,Auction-1 cat E,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+AB de Villiers,2008,Delhi Daredevils,,,sold,Wicketkeeper,South Africa,200000,300000,Auction-1 cat E,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Mark Boucher,2008,Royal Challengers Bangalore,,,sold,Wicketkeeper,South Africa,200000,450000,Auction-1 cat E,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Parthiv Patel,2008,Chennai Super Kings,,,sold,Wicketkeeper,India,150000,325000,Auction-1 cat E,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Kamran Akmal,2008,Rajasthan Royals,,,sold,Wicketkeeper,Pakistan,150000,150000,Auction-1 cat E,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Tatenda Taibu,2008,Kolkata Knight Riders,,,sold,Wicketkeeper,Zimbabwe,125000,125000,Auction-1 cat E,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Albie Morkel,2008,Chennai Super Kings,,,sold,All-rounder,South Africa,225000,675000,Auction-1 cat F,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Ajit Agarkar,2008,Kolkata Knight Riders,,,sold,All-rounder,India,200000,350000,Auction-1 cat F,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Shaun Pollock,2008,Mumbai Indians,,,sold,All-rounder,South Africa,200000,550000,Auction-1 cat F,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Irfan Pathan,2008,Kings XI Punjab,,,sold,All-rounder,India,200000,925000,Auction-1 cat F,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Scott Styris,2008,Deccan Chargers,,,sold,All-rounder,New Zealand,175000,175000,Auction-1 cat F,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Farveez Maharoof,2008,Delhi Daredevils,,,sold,All-rounder,Sri Lanka,150000,225000,Auction-1 cat F,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Tillakaratne Dilshan,2008,Delhi Daredevils,,,sold,All-rounder,Sri Lanka,152000,250000,Auction-1 cat F,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Cameron White,2008,Royal Challengers Bangalore,,,sold,All-rounder,Australia,100000,500000,Auction-1 cat F,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Yusuf Pathan,2008,Rajasthan Royals,,,sold,All-rounder,India,100000,475000,Auction-1 cat F,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Joginder Sharma,2008,Chennai Super Kings,,,sold,All-rounder,India,100000,225000,Auction-1 cat F,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Ramnaresh Sarwan,2008,Kings XI Punjab,,,sold,Batter,West Indies,225000,225000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Simon Katich,2008,Kings XI Punjab,,,sold,Batter,Australia,200000,200000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Justin Langer,2008,Rajasthan Royals,,,sold,Batter,Australia,200000,200000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Gautam Gambhir,2008,Delhi Daredevils,,,sold,Batter,India,220000,725000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Robin Uthappa,2008,Mumbai Indians,,,sold,Batter,India,200000,800000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Shivnarine Chanderpaul,2008,Royal Challengers Bangalore,,,sold,Batter,West Indies,200000,200000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Ashwell Prince,2008,,,,unsold,Batter,South Africa,175000,,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+VVS Laxman,2008,Deccan Chargers,,,sold,Batter,India,150000,375000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Wasim Jaffer,2008,Royal Challengers Bangalore,,,sold,Batter,India,150000,150000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Rohit Sharma,2008,Deccan Chargers,,,sold,Batter,India,150000,750000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Loots Bosman,2008,Mumbai Indians,,,sold,Batter,South Africa,150000,175000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Mohammad Kaif,2008,Rajasthan Royals,,,sold,Batter,India,125000,675000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Suresh Raina,2008,Chennai Super Kings,,,sold,Batter,India,125000,650000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Manoj Tiwary,2008,Delhi Daredevils,,,sold,Batter,India,100000,675000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Chamara Silva,2008,Deccan Chargers,,,sold,Batter,Sri Lanka,100000,100000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+David Hussey,2008,Kolkata Knight Riders,,,sold,Batter,Australia,100000,625000,Auction-1 cat G,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Nathan Bracken,2008,Royal Challengers Bangalore,,,sold,Bowler,Australia,225000,325000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+R P Singh,2008,Deccan Chargers,,,sold,Bowler,India,200000,875000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Murali Kartik,2008,Kolkata Knight Riders,,,sold,Bowler,India,200000,425000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Makhaya Ntini,2008,Chennai Super Kings,,,sold,Bowler,South Africa,200000,200000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Lasith Malinga,2008,Mumbai Indians,,,sold,Bowler,Sri Lanka,200000,350000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Chaminda Vaas,2008,Deccan Chargers,,,sold,Bowler,Sri Lanka,200000,200000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Ramesh Powar,2008,Kings XI Punjab,,,sold,Bowler,India,150000,170000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Umar Gul,2008,Kolkata Knight Riders,,,sold,Bowler,Pakistan,150000,150000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Dale Steyn,2008,Royal Challengers Bangalore,,,sold,Bowler,South Africa,150000,325000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Dilhara Fernando,2008,Mumbai Indians,,,sold,Bowler,Sri Lanka,150000,150000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Ishant Sharma,2008,Kolkata Knight Riders,,,sold,Bowler,India,150000,950000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Piyush Chawla,2008,Kings XI Punjab,,,sold,Bowler,India,125000,400000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Munaf Patel,2008,Rajasthan Royals,,,sold,Bowler,India,100000,275000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Nuwan Zoysa,2008,Deccan Chargers,,,sold,Bowler,Sri Lanka,100000,110000,Auction-1 cat H,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Mohammed Yousuf,2008,,,,unsold,Batter,Pakistan,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Morne Morkel,2008,Rajasthan Royals,,,sold,Bowler,South Africa,,60000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Ashwell Prince,2008,Mumbai Indians,,,sold,Batter,South Africa,,175000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Kyle Mills,2008,Kings XI Punjab,,,sold,Bowler,New Zealand,,150000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Mohammad Hafeez,2008,Kolkata Knight Riders,,,sold,All-rounder,Pakistan,,100000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Ross Taylor,2008,Royal Challengers Bangalore,,,sold,Batter,New Zealand,,100000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Peter Fulton,2008,,,,unsold,Batter,New Zealand,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Jamie How,2008,,,,unsold,Batter,New Zealand,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Jeetan Patel,2008,,,,unsold,All-rounder,New Zealand,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Chris Martin,2008,,,,unsold,Bowler,New Zealand,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+James Franklin,2008,,,,unsold,All-rounder,New Zealand,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Brad Hodge,2008,,,,unsold,All-rounder,Australia,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Shane Watson,2008,Rajasthan Royals,,,sold,All-rounder,Australia,,125000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Phil Jaques,2008,,,,unsold,Batter,Australia,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+James Hopes,2008,Kings XI Punjab,,,sold,All-rounder,Australia,,300000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Brett Geeves,2008,Delhi Daredevils,,,sold,Bowler,Australia,,50000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Luke Pomersbach,2008,Kings XI Punjab,,,sold,Batter,Australia,,50000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Prasanna Jayawardene,2008,,,,unsold,Wicketkeeper,Sri Lanka,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Mohammad Ashraful,2008,,,,unsold,Batter,Bangladesh,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Mashrafe Mortaza,2008,,,,unsold,All-rounder,Bangladesh,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Misbah-ul-Haq,2008,Royal Challengers Bangalore,,,sold,Batter,Pakistan,,125000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Salman Butt,2008,Kolkata Knight Riders,,,sold,Batter,Pakistan,,100000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Yasir Hameed,2008,,,,unsold,Batter,Pakistan,,,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Dimitri Mascarenhas,2008,Rajasthan Royals,,,sold,All-rounder,England,,100000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Sohail Tanvir,2008,Rajasthan Royals,,,sold,Bowler,Pakistan,,100000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
+Abdur Razzak,2008,Royal Challengers Bangalore,,,sold,Bowler,Bangladesh,,50000,Auction-2,https://en.wikipedia.org/wiki/List_of_2008_Indian_Premier_League_auctions_and_personnel_signings,1388052293
