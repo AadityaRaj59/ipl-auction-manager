@@ -5,50 +5,16 @@
   "role": "bowler",
   "overseas": false,
   "base_lakh": 200.0,
-  "fair_value_lakh": 750.0,
+  "fair_value_lakh": 795.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+201% vs an average lot)",
-   "IPL strike rate (158) +58%",
+   "base price ₹2.00 cr (+204% vs an average lot)",
+   "IPL strike rate (158) +59%",
    "recent IPL matches (20) +49%",
    "previous auction price (₹9.75 cr) +17%"
   ],
   "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Travis Head",
-  "id": "12b610c2",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 745.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹2.00 cr (+204% vs an average lot)",
-   "recent IPL matches (27) +89%",
-   "IPL strike rate (170) +55%",
-   "years in T20 (14) -13%"
-  ],
-  "nationality": "Overseas",
-  "source": "released"
- },
- {
-  "player": "Shimron Hetmyer",
-  "id": "48a1d7b7",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 705.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹2.00 cr (+171% vs an average lot)",
-   "recent IPL matches (20) +44%",
-   "IPL strike rate (149) +33%",
-   "recent strike rate (168) +31%"
-  ],
-  "nationality": "Overseas",
-  "source": "released"
+  "source": "official"
  },
  {
   "player": "Trent Boult",
@@ -56,50 +22,33 @@
   "role": "bowler",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 695.0,
+  "fair_value_lakh": 740.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+203% vs an average lot)",
+   "base price ₹2.00 cr (+206% vs an average lot)",
    "recent IPL matches (21) +46%",
    "previous auction price (₹12.50 cr) +21%",
    "recent death-overs economy (9.34) +11%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "New Zealand",
+  "source": "official"
  },
  {
-  "player": "Mitchell Starc",
-  "id": "3fb19989",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 670.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹2.00 cr (+204% vs an average lot)",
-   "recent IPL matches (18) +52%",
-   "previous auction price (₹11.75 cr) +25%",
-   "years in T20 (15) -13%"
-  ],
-  "nationality": "Overseas",
-  "source": "released"
- },
- {
-  "player": "Nehal Wadhera",
-  "id": "d1a60072",
+  "player": "Shimron Hetmyer",
+  "id": "48a1d7b7",
   "role": "batter",
-  "overseas": false,
+  "overseas": true,
   "base_lakh": 200.0,
   "fair_value_lakh": 625.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+167% vs an average lot)",
-   "recent IPL matches (21) +43%",
-   "overseas player (no) +10%",
-   "recent IPL runs per match (21) +8%"
+   "base price ₹2.00 cr (+162% vs an average lot)",
+   "recent IPL matches (20) +45%",
+   "recent strike rate (168) +33%",
+   "IPL strike rate (149) +32%"
   ],
-  "nationality": "India",
-  "source": "released"
+  "nationality": "West Indies",
+  "source": "official"
  },
  {
   "player": "Deepak Chahar",
@@ -107,50 +56,16 @@
   "role": "bowler",
   "overseas": false,
   "base_lakh": 200.0,
-  "fair_value_lakh": 595.0,
+  "fair_value_lakh": 620.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+198% vs an average lot)",
+   "base price ₹2.00 cr (+201% vs an average lot)",
    "recent IPL matches (22) +49%",
    "previous auction price (₹9.25 cr) +17%",
    "auction purse size (130) +9%"
   ],
   "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Pathum Nissanka",
-  "id": "8ee36b18",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 590.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹2.00 cr (+173% vs an average lot)",
-   "IPL strike rate (159) +68%",
-   "recent IPL runs per match (28) +15%",
-   "T20 matches played (137) -11%"
-  ],
-  "nationality": "Overseas",
-  "source": "released"
- },
- {
-  "player": "Shahrukh Khan",
-  "id": "7dcb9bc9",
-  "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 545.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹2.00 cr (+167% vs an average lot)",
-   "recent IPL matches (16) +45%",
-   "career dot-ball % (18) +10%",
-   "overseas player (no) +9%"
-  ],
-  "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
   "player": "Matheesha Pathirana",
@@ -158,67 +73,50 @@
   "role": "bowler",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 535.0,
+  "fair_value_lakh": 525.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+203% vs an average lot)",
+   "base price ₹2.00 cr (+204% vs an average lot)",
    "recent IPL matches (13) +42%",
    "previous auction price (₹18.00 cr) +24%",
    "recent batting average (3.50) +8%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "Sri Lanka",
+  "source": "official"
  },
  {
-  "player": "Tushar Deshpande",
-  "id": "46a9bea1",
-  "role": "bowler",
-  "overseas": false,
+  "player": "Jake Fraser-McGurk",
+  "id": "9b6e1b3f",
+  "role": "batter",
+  "overseas": true,
   "base_lakh": 200.0,
   "fair_value_lakh": 450.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+200% vs an average lot)",
-   "recent IPL matches (17) +53%",
-   "IPL strike rate (150) +31%",
-   "years in T20 (8.94) -8%"
+   "base price ₹2.00 cr (+218% vs an average lot)",
+   "IPL strike rate (199) +65%",
+   "previous auction price (₹9.00 cr) +18%",
+   "recent IPL matches (6.00) -14%"
   ],
-  "nationality": "India",
-  "source": "released"
+  "nationality": "Australia",
+  "source": "official"
  },
  {
-  "player": "Mustafizur Rahman",
-  "id": "0a8fce53",
+  "player": "Sonny Baker",
+  "id": "78c12883",
   "role": "bowler",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 430.0,
+  "fair_value_lakh": 360.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+240% vs an average lot)",
-   "recent IPL matches (3.00) -17%",
-   "previous auction price (₹9.20 cr) +20%",
-   "recent death-overs economy (7.35) +16%"
+   "base price ₹2.00 cr (+269% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent death-overs economy (8.23) +10%",
+   "overs bowled per match (3.87) +7%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
- },
- {
-  "player": "Jacob Bethell",
-  "id": "3c55c703",
-  "role": "allrounder",
-  "overseas": true,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 390.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹2.00 cr (+163% vs an average lot)",
-   "recent death-overs economy (3.18) +17%",
-   "recent boundary % (20) +12%",
-   "overseas player (yes) -10%"
-  ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "England",
+  "source": "official"
  },
  {
   "player": "Rachin Ravindra",
@@ -226,84 +124,16 @@
   "role": "allrounder",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 370.0,
+  "fair_value_lakh": 350.0,
   "confidence": "high",
   "reasons": [
    "base price ₹2.00 cr (+161% vs an average lot)",
    "recent death-overs economy (6.20) +17%",
-   "overseas player (yes) -9%",
+   "overseas player (yes) -8%",
    "recent IPL runs per match (24) +9%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
- },
- {
-  "player": "Nitish Rana",
-  "id": "fb2d1dda",
-  "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 350.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹2.00 cr (+162% vs an average lot)",
-   "recent IPL matches (20) +48%",
-   "T20 matches played (178) -13%",
-   "years in T20 (11) -11%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Lockie Ferguson",
-  "id": "2f9d0389",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 340.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹2.00 cr (+218% vs an average lot)",
-   "IPL strike rate (153) +47%",
-   "recent IPL matches (7.00) -11%",
-   "years in T20 (9.95) -9%"
-  ],
-  "nationality": "Overseas",
-  "source": "released"
- },
- {
-  "player": "Tejasvi Singh",
-  "id": "f12fe2a1",
-  "role": "keeper",
-  "overseas": false,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 330.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹2.00 cr (+240% vs an average lot)",
-   "recent IPL matches (2.00) -18%",
-   "overseas player (no) +10%",
-   "years in T20 (0.57) +9%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "AM Ghazanfar",
-  "id": "9ca68676",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 315.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹2.00 cr (+190% vs an average lot)",
-   "recent IPL matches (11) +14%",
-   "recent death-overs economy (9.48) +9%",
-   "overseas player (yes) -7%"
-  ],
-  "nationality": "Afghanistan",
-  "source": "released"
+  "nationality": "New Zealand",
+  "source": "official"
  },
  {
   "player": "Spencer Johnson",
@@ -311,7 +141,7 @@
   "role": "bowler",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 315.0,
+  "fair_value_lakh": 325.0,
   "confidence": "high",
   "reasons": [
    "base price ₹2.00 cr (+215% vs an average lot)",
@@ -319,42 +149,59 @@
    "recent IPL matches (7.00) -8%",
    "overseas player (yes) -7%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "Australia",
+  "source": "official"
  },
  {
-  "player": "Navdeep Saini",
-  "id": "21d4e29b",
+  "player": "Pathum Nissanka",
+  "id": "8ee36b18",
+  "role": "batter",
+  "overseas": true,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 325.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+11% vs an average lot)",
+   "IPL strike rate (159) +68%",
+   "recent IPL matches (10) +34%",
+   "recent IPL runs per match (28) +15%"
+  ],
+  "nationality": "Sri Lanka",
+  "source": "official"
+ },
+ {
+  "player": "Mahli Beardman",
+  "id": "b5a12740",
   "role": "bowler",
-  "overseas": false,
+  "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 310.0,
+  "fair_value_lakh": 300.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+293% vs an average lot)",
-   "recent IPL matches (1.00) -19%",
-   "years in T20 (11) -9%",
-   "overseas player (no) +6%"
+   "base price ₹2.00 cr (+253% vs an average lot)",
+   "recent death-overs economy (7.18) +22%",
+   "recent IPL matches (0.00) -18%",
+   "overseas player (yes) -6%"
   ],
-  "nationality": "India",
-  "source": "released"
+  "nationality": "Australia",
+  "source": "official"
  },
  {
-  "player": "Prashant Veer",
-  "id": "e148e6bd",
+  "player": "Ben Stokes",
+  "id": "e087956b",
   "role": "allrounder",
-  "overseas": false,
+  "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 310.0,
+  "fair_value_lakh": 290.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+250% vs an average lot)",
-   "previous auction price (₹14.20 cr) +20%",
-   "recent IPL matches (6.00) -14%",
-   "overseas player (no) +7%"
+   "base price ₹2.00 cr (+269% vs an average lot)",
+   "previous auction price (₹16.25 cr) +32%",
+   "recent IPL matches (0.00) -18%",
+   "years in T20 (15) -15%"
   ],
-  "nationality": "India",
-  "source": "released"
+  "nationality": "England",
+  "source": "official"
  },
  {
   "player": "Gerald Coetzee",
@@ -362,7 +209,7 @@
   "role": "bowler",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 285.0,
+  "fair_value_lakh": 290.0,
   "confidence": "high",
   "reasons": [
    "base price ₹2.00 cr (+246% vs an average lot)",
@@ -370,59 +217,76 @@
    "recent boundary % (19) +7%",
    "overseas player (yes) -5%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "South Africa",
+  "source": "official"
  },
  {
-  "player": "Chris Lynn",
-  "id": "45eda7c8",
-  "role": "batter",
+  "player": "Fazalhaq Farooqi",
+  "id": "e9c7f0d0",
+  "role": "bowler",
   "overseas": true,
   "base_lakh": 200.0,
   "fair_value_lakh": 285.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+235% vs an average lot)",
-   "recent strike rate (168) +37%",
-   "recent IPL matches (0.00) -20%",
-   "years in T20 (15) -17%"
+   "base price ₹2.00 cr (+234% vs an average lot)",
+   "recent IPL matches (5.00) -18%",
+   "auction purse size (130) +8%",
+   "overseas player (yes) -7%"
   ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
+  "nationality": "Afghanistan",
+  "source": "official"
  },
  {
-  "player": "Mangesh Yadav",
-  "id": null,
-  "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 200.0,
-  "fair_value_lakh": 260.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹2.00 cr (+255% vs an average lot)",
-   "recent IPL matches (no data) -19%",
-   "previous auction price (₹5.20 cr) +11%",
-   "overseas player (no) +8%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "David Warner",
-  "id": "dcce6f09",
+  "player": "Daryl Mitchell",
+  "id": "eade4650",
   "role": "batter",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 250.0,
+  "fair_value_lakh": 280.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+233% vs an average lot)",
+   "base price ₹2.00 cr (+243% vs an average lot)",
    "recent IPL matches (0.00) -20%",
-   "years in T20 (18) -18%",
-   "previous auction price (₹6.25 cr) +11%"
+   "previous auction price (₹14.00 cr) +24%",
+   "T20 matches played (154) -10%"
   ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
+  "nationality": "New Zealand",
+  "source": "official"
+ },
+ {
+  "player": "Abishek Porel",
+  "id": "ad3b6e95",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 40.0,
+  "fair_value_lakh": 280.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.40 cr (-20% vs an average lot)",
+   "recent IPL matches (17) +82%",
+   "recent IPL runs per match (24) +20%",
+   "pool size (282) +12%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Tushar Deshpande",
+  "id": "46a9bea1",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 100.0,
+  "fair_value_lakh": 265.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹1.00 cr (+54% vs an average lot)",
+   "recent IPL matches (17) +76%",
+   "IPL strike rate (150) +33%",
+   "years in T20 (8.94) -10%"
+  ],
+  "nationality": "India",
+  "source": "official"
  },
  {
   "player": "Anrich Nortje",
@@ -430,16 +294,67 @@
   "role": "bowler",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 235.0,
+  "fair_value_lakh": 250.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+248% vs an average lot)",
+   "base price ₹2.00 cr (+251% vs an average lot)",
    "recent IPL matches (3.00) -19%",
    "auction purse size (130) +8%",
-   "T20 matches played (134) -7%"
+   "overseas player (yes) -6%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "South Africa",
+  "source": "official"
+ },
+ {
+  "player": "Shai Hope",
+  "id": "1fc6ef83",
+  "role": "keeper",
+  "overseas": true,
+  "base_lakh": 200.0,
+  "fair_value_lakh": 230.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹2.00 cr (+241% vs an average lot)",
+   "IPL strike rate (150) +32%",
+   "recent IPL matches (0.00) -22%",
+   "T20 matches played (221) -10%"
+  ],
+  "nationality": "West Indies",
+  "source": "official"
+ },
+ {
+  "player": "Daniel Sams",
+  "id": "caf69bf7",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 150.0,
+  "fair_value_lakh": 230.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹1.50 cr (+144% vs an average lot)",
+   "recent IPL matches (0.00) -25%",
+   "recent strike rate (165) +33%",
+   "recent death-overs economy (9.66) +7%"
+  ],
+  "nationality": "Australia",
+  "source": "official"
+ },
+ {
+  "player": "Michael Bracewell",
+  "id": "e38bce7a",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 200.0,
+  "fair_value_lakh": 225.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹2.00 cr (+259% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "overseas player (yes) -7%",
+   "recent dot-ball % (30) -5%"
+  ],
+  "nationality": "New Zealand",
+  "source": "official"
  },
  {
   "player": "Adam Milne",
@@ -447,16 +362,33 @@
   "role": "bowler",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 230.0,
+  "fair_value_lakh": 225.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+230% vs an average lot)",
+   "base price ₹2.00 cr (+231% vs an average lot)",
    "recent IPL matches (1.00) -21%",
    "years in T20 (16) -15%",
    "recent wickets per match (1.35) +13%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "New Zealand",
+  "source": "official"
+ },
+ {
+  "player": "Bevon Jacobs",
+  "id": "972f217b",
+  "role": "batter",
+  "overseas": true,
+  "base_lakh": 200.0,
+  "fair_value_lakh": 220.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹2.00 cr (+271% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (yes) -6%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "New Zealand",
+  "source": "official"
  },
  {
   "player": "Wanindu Hasaranga",
@@ -464,237 +396,356 @@
   "role": "allrounder",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 225.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹2.00 cr (+163% vs an average lot)",
-   "recent IPL matches (11) +11%",
-   "years in T20 (9.10) -8%",
-   "T20 matches played (228) -8%"
-  ],
-  "nationality": "Overseas",
-  "source": "released"
- },
- {
-  "player": "Matt Henry",
-  "id": "e84ac20c",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 200.0,
   "fair_value_lakh": 220.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+236% vs an average lot)",
-   "recent IPL matches (3.00) -19%",
-   "recent wickets per match (1.30) +8%",
-   "IPL economy (12) -8%"
+   "base price ₹2.00 cr (+164% vs an average lot)",
+   "recent IPL matches (11) +11%",
+   "years in T20 (9.10) -9%",
+   "T20 matches played (228) -8%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "Sri Lanka",
+  "source": "official"
  },
  {
-  "player": "Steve Smith",
-  "id": "30a45b23",
-  "role": "batter",
+  "player": "Allah Mohammad Ghazanfar",
+  "id": "9ca68676",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 150.0,
+  "fair_value_lakh": 220.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹1.50 cr (+103% vs an average lot)",
+   "recent IPL matches (11) +19%",
+   "recent death-overs economy (9.48) +9%",
+   "overseas player (yes) -7%"
+  ],
+  "nationality": "Afghanistan",
+  "source": "official"
+ },
+ {
+  "player": "Nehal Wadhera",
+  "id": "d1a60072",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 220.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-50% vs an average lot)",
+   "recent IPL matches (21) +97%",
+   "recent T20 matches (27) +13%",
+   "recent IPL runs per match (21) +13%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Mujeeb Ur Rahman",
+  "id": "7d92277a",
+  "role": "bowler",
   "overseas": true,
   "base_lakh": 200.0,
-  "fair_value_lakh": 205.0,
+  "fair_value_lakh": 200.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹2.00 cr (+245% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "years in T20 (17) -20%",
-   "T20 matches played (232) -8%"
+   "base price ₹2.00 cr (+239% vs an average lot)",
+   "recent IPL matches (1.00) -21%",
+   "T20 matches played (211) -12%",
+   "years in T20 (9.04) -9%"
   ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
+  "nationality": "Afghanistan",
+  "source": "official"
  },
  {
-  "player": "Jake Fraser-McGurk",
-  "id": "9b6e1b3f",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 205.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+13% vs an average lot)",
-   "IPL strike rate (199) +69%",
-   "previous auction price (₹9.00 cr) +23%",
-   "recent IPL matches (6.00) -15%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Ben Duckett",
-  "id": "5f26f677",
-  "role": "keeper",
+  "player": "Dan Lawrence",
+  "id": "4b685e2d",
+  "role": "allrounder",
   "overseas": true,
   "base_lakh": 200.0,
   "fair_value_lakh": 200.0,
   "confidence": "high",
   "reasons": [
    "base price ₹2.00 cr (+252% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
+   "recent IPL matches (0.00) -22%",
    "T20 matches played (159) -13%",
-   "recent strike rate (160) +7%"
+   "recent death-overs economy (8.80) +7%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "England",
+  "source": "official"
  },
  {
-  "player": "Ottniel Baartman",
-  "id": "6b9eb501",
-  "role": "bowler",
+  "player": "Tom Curran",
+  "id": "e86754b2",
+  "role": "allrounder",
   "overseas": true,
-  "base_lakh": 150.0,
+  "base_lakh": 200.0,
   "fair_value_lakh": 200.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.50 cr (+147% vs an average lot)",
+   "base price ₹2.00 cr (+238% vs an average lot)",
    "recent IPL matches (0.00) -22%",
-   "recent death-overs economy (9.05) +10%",
-   "career boundary % (3.23) -6%"
+   "IPL economy (11) -9%",
+   "T20 matches played (237) -9%"
   ],
-  "nationality": "South Africa",
-  "source": "likely_overseas"
+  "nationality": "England",
+  "source": "official"
  },
  {
-  "player": "Abishek Porel",
-  "id": "ad3b6e95",
-  "role": "keeper",
+  "player": "Wiaan Mulder",
+  "id": "c96f6ac5",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 200.0,
+  "fair_value_lakh": 200.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹2.00 cr (+245% vs an average lot)",
+   "recent IPL matches (1.00) -22%",
+   "overseas player (yes) -5%",
+   "recent economy (9.83) +5%"
+  ],
+  "nationality": "South Africa",
+  "source": "official"
+ },
+ {
+  "player": "Will O'Rourke",
+  "id": "cb9b8664",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 200.0,
+  "fair_value_lakh": 200.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹2.00 cr (+283% vs an average lot)",
+   "recent IPL matches (3.00) -17%",
+   "IPL economy (13) -9%",
+   "time since last match (510) -8%"
+  ],
+  "nationality": "New Zealand",
+  "source": "official"
+ },
+ {
+  "player": "Shahrukh Khan",
+  "id": "7dcb9bc9",
+  "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
-  "fair_value_lakh": 200.0,
+  "fair_value_lakh": 195.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.30 cr (-52% vs an average lot)",
-   "recent IPL matches (17) +99%",
-   "recent IPL runs per match (24) +21%",
-   "recent T20 matches (23) +14%"
+   "base price ₹0.30 cr (-50% vs an average lot)",
+   "recent IPL matches (16) +104%",
+   "recent T20 matches (22) +15%",
+   "career dot-ball % (18) +11%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Mahipal Lomror",
-  "id": "da934ee8",
+  "player": "Matthew Forde",
+  "id": "83d17bbc",
   "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 150.0,
-  "fair_value_lakh": 190.0,
+  "overseas": true,
+  "base_lakh": 125.0,
+  "fair_value_lakh": 185.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.50 cr (+161% vs an average lot)",
+   "base price ₹1.25 cr (+149% vs an average lot)",
    "recent IPL matches (0.00) -23%",
-   "years in T20 (8.94) -10%",
-   "overseas player (no) +7%"
+   "recent strike rate (143) +8%",
+   "recent death-overs economy (10) +8%"
   ],
-  "nationality": "India",
-  "source": "released"
+  "nationality": "West Indies",
+  "source": "official"
  },
  {
-  "player": "Ajinkya Rahane",
-  "id": "29e95537",
+  "player": "Nitish Rana",
+  "id": "fb2d1dda",
   "role": "batter",
   "overseas": false,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 190.0,
+  "base_lakh": 50.0,
+  "fair_value_lakh": 175.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.75 cr (+16% vs an average lot)",
-   "recent IPL matches (26) +113%",
-   "years in T20 (19) -23%",
-   "recent IPL runs per match (28) +18%"
+   "base price ₹0.50 cr (-15% vs an average lot)",
+   "recent IPL matches (20) +92%",
+   "years in T20 (11) -13%",
+   "recent death-overs strike rate (225) +13%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Kwena Maphaka",
-  "id": "107c26fb",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 150.0,
-  "fair_value_lakh": 175.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.50 cr (+141% vs an average lot)",
-   "recent IPL matches (2.00) -22%",
-   "IPL economy (13) -8%",
-   "recent strike rate (84) +6%"
-  ],
-  "nationality": "Overseas",
-  "source": "released"
- },
- {
-  "player": "Rilee Rossouw",
-  "id": "cad00a4d",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 175.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+17% vs an average lot)",
-   "IPL strike rate (154) +60%",
-   "recent IPL matches (0.00) -21%",
-   "previous auction price (₹8.00 cr) +15%"
-  ],
-  "nationality": "South Africa",
-  "source": "likely_overseas"
- },
- {
-  "player": "Nahid Rana",
-  "id": "5318ee68",
+  "player": "Riley Meredith",
+  "id": "64775749",
   "role": "bowler",
   "overseas": true,
   "base_lakh": 150.0,
   "fair_value_lakh": 170.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.50 cr (+146% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "career boundary % (0.00) -8%",
-   "auction purse size (130) +7%"
+   "base price ₹1.50 cr (+137% vs an average lot)",
+   "recent IPL matches (0.00) -25%",
+   "auction purse size (130) +10%",
+   "recent death-overs economy (9.03) +10%"
   ],
-  "nationality": "Bangladesh",
-  "source": "likely_overseas"
+  "nationality": "Australia",
+  "source": "official"
  },
  {
-  "player": "Matthew Short",
-  "id": "a90e53ec",
+  "player": "Anmol Sharma",
+  "id": "f29185a1",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 170.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-56% vs an average lot)",
+   "recent IPL matches (29) +126%",
+   "IPL strike rate (171) +37%",
+   "recent IPL runs per match (35) +27%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Jayden Seales",
+  "id": "ded9ff1e",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 150.0,
+  "fair_value_lakh": 165.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹1.50 cr (+155% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "auction purse size (130) +5%",
+   "recent batting average (3.00) +5%"
+  ],
+  "nationality": "West Indies",
+  "source": "official"
+ },
+ {
+  "player": "Sachin Yadav",
+  "id": "271f83cd",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 160.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-55% vs an average lot)",
+   "recent IPL matches (29) +131%",
+   "recent IPL runs per match (34) +32%",
+   "years in T20 (15) -20%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Richard Gleeson",
+  "id": "402f8494",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 150.0,
+  "fair_value_lakh": 155.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹1.50 cr (+147% vs an average lot)",
+   "recent IPL matches (1.00) -25%",
+   "recent death-overs economy (9.13) +10%",
+   "auction purse size (130) +9%"
+  ],
+  "nationality": "England",
+  "source": "official"
+ },
+ {
+  "player": "Maheesh Theekshana",
+  "id": "f24c6701",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 100.0,
+  "fair_value_lakh": 155.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹1.00 cr (+39% vs an average lot)",
+   "recent IPL matches (11) +26%",
+   "auction purse size (130) +9%",
+   "recent death-overs economy (10) +9%"
+  ],
+  "nationality": "Sri Lanka",
+  "source": "official"
+ },
+ {
+  "player": "Rituraj Sharma",
+  "id": "740742ef",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 155.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-53% vs an average lot)",
+   "recent IPL matches (24) +109%",
+   "years in T20 (19) -23%",
+   "recent IPL runs per match (29) +20%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Keemo Paul",
+  "id": "75224f22",
   "role": "allrounder",
   "overseas": true,
   "base_lakh": 150.0,
   "fair_value_lakh": 150.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.50 cr (+118% vs an average lot)",
-   "recent IPL matches (3.00) -23%",
-   "T20 matches played (155) -12%",
-   "recent boundary % (19) +9%"
+   "base price ₹1.50 cr (+145% vs an average lot)",
+   "recent IPL matches (0.00) -25%",
+   "T20 matches played (150) -8%",
+   "years in T20 (9.36) -8%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "West Indies",
+  "source": "official"
  },
  {
-  "player": "Sam Harper",
-  "id": "a756e61a",
-  "role": "batter",
+  "player": "David Wiese",
+  "id": "aa8d28ae",
+  "role": "allrounder",
   "overseas": true,
   "base_lakh": 150.0,
   "fair_value_lakh": 150.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.50 cr (+141% vs an average lot)",
+   "base price ₹1.50 cr (+135% vs an average lot)",
+   "recent IPL matches (0.00) -25%",
+   "T20 matches played (291) -6%",
+   "recent death-overs economy (13) +5%"
+  ],
+  "nationality": "South Africa",
+  "source": "official"
+ },
+ {
+  "player": "Billy Stanlake",
+  "id": "6834d1f2",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 125.0,
+  "fair_value_lakh": 150.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹1.25 cr (+141% vs an average lot)",
    "recent IPL matches (0.00) -23%",
-   "T20 matches played (111) -11%",
-   "years in T20 (9.95) -8%"
+   "recent death-overs economy (7.20) +19%",
+   "years in T20 (11) -7%"
   ],
   "nationality": "Australia",
-  "source": "likely_overseas"
+  "source": "official"
  },
  {
   "player": "Jaydev Unadkat",
@@ -702,271 +753,186 @@
   "role": "bowler",
   "overseas": false,
   "base_lakh": 100.0,
-  "fair_value_lakh": 145.0,
+  "fair_value_lakh": 150.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.00 cr (+39% vs an average lot)",
+   "base price ₹1.00 cr (+40% vs an average lot)",
    "years in T20 (17) -23%",
    "recent IPL matches (11) +24%",
-   "recent death-overs economy (6.89) +22%"
+   "recent death-overs economy (6.89) +24%"
   ],
   "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Duan Jansen",
-  "id": "8dc152d1",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 135.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+66% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "recent strike rate (140) +9%",
-   "overseas player (yes) -6%"
-  ],
-  "nationality": "South Africa",
-  "source": "likely_overseas"
- },
- {
-  "player": "Naman Tiwari",
-  "id": null,
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 125.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹1.00 cr (+81% vs an average lot)",
-   "recent IPL matches (no data) -17%",
-   "overseas player (no) +10%",
-   "auction purse size (130) +4%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Joel Davies",
-  "id": "5cdf8304",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 125.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+65% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "overseas player (yes) -8%",
-   "recent death-overs economy (10) +8%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Tabraiz Shamsi",
-  "id": "a03bba42",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 125.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+46% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "recent death-overs economy (6.00) +25%",
-   "auction purse size (130) +11%"
-  ],
-  "nationality": "South Africa",
-  "source": "likely_overseas"
- },
- {
-  "player": "Akash Madhwal",
-  "id": "4bd09374",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 120.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+66% vs an average lot)",
-   "recent IPL matches (4.00) -21%",
-   "overseas player (no) +9%",
-   "recent batting average (4.00) +7%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Jonny Bairstow",
-  "id": "abb83e27",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 120.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+38% vs an average lot)",
-   "recent IPL matches (2.00) -22%",
-   "recent IPL runs per match (42) +22%",
-   "years in T20 (15) -18%"
-  ],
-  "nationality": "England",
-  "source": "likely_overseas"
- },
- {
-  "player": "Saqib Mahmood",
-  "id": "0f6db197",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 120.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+63% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "recent death-overs economy (9.29) +10%",
-   "recent wickets per match (1.73) +6%"
-  ],
-  "nationality": "England",
-  "source": "likely_overseas"
+  "source": "official"
  },
  {
   "player": "Karun Nair",
   "id": "944533a5",
   "role": "batter",
   "overseas": false,
-  "base_lakh": 50.0,
-  "fair_value_lakh": 120.0,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 140.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.50 cr (-12% vs an average lot)",
-   "recent IPL matches (10) +35%",
-   "years in T20 (14) -11%",
-   "T20 matches played (128) -10%"
+   "base price ₹0.75 cr (+4% vs an average lot)",
+   "recent IPL matches (10) +30%",
+   "T20 matches played (128) -12%",
+   "years in T20 (14) -11%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Ashton Turner",
-  "id": "ff1e12a0",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 115.0,
+  "player": "Madhav Singh Pathania",
+  "id": "64839cb3",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 135.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.00 cr (+52% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "recent death-overs economy (6.43) +24%",
-   "recent boundary % (19) +10%"
+   "base price ₹0.30 cr (-53% vs an average lot)",
+   "recent IPL matches (13) +94%",
+   "previous auction price (₹18.00 cr) +21%",
+   "recent T20 matches (33) +12%"
   ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
+  "nationality": "India",
+  "source": "official"
  },
  {
-  "player": "Shai Hope",
-  "id": "1fc6ef83",
-  "role": "batter",
+  "player": "Duan Jansen",
+  "id": "8dc152d1",
+  "role": "allrounder",
   "overseas": true,
   "base_lakh": 100.0,
-  "fair_value_lakh": 115.0,
+  "fair_value_lakh": 130.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.00 cr (+58% vs an average lot)",
-   "IPL strike rate (150) +34%",
+   "base price ₹1.00 cr (+66% vs an average lot)",
    "recent IPL matches (0.00) -23%",
-   "years in T20 (11) -9%"
+   "recent strike rate (140) +9%",
+   "overseas player (yes) -5%"
   ],
-  "nationality": "West Indies",
-  "source": "likely_overseas"
+  "nationality": "South Africa",
+  "source": "official"
  },
  {
   "player": "Dushmantha Chameera",
   "id": "327b58d3",
   "role": "bowler",
   "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 115.0,
+  "base_lakh": 100.0,
+  "fair_value_lakh": 130.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.75 cr (+11% vs an average lot)",
+   "base price ₹1.00 cr (+44% vs an average lot)",
    "auction purse size (130) +10%",
-   "years in T20 (11) -7%",
-   "recent strike rate (56) +8%"
+   "recent IPL matches (7.00) -8%",
+   "years in T20 (11) -8%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "Sri Lanka",
+  "source": "official"
  },
  {
-  "player": "Devon Conway",
-  "id": "df5a6881",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 115.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+7% vs an average lot)",
-   "recent IPL matches (6.00) -16%",
-   "recent IPL runs per match (26) +15%",
-   "T20 matches played (141) -10%"
-  ],
-  "nationality": "New Zealand",
-  "source": "likely_overseas"
- },
- {
-  "player": "Adam Zampa",
-  "id": "14f96089",
+  "player": "Ottneil Baartman",
+  "id": "6b9eb501",
   "role": "bowler",
   "overseas": true,
   "base_lakh": 100.0,
-  "fair_value_lakh": 105.0,
+  "fair_value_lakh": 125.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.00 cr (+48% vs an average lot)",
-   "recent IPL matches (2.00) -22%",
-   "recent powerplay economy (5.10) +11%",
-   "years in T20 (14) -9%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Prenelan Subrayen",
-  "id": "7ec9711d",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 105.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+67% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "overseas player (yes) -6%",
-   "auction purse size (130) +5%"
+   "base price ₹1.00 cr (+57% vs an average lot)",
+   "recent IPL matches (0.00) -23%",
+   "recent death-overs economy (9.05) +10%",
+   "career boundary % (3.23) -7%"
   ],
   "nationality": "South Africa",
-  "source": "likely_overseas"
+  "source": "official"
  },
  {
-  "player": "Atharva Taide",
-  "id": "1ac746c8",
-  "role": "batter",
+  "player": "Zak Foulkes",
+  "id": "30f92334",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 100.0,
+  "fair_value_lakh": 125.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹1.00 cr (+63% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "recent death-overs economy (9.36) +8%",
+   "overseas player (yes) -6%"
+  ],
+  "nationality": "New Zealand",
+  "source": "official"
+ },
+ {
+  "player": "Kartik Yadav",
+  "id": "8d2c70ad",
+  "role": "allrounder",
   "overseas": false,
-  "base_lakh": 75.0,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 115.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-52% vs an average lot)",
+   "recent IPL matches (26) +128%",
+   "recent T20 matches (43) +14%",
+   "auction purse size (130) +13%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Nikhil Chaudhary",
+  "id": "1f84183a",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 100.0,
   "fair_value_lakh": 105.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.75 cr (+13% vs an average lot)",
-   "recent IPL matches (1.00) -21%",
-   "recent strike rate (155) +9%",
-   "years in T20 (7.81) -7%"
+   "base price ₹1.00 cr (+64% vs an average lot)",
+   "recent IPL matches (0.00) -23%",
+   "recent death-overs economy (8.00) +10%",
+   "overseas player (yes) -7%"
   ],
-  "nationality": "India",
-  "source": "likely_domestic"
+  "nationality": "Australia",
+  "source": "official"
+ },
+ {
+  "player": "Nathan Smith",
+  "id": "05b1aef8",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 100.0,
+  "fair_value_lakh": 100.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹1.00 cr (+66% vs an average lot)",
+   "recent IPL matches (0.00) -23%",
+   "overs bowled per match (2.99) +9%",
+   "overseas player (yes) -7%"
+  ],
+  "nationality": "New Zealand",
+  "source": "official"
+ },
+ {
+  "player": "Kusal Mendis",
+  "id": "5d1e7582",
+  "role": "keeper",
+  "overseas": true,
+  "base_lakh": 100.0,
+  "fair_value_lakh": 100.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹1.00 cr (+46% vs an average lot)",
+   "recent IPL matches (1.00) -24%",
+   "T20 matches played (179) -13%",
+   "years in T20 (10) -9%"
+  ],
+  "nationality": "Sri Lanka",
+  "source": "official"
  },
  {
   "player": "Akash Deep",
@@ -983,330 +949,211 @@
    "IPL economy (12) -8%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Kusal Mendis",
-  "id": "5d1e7582",
-  "role": "batter",
+  "player": "Mohammad Nabi",
+  "id": "62af8546",
+  "role": "allrounder",
   "overseas": true,
   "base_lakh": 100.0,
   "fair_value_lakh": 100.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.00 cr (+48% vs an average lot)",
-   "recent IPL matches (1.00) -24%",
-   "T20 matches played (179) -12%",
-   "years in T20 (10) -9%"
-  ],
-  "nationality": "Sri Lanka",
-  "source": "likely_overseas"
- },
- {
-  "player": "James Vince",
-  "id": "a15618fe",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 100.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+62% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "recent death-overs strike rate (208) +8%",
-   "overseas player (yes) -7%"
-  ],
-  "nationality": "England",
-  "source": "likely_overseas"
- },
- {
-  "player": "Matt Renshaw",
-  "id": "218d4d78",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 100.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+60% vs an average lot)",
+   "base price ₹1.00 cr (+44% vs an average lot)",
    "recent IPL matches (0.00) -23%",
-   "T20 matches played (98) -8%",
-   "years in T20 (8.88) -7%"
+   "recent death-overs economy (5.73) +21%",
+   "years in T20 (14) -14%"
   ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
+  "nationality": "Afghanistan",
+  "source": "official"
  },
  {
-  "player": "Richard Ngarava",
-  "id": "6e3f5a5c",
+  "player": "Umesh Yadav",
+  "id": "cc1e8c68",
   "role": "bowler",
-  "overseas": true,
+  "overseas": false,
   "base_lakh": 100.0,
   "fair_value_lakh": 100.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹1.00 cr (+58% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "T20I matches (87) +7%",
-   "recent death-overs economy (9.28) +7%"
+   "base price ₹1.00 cr (+55% vs an average lot)",
+   "recent IPL matches (0.00) -23%",
+   "years in T20 (17) -22%",
+   "recent death-overs economy (7.50) +13%"
   ],
-  "nationality": "Zimbabwe",
-  "source": "likely_overseas"
+  "nationality": "India",
+  "source": "official"
  },
  {
-  "player": "Mehedi Hasan",
-  "id": "9dad0f2e",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 100.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+61% vs an average lot)",
-   "recent IPL matches (0.00) -25%",
-   "T20 matches played (173) -8%",
-   "T20I matches (75) +6%"
-  ],
-  "nationality": "Bangladesh",
-  "source": "likely_overseas"
- },
- {
-  "player": "Rassie van der Dussen",
-  "id": "9948e262",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 100.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+57% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "T20 matches played (123) -7%",
-   "overseas player (yes) -6%"
-  ],
-  "nationality": "South Africa",
-  "source": "likely_overseas"
- },
- {
-  "player": "Mark Chapman",
-  "id": "7fa12533",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 100.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹1.00 cr (+62% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "recent boundary % (19) +10%",
-   "T20 matches played (120) -7%"
-  ],
-  "nationality": "New Zealand",
-  "source": "likely_overseas"
- },
- {
-  "player": "Nic Maddinson",
-  "id": "44afbf2d",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 100.0,
-  "fair_value_lakh": 100.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹1.00 cr (+62% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "years in T20 (15) -20%",
-   "T20 matches played (132) -9%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Towhid Hridoy",
-  "id": "9e52a414",
-  "role": "batter",
+  "player": "Dunith Wellalage",
+  "id": "736123bb",
+  "role": "allrounder",
   "overseas": true,
   "base_lakh": 100.0,
   "fair_value_lakh": 100.0,
   "confidence": "high",
   "reasons": [
    "base price ₹1.00 cr (+64% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "T20 matches played (131) -9%",
-   "overseas player (yes) -8%"
+   "recent IPL matches (0.00) -23%",
+   "overseas player (yes) -7%",
+   "recent death-overs economy (8.40) +7%"
   ],
-  "nationality": "Bangladesh",
-  "source": "likely_overseas"
+  "nationality": "Sri Lanka",
+  "source": "official"
  },
  {
-  "player": "Adil Rashid",
-  "id": "249d60c9",
+  "player": "Matthew Fisher",
+  "id": "8f2dfebf",
   "role": "bowler",
   "overseas": true,
   "base_lakh": 100.0,
   "fair_value_lakh": 100.0,
-  "confidence": "high",
+  "confidence": "medium",
   "reasons": [
-   "base price ₹1.00 cr (+53% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "years in T20 (18) -15%",
-   "recent wickets per match (1.30) +10%"
-  ],
-  "nationality": "England",
-  "source": "likely_overseas"
- },
- {
-  "player": "Daryl Mitchell",
-  "id": "eade4650",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 95.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
-   "previous auction price (₹14.00 cr) +29%",
-   "recent IPL matches (0.00) -22%",
-   "recent death-overs economy (13) +10%"
-  ],
-  "nationality": "New Zealand",
-  "source": "likely_overseas"
- },
- {
-  "player": "Luke Wood",
-  "id": "65b6943c",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 90.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "recent T20 matches (46) +8%",
-   "auction purse size (130) +8%"
-  ],
-  "nationality": "Overseas",
-  "source": "released"
- },
- {
-  "player": "Rehan Ahmed",
-  "id": "0ecb4de6",
-  "role": "allrounder",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 90.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "recent death-overs economy (9.71) +8%",
-   "overseas player (yes) -7%"
-  ],
-  "nationality": "England",
-  "source": "released"
- },
- {
-  "player": "Sam Billings",
-  "id": "c16d4035",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 90.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "recent death-overs strike rate (200) +8%",
-   "auction purse size (130) +6%"
-  ],
-  "nationality": "England",
-  "source": "likely_overseas"
- },
- {
-  "player": "Riley Meredith",
-  "id": "64775749",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 90.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+13% vs an average lot)",
-   "recent IPL matches (0.00) -25%",
-   "auction purse size (130) +10%",
-   "recent death-overs economy (9.03) +8%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Abdul Gaffar Saqlain",
-  "id": "62a99934",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 90.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+13% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "recent death-overs economy (6.99) +23%",
-   "overseas player (yes) -9%"
-  ],
-  "nationality": "Bangladesh",
-  "source": "likely_overseas"
- },
- {
-  "player": "Colin Munro",
-  "id": "af2c687b",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 90.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+11% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "years in T20 (14) -14%",
-   "recent boundary % (19) +11%"
-  ],
-  "nationality": "New Zealand",
-  "source": "likely_overseas"
- },
- {
-  "player": "Ravi Singh",
-  "id": "548516a6",
-  "role": "keeper",
-  "overseas": false,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 85.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
-   "recent IPL matches (1.00) -23%",
-   "overseas player (no) +11%",
-   "years in T20 (0.58) +9%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Zak Foulkes",
-  "id": "30f92334",
-  "role": "allrounder",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 85.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
+   "base price ₹1.00 cr (+69% vs an average lot)",
    "recent IPL matches (0.00) -21%",
    "overseas player (yes) -6%",
-   "recent death-overs economy (9.36) +7%"
+   "years in T20 (12) -6%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "New Zealand",
+  "source": "official"
+ },
+ {
+  "player": "Blair Tickner",
+  "id": "48ad3373",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 100.0,
+  "fair_value_lakh": 100.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹1.00 cr (+72% vs an average lot)",
+   "recent IPL matches (0.00) -23%",
+   "overseas player (yes) -5%",
+   "recent death-overs economy (no data) -5%"
+  ],
+  "nationality": "New Zealand",
+  "source": "official"
+ },
+ {
+  "player": "James Coles",
+  "id": "9c643d7b",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 90.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+12% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "overseas player (yes) -7%",
+   "recent strike rate (153) +6%"
+  ],
+  "nationality": "England",
+  "source": "official"
+ },
+ {
+  "player": "Manvanth Kumar",
+  "id": "2cffab74",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 90.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-53% vs an average lot)",
+   "recent IPL matches (22) +102%",
+   "career boundary % (2.78) -13%",
+   "recent T20 matches (28) +12%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Eathan Bosch",
+  "id": "28d6c44d",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 85.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+15% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "recent death-overs economy (13) +8%",
+   "overseas player (yes) -5%"
+  ],
+  "nationality": "South Africa",
+  "source": "official"
+ },
+ {
+  "player": "Reece Topley",
+  "id": "8db7f47f",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 85.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+12% vs an average lot)",
+   "recent IPL matches (1.00) -25%",
+   "auction purse size (130) +9%",
+   "recent strike rate (82) +8%"
+  ],
+  "nationality": "England",
+  "source": "official"
+ },
+ {
+  "player": "Nqobani Mokoena",
+  "id": "201facae",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 80.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+14% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "recent death-overs economy (9.12) +7%",
+   "overseas player (yes) -5%"
+  ],
+  "nationality": "South Africa",
+  "source": "official"
+ },
+ {
+  "player": "Sineth Jayawardena",
+  "id": "e4bf3570",
+  "role": "batter",
+  "overseas": true,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 75.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.75 cr (+17% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "overseas player (yes) -6%",
+   "recent strike rate (109) -5%"
+  ],
+  "nationality": "Sri Lanka",
+  "source": "official"
+ },
+ {
+  "player": "Deepak Hooda",
+  "id": "73ad96ed",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 75.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+7% vs an average lot)",
+   "recent IPL matches (6.00) -19%",
+   "years in T20 (12) -12%",
+   "T20 matches played (166) -9%"
+  ],
+  "nationality": "India",
+  "source": "official"
  },
  {
   "player": "Dian Forrester",
@@ -1314,118 +1161,33 @@
   "role": "allrounder",
   "overseas": true,
   "base_lakh": 75.0,
-  "fair_value_lakh": 85.0,
+  "fair_value_lakh": 75.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
+   "base price ₹0.75 cr (+13% vs an average lot)",
    "recent IPL matches (0.00) -23%",
    "overseas player (yes) -8%",
-   "years in T20 (0.97) +6%"
+   "career dot-ball % (35) -6%"
   ],
   "nationality": "South Africa",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Shoriful Islam",
-  "id": "bb34fd31",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 85.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+13% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "T20I matches (57) +9%",
-   "auction purse size (130) +8%"
-  ],
-  "nationality": "Bangladesh",
-  "source": "likely_overseas"
- },
- {
-  "player": "Keshav Maharaj",
-  "id": "0b60eb09",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 80.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "recent death-overs economy (6.22) +26%",
-   "overseas player (yes) -7%"
-  ],
-  "nationality": "South Africa",
-  "source": "released"
- },
- {
-  "player": "Kusal Perera",
-  "id": "f21043a5",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 80.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+14% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "years in T20 (14) -12%",
-   "T20 matches played (172) -7%"
-  ],
-  "nationality": "Sri Lanka",
-  "source": "likely_overseas"
- },
- {
-  "player": "Josh Philippe",
-  "id": "39086549",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 80.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+15% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "recent boundary % (19) +9%",
-   "T20 matches played (154) -8%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Richard Gleeson",
-  "id": "402f8494",
-  "role": "bowler",
+  "player": "Shamar Springer",
+  "id": "4175d211",
+  "role": "allrounder",
   "overseas": true,
   "base_lakh": 75.0,
   "fair_value_lakh": 75.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.75 cr (+9% vs an average lot)",
-   "recent IPL matches (1.00) -24%",
-   "auction purse size (130) +9%",
-   "recent death-overs economy (9.13) +8%"
+   "base price ₹0.75 cr (+10% vs an average lot)",
+   "recent IPL matches (0.00) -23%",
+   "years in T20 (9.34) -7%",
+   "overseas player (yes) -6%"
   ],
-  "nationality": "England",
-  "source": "released"
- },
- {
-  "player": "Ishant Sharma",
-  "id": "5bb1a1c4",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+13% vs an average lot)",
-   "years in T20 (19) -22%",
-   "T20 matches played (154) -10%",
-   "IPL matches (117) -7%"
-  ],
-  "nationality": "India",
-  "source": "released"
+  "nationality": "West Indies",
+  "source": "official"
  },
  {
   "player": "Connor Esterhuizen",
@@ -1442,41 +1204,109 @@
    "recent death-overs strike rate (230) +6%"
   ],
   "nationality": "South Africa",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Blessing Muzarabani",
-  "id": "449f4e3c",
+  "player": "Rahul Tripathi",
+  "id": "77255a9e",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 75.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+3% vs an average lot)",
+   "recent IPL matches (5.00) -20%",
+   "years in T20 (11) -12%",
+   "T20 matches played (134) -9%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Arab Gul",
+  "id": "aed2b202",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 75.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.75 cr (+15% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "years in T20 (0.99) +9%",
+   "overseas player (yes) -5%"
+  ],
+  "nationality": "Afghanistan",
+  "source": "official"
+ },
+ {
+  "player": "Will Sutherland",
+  "id": "bc2d4f2e",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 75.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+10% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "overseas player (yes) -6%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "Australia",
+  "source": "official"
+ },
+ {
+  "player": "Kuldeep Sen",
+  "id": "2e78f685",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 75.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+13% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "time since last match (974) -7%",
+   "auction purse size (130) +7%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Shamar Joseph",
+  "id": "97290faf",
   "role": "bowler",
   "overseas": true,
   "base_lakh": 75.0,
   "fair_value_lakh": 75.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.75 cr (+9% vs an average lot)",
-   "recent IPL matches (2.00) -22%",
-   "recent IPL wickets per match (2.00) +8%",
-   "overseas player (yes) -7%"
+   "base price ₹0.75 cr (+14% vs an average lot)",
+   "recent IPL matches (0.00) -23%",
+   "recent death-overs economy (9.04) +8%",
+   "overseas player (yes) -6%"
   ],
-  "nationality": "Zimbabwe",
-  "source": "released"
+  "nationality": "West Indies",
+  "source": "official"
  },
  {
-  "player": "Rahul Tripathi",
-  "id": "77255a9e",
-  "role": "batter",
+  "player": "Shivam Mavi",
+  "id": "c38d3503",
+  "role": "bowler",
   "overseas": false,
   "base_lakh": 75.0,
   "fair_value_lakh": 75.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.75 cr (+4% vs an average lot)",
-   "recent IPL matches (5.00) -20%",
-   "years in T20 (11) -12%",
-   "T20 matches played (134) -9%"
+   "base price ₹0.75 cr (+18% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "overseas player (no) +7%",
+   "years in T20 (8.67) -6%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
   "player": "Umran Malik",
@@ -1493,27 +1323,44 @@
    "recent death-overs economy (no data) -5%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Kamindu Mendis",
-  "id": "08548b13",
+  "player": "Roston Chase",
+  "id": "3feda4fa",
   "role": "allrounder",
   "overseas": true,
   "base_lakh": 75.0,
   "fair_value_lakh": 75.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.75 cr (+3% vs an average lot)",
-   "recent IPL matches (5.00) -22%",
-   "overseas player (yes) -8%",
-   "years in T20 (8.14) -7%"
+   "base price ₹0.75 cr (+12% vs an average lot)",
+   "recent IPL matches (0.00) -23%",
+   "T20 matches played (150) -10%",
+   "recent death-overs economy (8.82) +7%"
   ],
-  "nationality": "Overseas",
-  "source": "released"
+  "nationality": "West Indies",
+  "source": "official"
  },
  {
-  "player": "Dishan Madushanka",
+  "player": "Blessing Muzarabani",
+  "id": "449f4e3c",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 75.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+10% vs an average lot)",
+   "recent IPL matches (2.00) -22%",
+   "recent death-overs economy (9.16) +9%",
+   "recent IPL wickets per match (2.00) +8%"
+  ],
+  "nationality": "Zimbabwe",
+  "source": "official"
+ },
+ {
+  "player": "Dilshan Madushanka",
   "id": "de7d833e",
   "role": "bowler",
   "overseas": true,
@@ -1527,454 +1374,80 @@
    "recent death-overs economy (9.89) +8%"
   ],
   "nationality": "Sri Lanka",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Shivam Mavi",
-  "id": "c38d3503",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+17% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "overseas player (no) +7%",
-   "years in T20 (8.67) -6%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "David Payne",
-  "id": "6c79c098",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+11% vs an average lot)",
-   "recent IPL matches (2.00) -22%",
-   "T20 matches played (172) -8%",
-   "recent death-overs economy (9.37) +8%"
-  ],
-  "nationality": "England",
-  "source": "released"
- },
- {
-  "player": "Kuldeep Sen",
-  "id": "2e78f685",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+13% vs an average lot)",
-   "recent IPL matches (0.00) -21%",
-   "time since last match (974) -8%",
-   "auction purse size (130) +7%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Mitchell Owen",
-  "id": "f2c936d7",
+  "player": "Chris Green",
+  "id": "19b9f399",
   "role": "allrounder",
   "overseas": true,
   "base_lakh": 75.0,
   "fair_value_lakh": 75.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.75 cr (+7% vs an average lot)",
-   "recent IPL matches (1.00) -23%",
-   "overseas player (yes) -9%",
-   "recent strike rate (190) -8%"
+   "base price ₹0.75 cr (+10% vs an average lot)",
+   "recent IPL matches (0.00) -24%",
+   "recent death-overs economy (10) +8%",
+   "auction purse size (130) +6%"
   ],
   "nationality": "Australia",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Matthew Breetzke",
-  "id": "35f173a0",
-  "role": "batter",
+  "player": "Jason Smith",
+  "id": "91cd48e0",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 75.0,
+  "fair_value_lakh": 75.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.75 cr (+15% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "overseas player (yes) -6%",
+   "recent death-overs strike rate (104) +5%"
+  ],
+  "nationality": "South Africa",
+  "source": "official"
+ },
+ {
+  "player": "Kwena Maphaka",
+  "id": "107c26fb",
+  "role": "bowler",
   "overseas": true,
   "base_lakh": 75.0,
   "fair_value_lakh": 75.0,
   "confidence": "high",
   "reasons": [
    "base price ₹0.75 cr (+6% vs an average lot)",
-   "recent IPL matches (1.00) -22%",
-   "overseas player (yes) -8%",
-   "auction purse size (130) +6%"
-  ],
-  "nationality": "Overseas",
-  "source": "released"
- },
- {
-  "player": "George Linde",
-  "id": "e5437608",
-  "role": "allrounder",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+2% vs an average lot)",
-   "recent IPL matches (3.00) -21%",
-   "T20 matches played (135) -11%",
-   "overseas player (yes) -7%"
+   "recent IPL matches (2.00) -22%",
+   "IPL economy (13) -8%",
+   "recent strike rate (84) +8%"
   ],
   "nationality": "South Africa",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Mohammad Saifuddin",
-  "id": "b3a28446",
+  "player": "Lizaad Williams",
+  "id": "a1d95bd8",
   "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+11% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "years in T20 (10) -6%",
-   "recent death-overs economy (8.03) +7%"
-  ],
-  "nationality": "Bangladesh",
-  "source": "likely_overseas"
- },
- {
-  "player": "Reeza Hendricks",
-  "id": "b8cc58c9",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "T20 matches played (158) -9%",
-   "auction purse size (130) +6%"
-  ],
-  "nationality": "South Africa",
-  "source": "likely_overseas"
- },
- {
-  "player": "Chris Green",
-  "id": "19b9f399",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+10% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "recent death-overs economy (10) +7%",
-   "auction purse size (130) +7%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Liam Dawson",
-  "id": "4a461c24",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+11% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "T20 matches played (252) -8%",
-   "recent death-overs economy (7.94) +6%"
-  ],
-  "nationality": "England",
-  "source": "likely_overseas"
- },
- {
-  "player": "Senuran Muthusamy",
-  "id": "7dfb8890",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+13% vs an average lot)",
-   "recent IPL matches (0.00) -21%",
-   "overseas player (yes) -6%",
-   "recent strike rate (96) -5%"
-  ],
-  "nationality": "South Africa",
-  "source": "likely_overseas"
- },
- {
-  "player": "Jason Roy",
-  "id": "d1c36f5c",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+10% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "years in T20 (15) -18%",
-   "overseas player (yes) -7%"
-  ],
-  "nationality": "England",
-  "source": "likely_overseas"
- },
- {
-  "player": "Tom Latham",
-  "id": "e824e6ee",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "years in T20 (14) -13%",
-   "auction purse size (130) +7%"
-  ],
-  "nationality": "New Zealand",
-  "source": "likely_overseas"
- },
- {
-  "player": "Cameron Boyce",
-  "id": "51a60c16",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.75 cr (+11% vs an average lot)",
-   "recent IPL matches (0.00) -21%",
-   "years in T20 (14) -13%",
-   "auction purse size (130) +5%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Ben McDermott",
-  "id": "c41043e6",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+15% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "T20 matches played (216) -8%",
-   "recent death-overs strike rate (210) +7%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Nasum Ahmed",
-  "id": "37654b75",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+10% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "recent death-overs economy (4.78) +28%",
-   "years in T20 (11) -6%"
-  ],
-  "nationality": "Bangladesh",
-  "source": "likely_overseas"
- },
- {
-  "player": "Roston Chase",
-  "id": "3feda4fa",
-  "role": "allrounder",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+11% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "T20 matches played (150) -10%",
-   "overseas player (yes) -6%"
-  ],
-  "nationality": "West Indies",
-  "source": "likely_overseas"
- },
- {
-  "player": "Taskin Ahmed",
-  "id": "ef18b66e",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+13% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "T20I matches (82) +8%",
-   "years in T20 (14) -7%"
-  ],
-  "nationality": "Bangladesh",
-  "source": "likely_overseas"
- },
- {
-  "player": "Lewis Gregory",
-  "id": "06c2de82",
-  "role": "allrounder",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+9% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "T20 matches played (202) -9%",
-   "recent boundary % (19) +8%"
-  ],
-  "nationality": "England",
-  "source": "likely_overseas"
- },
- {
-  "player": "Kane Williamson",
-  "id": "d027ba9f",
-  "role": "batter",
   "overseas": true,
   "base_lakh": 75.0,
   "fair_value_lakh": 75.0,
   "confidence": "high",
   "reasons": [
    "base price ₹0.75 cr (+7% vs an average lot)",
-   "recent IPL matches (0.00) -21%",
-   "years in T20 (15) -21%",
-   "T20I matches (88) +8%"
-  ],
-  "nationality": "New Zealand",
-  "source": "likely_overseas"
- },
- {
-  "player": "Aaron Hardie",
-  "id": "d405c0d5",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+12% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "recent death-overs economy (9.85) +10%",
-   "overseas player (yes) -8%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Chamika Karunaratne",
-  "id": "fb3e0d39",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+13% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "overseas player (yes) -7%",
-   "career economy (9.01) +6%"
-  ],
-  "nationality": "Sri Lanka",
-  "source": "likely_overseas"
- },
- {
-  "player": "Dinesh Chandimal",
-  "id": "8dd02a98",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+14% vs an average lot)",
-   "recent IPL matches (0.00) -23%",
-   "years in T20 (17) -18%",
-   "T20I matches (61) +9%"
-  ],
-  "nationality": "Sri Lanka",
-  "source": "likely_overseas"
- },
- {
-  "player": "Tanzid Hasan",
-  "id": "80fe764d",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+16% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "overseas player (yes) -8%",
-   "auction purse size (130) +7%"
-  ],
-  "nationality": "Bangladesh",
-  "source": "likely_overseas"
- },
- {
-  "player": "Gudakesh Motie",
-  "id": "97bdec3d",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+14% vs an average lot)",
    "recent IPL matches (0.00) -23%",
    "overseas player (yes) -6%",
-   "recent death-overs economy (9.18) +6%"
+   "auction purse size (130) +4%"
   ],
-  "nationality": "West Indies",
-  "source": "likely_overseas"
+  "nationality": "South Africa",
+  "source": "official"
  },
  {
-  "player": "Bevon Jacobs",
-  "id": "972f217b",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+15% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "overseas player (yes) -7%",
-   "auction purse size (130) +5%"
-  ],
-  "nationality": "New Zealand",
-  "source": "likely_overseas"
- },
- {
-  "player": "Alex Hales",
-  "id": "92aeac25",
-  "role": "batter",
+  "player": "Matthew Potts",
+  "id": "894b2d25",
+  "role": "bowler",
   "overseas": true,
   "base_lakh": 75.0,
   "fair_value_lakh": 75.0,
@@ -1982,147 +1455,181 @@
   "reasons": [
    "base price ₹0.75 cr (+11% vs an average lot)",
    "recent IPL matches (0.00) -23%",
-   "years in T20 (15) -19%",
-   "overseas player (yes) -7%"
-  ],
-  "nationality": "England",
-  "source": "likely_overseas"
- },
- {
-  "player": "Tom Curran",
-  "id": "e86754b2",
-  "role": "bowler",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+8% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "IPL economy (11) -9%",
-   "recent T20 matches (55) +7%"
-  ],
-  "nationality": "England",
-  "source": "likely_overseas"
- },
- {
-  "player": "Nikhil Chaudhary",
-  "id": "1f84183a",
-  "role": "batter",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+14% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "recent death-overs economy (8.00) +10%",
-   "auction purse size (130) +6%"
-  ],
-  "nationality": "Australia",
-  "source": "likely_overseas"
- },
- {
-  "player": "Sikandar Raza",
-  "id": "26d041c4",
-  "role": "allrounder",
-  "overseas": true,
-  "base_lakh": 75.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.75 cr (+9% vs an average lot)",
-   "recent IPL matches (0.00) -24%",
-   "T20 matches played (306) -6%",
+   "recent death-overs economy (9.87) +7%",
    "overseas player (yes) -6%"
   ],
-  "nationality": "Zimbabwe",
-  "source": "likely_overseas"
+  "nationality": "England",
+  "source": "official"
  },
  {
-  "player": "Kumar Kartikeya",
-  "id": "f6d8a7ab",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 50.0,
-  "fair_value_lakh": 75.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.50 cr (-16% vs an average lot)",
-   "recent death-overs economy (4.40) +34%",
-   "recent IPL matches (4.00) -19%",
-   "career boundary % (2.70) -10%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Robin Minz",
-  "id": "bafd0398",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 50.0,
-  "fair_value_lakh": 70.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.50 cr (-10% vs an average lot)",
-   "recent IPL matches (4.00) -18%",
-   "auction purse size (130) +7%",
-   "overseas player (no) +6%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Swapnil Singh",
-  "id": "983f2f61",
+  "player": "Sumit Sharma",
+  "id": "ce820073",
   "role": "allrounder",
   "overseas": false,
-  "base_lakh": 50.0,
-  "fair_value_lakh": 50.0,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 70.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.50 cr (-17% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "years in T20 (11) -10%",
-   "role scarcity in pool (no) +4%"
+   "base price ₹0.30 cr (-52% vs an average lot)",
+   "recent IPL matches (16) +106%",
+   "recent T20 matches (20) +12%",
+   "auction purse size (130) +9%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Lalit Yadav",
-  "id": "ad427b5c",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 50.0,
-  "fair_value_lakh": 50.0,
+  "player": "Amshi de Silva",
+  "id": "dbe38f35",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 40.0,
+  "fair_value_lakh": 65.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.50 cr (-17% vs an average lot)",
-   "recent IPL matches (0.00) -22%",
-   "years in T20 (8.93) -11%",
-   "overseas player (no) +7%"
+   "base price ₹0.40 cr (-18% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "career batting average (3.80) +8%",
+   "recent death-overs economy (9.34) +6%"
   ],
-  "nationality": "India",
-  "source": "likely_domestic"
+  "nationality": "USA",
+  "source": "official"
  },
  {
-  "player": "Aryaman Singh",
-  "id": "29d8f4f5",
+  "player": "Jakeem Pollard",
+  "id": "038b810c",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 40.0,
+  "fair_value_lakh": 60.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.40 cr (-19% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "career batting average (0.00) +10%",
+   "career dot-ball % (47) +7%"
+  ],
+  "nationality": "West Indies",
+  "source": "official"
+ },
+ {
+  "player": "Vivek Shelar",
+  "id": "386a79ff",
   "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
+  "fair_value_lakh": 55.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent death-overs economy (6.75) +50%",
+   "recent IPL matches (0.00) -19%",
+   "career batting average (0.00) +9%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Andries Gous",
+  "id": "d1305df0",
+  "role": "keeper",
+  "overseas": true,
+  "base_lakh": 50.0,
+  "fair_value_lakh": 50.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.50 cr (-14% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "overseas player (yes) -9%",
+   "auction purse size (130) +7%"
+  ],
+  "nationality": "USA",
+  "source": "official"
+ },
+ {
+  "player": "Ishant Sharma",
+  "id": "5bb1a1c4",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 50.0,
+  "fair_value_lakh": 50.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.50 cr (-15% vs an average lot)",
+   "years in T20 (19) -23%",
+   "T20 matches played (154) -9%",
+   "IPL matches (117) -7%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Paul Walter",
+  "id": "57590dbb",
+  "role": "batter",
+  "overseas": true,
+  "base_lakh": 50.0,
+  "fair_value_lakh": 50.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.50 cr (-17% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "T20 matches played (153) -11%",
+   "recent boundary % (25) -8%"
+  ],
+  "nationality": "England",
+  "source": "official"
+ },
+ {
+  "player": "Jordan Thompson",
+  "id": "1d2f290a",
+  "role": "allrounder",
+  "overseas": true,
+  "base_lakh": 50.0,
+  "fair_value_lakh": 50.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.50 cr (-16% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "recent death-overs economy (10) +7%",
+   "overseas player (yes) -6%"
+  ],
+  "nationality": "England",
+  "source": "official"
+ },
+ {
+  "player": "Divansh Rawat",
+  "id": "cda3625c",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 50.0,
   "fair_value_lakh": 50.0,
   "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-58% vs an average lot)",
-   "recent death-overs economy (4.63) +49%",
+   "base price ₹0.50 cr (-12% vs an average lot)",
    "recent IPL matches (0.00) -19%",
-   "career batting average (3.00) +8%"
+   "time since last match (605) -7%",
+   "overseas player (no) +7%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
+ },
+ {
+  "player": "Mahipal Lomror",
+  "id": "da934ee8",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 40.0,
+  "fair_value_lakh": 50.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.40 cr (-25% vs an average lot)",
+   "recent IPL matches (0.00) -22%",
+   "years in T20 (8.94) -11%",
+   "IPL strike rate (141) +8%"
+  ],
+  "nationality": "India",
+  "source": "official"
  },
  {
   "player": "Sahil Parakh",
@@ -2130,67 +1637,101 @@
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
-  "fair_value_lakh": 45.0,
+  "fair_value_lakh": 50.0,
   "confidence": "high",
   "reasons": [
    "base price ₹0.30 cr (-57% vs an average lot)",
-   "recent IPL matches (4.00) -11%",
+   "recent IPL matches (4.00) -12%",
    "IPL strike rate (139) +12%",
    "years in T20 (0.64) +11%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
+ },
+ {
+  "player": "Tejasvi Dahiya",
+  "id": "f12fe2a1",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 50.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-56% vs an average lot)",
+   "recent IPL matches (2.00) -14%",
+   "previous auction price (₹3.00 cr) +13%",
+   "years in T20 (0.57) +10%"
+  ],
+  "nationality": "India",
+  "source": "official"
  },
  {
   "player": "Kunal Singh Rathore",
   "id": "e3851766",
-  "role": "batter",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 50.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent strike rate (166) +35%",
+   "recent IPL matches (1.00) -20%",
+   "recent death-overs strike rate (190) +7%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Aryaman Singh",
+  "id": "29d8f4f5",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 50.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-58% vs an average lot)",
+   "recent death-overs economy (4.63) +50%",
+   "recent IPL matches (0.00) -19%",
+   "career batting average (3.00) +8%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Prashant Veer",
+  "id": "e148e6bd",
+  "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 45.0,
-  "confidence": "low",
+  "confidence": "high",
   "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent strike rate (166) +33%",
-   "recent IPL matches (1.00) -20%",
-   "recent death-overs strike rate (190) +8%"
+   "base price ₹0.30 cr (-55% vs an average lot)",
+   "previous auction price (₹14.20 cr) +22%",
+   "recent IPL matches (6.00) -12%",
+   "IPL strike rate (134) +7%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Aman Khan",
-  "id": "378daa89",
-  "role": "allrounder",
+  "player": "Himmat Singh",
+  "id": "ebcfef83",
+  "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 40.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -21%",
-   "recent death-overs economy (8.43) +10%",
-   "overseas player (no) +8%"
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (5.00) -14%",
+   "years in T20 (8.93) -12%",
+   "recent IPL runs per match (18) +9%"
   ],
   "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Sayan Ghosh",
-  "id": "d4b8ea98",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 40.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent death-overs economy (4.57) +50%",
-   "recent IPL matches (0.00) -19%",
-   "recent wickets per match (1.83) +10%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
   "player": "Satyanarayana Raju",
@@ -2203,28 +1744,62 @@
   "reasons": [
    "base price ₹0.30 cr (-58% vs an average lot)",
    "recent IPL matches (2.00) -14%",
-   "recent death-overs economy (8.96) +8%",
+   "recent death-overs economy (8.96) +9%",
    "overseas player (no) +5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Rohit Kumar",
-  "id": "999a84f9",
+  "player": "Gurdeep Singh Sodhi",
+  "id": "641ac5ff",
   "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 40.0,
-  "confidence": "low",
+  "confidence": "high",
   "reasons": [
    "base price ₹0.30 cr (-59% vs an average lot)",
-   "recent death-overs economy (7.33) +36%",
-   "recent IPL matches (0.00) -19%",
-   "career batting average (2.00) +8%"
+   "recent IPL matches (0.00) -20%",
+   "recent T20 matches (21) +11%",
+   "auction purse size (130) +9%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
+ },
+ {
+  "player": "Kumar Kartikeya",
+  "id": "f6d8a7ab",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 40.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-58% vs an average lot)",
+   "recent death-overs economy (4.40) +40%",
+   "recent IPL matches (4.00) -15%",
+   "career boundary % (2.70) -10%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Atharva Taide",
+  "id": "1ac746c8",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 40.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (1.00) -19%",
+   "IPL strike rate (147) +11%",
+   "years in T20 (7.81) -9%"
+  ],
+  "nationality": "India",
+  "source": "official"
  },
  {
   "player": "Chetan Sakariya",
@@ -2236,29 +1811,29 @@
   "confidence": "high",
   "reasons": [
    "base price ₹0.30 cr (-59% vs an average lot)",
-   "recent death-overs economy (6.25) +44%",
+   "recent death-overs economy (6.25) +45%",
    "recent IPL matches (1.00) -19%",
    "career batting average (3.71) +8%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Arshin Kulkarni",
-  "id": "2d140b79",
-  "role": "allrounder",
+  "player": "Sayan Ghosh",
+  "id": "d4b8ea98",
+  "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
-  "fair_value_lakh": 35.0,
+  "fair_value_lakh": 40.0,
   "confidence": "medium",
   "reasons": [
    "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (2.00) -14%",
-   "auction purse size (130) +5%",
-   "overseas player (no) +5%"
+   "recent death-overs economy (4.57) +51%",
+   "recent IPL matches (0.00) -19%",
+   "recent wickets per match (1.83) +10%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
   "player": "Danish Malewar",
@@ -2266,16 +1841,16 @@
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
-  "fair_value_lakh": 35.0,
+  "fair_value_lakh": 40.0,
   "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
+   "base price ₹0.30 cr (-60% vs an average lot)",
    "recent IPL matches (2.00) -14%",
    "years in T20 (0.66) +12%",
    "recent strike rate (148) +7%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
   "player": "Krish Bhagat",
@@ -2289,95 +1864,112 @@
    "base price ₹0.30 cr (-58% vs an average lot)",
    "recent IPL matches (3.00) -14%",
    "years in T20 (0.66) +8%",
-   "recent death-overs economy (8.91) +6%"
+   "recent death-overs economy (8.91) +7%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Manisankar Murasingh",
-  "id": "52cb36a0",
-  "role": "allrounder",
+  "player": "Ravi Singh",
+  "id": "548516a6",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 35.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (1.00) -20%",
+   "years in T20 (0.58) +10%",
+   "recent IPL wickets per match (0.00) +9%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Bailapudi Yeswanth",
+  "id": "13343b2e",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 35.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "recent wickets per match (1.33) +9%",
+   "career economy (5.46) +7%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Abhinav Manohar",
+  "id": "0890552f",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 35.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-56% vs an average lot)",
+   "recent IPL matches (5.00) -14%",
+   "previous auction price (₹3.20 cr) +12%",
+   "recent strike rate (94) -6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ashwin Hebbar",
+  "id": "b11d8647",
+  "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 35.0,
   "confidence": "medium",
   "reasons": [
    "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -21%",
-   "recent wickets per match (2.17) +11%",
-   "recent death-overs economy (8.62) +7%"
+   "recent strike rate (172) +34%",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +6%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Himmat Singh",
-  "id": "ebcfef83",
-  "role": "batter",
+  "player": "Mangesh Yadav",
+  "id": null,
+  "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 35.0,
-  "confidence": "high",
+  "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (5.00) -13%",
-   "years in T20 (8.93) -12%",
-   "recent IPL runs per match (18) +9%"
+   "base price ₹0.30 cr (-58% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "previous auction price (₹5.20 cr) +19%",
+   "previous price vs purse (0.04) +8%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Vijay Shankar",
-  "id": "0994d0ae",
-  "role": "batter",
+  "player": "Robin Minz",
+  "id": "bafd0398",
+  "role": "keeper",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 35.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.30 cr (-55% vs an average lot)",
-   "recent IPL runs per match (24) +16%",
-   "recent IPL matches (5.00) -13%",
-   "years in T20 (13) -9%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Umesh Yadav",
-  "id": "cc1e8c68",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 35.0,
-  "confidence": "high",
+  "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-57% vs an average lot)",
-   "recent death-overs economy (7.50) +24%",
-   "years in T20 (17) -19%",
-   "recent IPL matches (0.00) -19%"
+   "recent IPL matches (4.00) -13%",
+   "auction purse size (130) +7%",
+   "years in T20 (1.73) +5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Prerak Mankad",
-  "id": "663b5e34",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 35.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "recent runs per match (20) +7%",
-   "years in T20 (11) -6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
   "player": "Simarjeet Singh",
@@ -2394,165 +1986,29 @@
    "years in T20 (7.10) -8%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Satvik Deswal",
-  "id": null,
+  "player": "Aman Khan",
+  "id": "378daa89",
   "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (no data) -19%",
-   "overseas player (no) +5%",
-   "auction purse size (130) +4%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Vihaan Malhotra",
-  "id": "ab302ce2",
-  "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
+  "fair_value_lakh": 35.0,
+  "confidence": "high",
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "overseas player (no) +7%",
-   "recent strike rate (157) +7%"
+   "recent IPL matches (0.00) -21%",
+   "recent death-overs economy (8.43) +11%",
+   "recent death-overs strike rate (202) +8%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Kulwant Khejroliya",
-  "id": "fa2f1dde",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (2.00) -15%",
-   "years in T20 (8.93) -10%",
-   "IPL economy (11) -7%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Daksh Kamra",
-  "id": null,
-  "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (no data) -19%",
-   "overseas player (no) +5%",
-   "auction purse size (130) +4%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Luvinith Sisodia",
-  "id": "a689af4b",
-  "role": "keeper",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "overseas player (no) +6%",
-   "recent strike rate (155) +6%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Onkar Tarmale",
-  "id": null,
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (no data) -18%",
-   "overseas player (no) +5%",
-   "auction purse size (130) +5%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Amit Kumar",
-  "id": null,
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (no data) -18%",
-   "overseas player (no) +5%",
-   "auction purse size (130) +5%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Yudhvir Singh",
-  "id": "4885bbe6",
-  "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (4.00) -13%",
-   "IPL economy (11) -9%",
-   "years in T20 (7.09) -7%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Vignesh Puthur",
-  "id": "1e030637",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-59% vs an average lot)",
-   "recent IPL matches (5.00) -12%",
-   "career batting average (0.00) +8%",
-   "recent death-overs economy (no data) -6%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Emanjot Chahal",
-  "id": "1a4900b4",
-  "role": "allrounder",
+  "player": "Pukhraj Mann",
+  "id": "4a9a8c3d",
+  "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
@@ -2560,15 +2016,15 @@
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
    "recent IPL matches (0.00) -19%",
-   "career batting average (0.00) +13%",
-   "auction purse size (130) +6%"
+   "recent strike rate (155) +7%",
+   "overseas player (no) +6%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Pyla Avinash",
-  "id": null,
+  "player": "Uday Saharan",
+  "id": "09919b95",
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
@@ -2576,33 +2032,67 @@
   "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (no data) -18%",
-   "recent death-overs economy (no data) -5%",
-   "overseas player (no) +5%"
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +6%",
+   "auction purse size (130) +4%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Praveen Dubey",
-  "id": "ed5a5510",
-  "role": "bowler",
+  "player": "Yash Dhull",
+  "id": "dd7e9b3b",
+  "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
-  "confidence": "high",
+  "confidence": "medium",
   "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (1.00) -20%",
-   "years in T20 (8.94) -10%",
-   "recent strike rate (144) +7%"
+   "base price ₹0.30 cr (-63% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "recent strike rate (188) -8%",
+   "recent death-overs strike rate (296) +7%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Vishal Nishad",
-  "id": null,
+  "player": "Khilan Patel",
+  "id": "de85a35e",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +6%",
+   "recent strike rate (253) -6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "M Hemanth Reddy",
+  "id": "82eb91c3",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +6%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Sukhdeep Singh Bajwa",
+  "id": "889e817b",
   "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
@@ -2610,34 +2100,51 @@
   "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (no data) -19%",
-   "overseas player (no) +5%",
-   "auction purse size (130) +4%"
+   "recent IPL matches (0.00) -20%",
+   "recent death-overs economy (10) +5%",
+   "overseas player (no) +4%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Ajay Mandal",
-  "id": "31ee319e",
+  "player": "Vikalp Tiwari",
+  "id": "16e94e65",
   "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent strike rate (204) -6%",
+   "overseas player (no) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Bipin Saurabh",
+  "id": "4cb5e3d1",
+  "role": "keeper",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "medium",
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -21%",
-   "recent strike rate (164) +9%",
-   "years in T20 (8.94) -8%"
+   "recent strike rate (173) +35%",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +6%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Atharva Ankolekar",
-  "id": "d6cd318e",
-  "role": "allrounder",
+  "player": "Mohammed Azharuddeen",
+  "id": "4ae89f36",
+  "role": "keeper",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
@@ -2645,11 +2152,79 @@
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
    "recent IPL matches (0.00) -20%",
-   "overseas player (no) +5%",
-   "recent death-overs economy (no data) -4%"
+   "years in T20 (11) -7%",
+   "recent strike rate (182) -6%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
+ },
+ {
+  "player": "SDNV Prasad",
+  "id": "5b7c8d40",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent strike rate (142) +6%",
+   "overseas player (no) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Siddharth Joon",
+  "id": null,
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "wicketkeeper (yes) +5%",
+   "overseas player (no) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Yash Dalal",
+  "id": null,
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "wicketkeeper (yes) +5%",
+   "overseas player (no) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Abhilash Shetty",
+  "id": "6b3fb8f8",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "career batting average (0.67) +8%",
+   "recent death-overs economy (9.29) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
  },
  {
   "player": "Mohammed Izhar",
@@ -2666,7 +2241,126 @@
    "overseas player (no) +5%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
+ },
+ {
+  "player": "Money Grewal",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Naman Tiwari",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Onkar Tarmale",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Pratyush Kumar",
+  "id": "87657dc6",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "career batting average (1.00) +7%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Raj Limbani",
+  "id": "04d1cdd2",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent death-overs economy (8.40) +10%",
+   "career batting average (0.00) +10%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Badal Rawat",
+  "id": "5b437ef5",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent wickets per match (1.33) +8%",
+   "career batting average (2.00) +7%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Kartik Chadha",
+  "id": "a0b59259",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "career batting average (0.00) +9%",
+   "recent wickets per match (1.33) +7%"
+  ],
+  "nationality": "India",
+  "source": "official"
  },
  {
   "player": "Mayank Markande",
@@ -2683,63 +2377,46 @@
    "recent T20 matches (3.00) -5%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Mayank Rawat",
-  "id": "2b801189",
-  "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "overseas player (no) +5%",
-   "auction purse size (130) +4%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Ruchit Ahir",
-  "id": "a24c3894",
-  "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "overseas player (no) +5%",
-   "auction purse size (130) +4%"
-  ],
-  "nationality": "India",
-  "source": "released"
- },
- {
-  "player": "Kuldip Yadav",
-  "id": "030f3089",
+  "player": "Satvik Deswal",
+  "id": null,
   "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "career batting average (1.00) +6%",
-   "overseas player (no) +5%"
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +5%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Macneil Noronha",
+  "player": "Shivam Shukla",
+  "id": "4de4c0e9",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "career batting average (4.00) +7%",
+   "overseas player (no) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Aaryavir Sehwag",
   "id": null,
-  "role": "allrounder",
+  "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
@@ -2751,11 +2428,11 @@
    "auction purse size (130) +4%"
   ],
   "nationality": "India",
-  "source": "released"
+  "source": "official"
  },
  {
-  "player": "Vikalp Tiwari",
-  "id": "16e94e65",
+  "player": "Balasubramaniam Sachin",
+  "id": "248dec76",
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
@@ -2763,101 +2440,16 @@
   "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (204) -7%",
-   "role scarcity in pool (no) -6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Yash Dhull",
-  "id": "dd7e9b3b",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
    "recent IPL matches (0.00) -20%",
-   "recent strike rate (188) -9%",
-   "recent death-overs strike rate (296) +8%"
+   "overseas player (no) +7%",
+   "recent strike rate (144) +5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Rongsen Jonathan",
-  "id": "d4753890",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "recent death-overs strike rate (195) +9%",
-   "overseas player (no) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Ankit Kumar",
-  "id": "9765545f",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent strike rate (175) +34%",
-   "recent IPL matches (0.00) -19%",
-   "auction purse size (130) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Mohammed Azharuddeen",
-  "id": "4ae89f36",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (182) -8%",
-   "years in T20 (11) -7%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Rohan Kunnummal",
-  "id": "a6004ded",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (164) +7%",
-   "auction purse size (130) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Aarav Mahajan",
-  "id": "f0714c6b",
+  "player": "Kodimela Himateja",
+  "id": "7bdcc4d2",
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
@@ -2865,67 +2457,67 @@
   "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent strike rate (164) +32%",
-   "recent IPL matches (0.00) -19%",
+   "recent IPL matches (0.00) -20%",
+   "recent strike rate (153) +7%",
    "overseas player (no) +7%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Suraj Vashisht",
-  "id": "7f61c403",
+  "player": "Shikhar Mohan",
+  "id": "4fbc6060",
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "career batting average (56) -6%",
-   "overseas player (no) +5%"
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (0.00) +15%",
+   "auction purse size (130) +8%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Shivalik Sharma",
-  "id": "0ebaa16a",
+  "player": "Vihaan Malhotra",
+  "id": "ab302ce2",
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
-  "confidence": "medium",
+  "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "overseas player (no) +6%",
-   "role scarcity in pool (no) -6%"
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +7%",
+   "recent strike rate (157) +7%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Yashvardhan Dalal",
-  "id": "0dc5fa25",
-  "role": "batter",
+  "player": "Emanjot Singh Chahal",
+  "id": "1a4900b4",
+  "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "recent death-overs strike rate (223) +9%",
-   "overseas player (no) +7%"
+   "recent IPL matches (0.00) -19%",
+   "career batting average (0.00) +13%",
+   "auction purse size (130) +6%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Deepraj Gaonkar",
-  "id": "d3c1f849",
+  "player": "Karan Lal",
+  "id": "72147266",
   "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
@@ -2933,168 +2525,202 @@
   "confidence": "medium",
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -21%",
-   "career dot-ball % (23) +9%",
-   "recent death-overs strike rate (207) +7%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Salman Nizar",
-  "id": "47ff3985",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "years in T20 (8.94) -7%",
-   "auction purse size (130) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Ashwin Hebbar",
-  "id": "b11d8647",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent strike rate (172) +32%",
-   "recent IPL matches (0.00) -20%",
-   "recent death-overs strike rate (192) +7%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Karan Lal",
-  "id": "72147266",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
    "recent IPL matches (0.00) -19%",
-   "recent strike rate (189) -9%",
+   "recent strike rate (189) -8%",
    "overseas player (no) +6%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Amandeep Khare",
-  "id": "6c6cc94c",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent strike rate (172) +34%",
-   "recent IPL matches (0.00) -19%",
-   "years in T20 (8.94) -7%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Abhimanyu Easwaran",
-  "id": "10b58586",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "auction purse size (130) +6%",
-   "recent death-overs economy (no data) -5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Bipin Saurabh",
-  "id": "4cb5e3d1",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent strike rate (173) +33%",
-   "recent IPL matches (0.00) -19%",
-   "overseas player (no) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Pukhraj Mann",
-  "id": "4a9a8c3d",
-  "role": "batter",
+  "player": "Md Kounain Quraishi",
+  "id": "26d4bd85",
+  "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (155) +7%",
-   "overseas player (no) +5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Qamran Iqbal",
-  "id": "6375ef6a",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent strike rate (168) +34%",
-   "recent IPL matches (0.00) -19%",
+   "recent IPL matches (0.00) -20%",
+   "recent strike rate (162) +9%",
    "overseas player (no) +6%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
+ },
+ {
+  "player": "Nachiket Bhute",
+  "id": "5f06c5a8",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent wickets per match (1.75) +5%",
+   "overseas player (no) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Samant Jakhar",
+  "id": "ec181c76",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "career dot-ball % (22) +9%",
+   "recent strike rate (148) +8%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Sanvir Singh",
+  "id": "b0f2baf4",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "career dot-ball % (24) +11%",
+   "overseas player (no) +7%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Yudhvir Singh",
+  "id": "4885bbe6",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (4.00) -13%",
+   "IPL economy (11) -9%",
+   "years in T20 (7.09) -7%"
+  ],
+  "nationality": "India",
+  "source": "official"
  },
  {
   "player": "Aryan Juyal",
   "id": "5f2732f7",
-  "role": "batter",
+  "role": "keeper",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "medium",
   "reasons": [
    "base price ₹0.30 cr (-63% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "recent strike rate (163) +8%",
+   "recent death-overs strike rate (207) +8%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Harvansh Pangalia",
+  "id": "75a16532",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
    "recent IPL matches (0.00) -20%",
-   "recent death-overs strike rate (207) +8%",
+   "recent strike rate (152) +7%",
    "overseas player (no) +7%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "M. D. Nidheesh",
+  "player": "Harvik Desai",
+  "id": "9c86350f",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +6%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Kunal Chandela",
+  "id": "d38c03d4",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent death-overs strike rate (206) +8%",
+   "overseas player (no) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ruchit Ahir",
+  "id": "a24c3894",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Harsh Raj",
+  "id": "18582dcd",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent death-overs economy (10) +9%",
+   "career batting average (4.00) +8%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "M Nidheesh",
   "id": "96513a65",
   "role": "bowler",
   "overseas": false,
@@ -3104,317 +2730,79 @@
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
    "recent IPL matches (0.00) -20%",
-   "recent death-overs economy (10) +7%",
+   "recent death-overs economy (10) +9%",
    "recent wickets per match (2.33) +6%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Shivam Bhambri",
-  "id": "e4bfcaad",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent death-overs economy (no data) -5%",
-   "recent strike rate (142) +5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Shashwat Rawat",
-  "id": "7e435410",
-  "role": "batter",
+  "player": "Rishabh Rajput",
+  "id": null,
+  "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (158) +6%",
-   "overseas player (no) +6%"
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Pradipta Pramanik",
-  "id": "24e3f53e",
+  "player": "Safvan Patel",
+  "id": "90839a03",
   "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
-  "confidence": "medium",
+  "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "recent wickets per match (1.33) +8%",
+   "recent IPL matches (0.00) -18%",
+   "years in T20 (1.13) +11%",
    "auction purse size (130) +5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Arun Bamal",
-  "id": "6a58e069",
+  "player": "Amit Kumar",
+  "id": null,
   "role": "bowler",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "career economy (5.60) +6%",
-   "years in T20 (8.94) -5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Josiah Momin",
-  "id": "3dbd8ae8",
-  "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (no data) -18%",
    "overseas player (no) +5%",
-   "recent death-overs economy (no data) -5%"
+   "auction purse size (130) +5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Abhijeet Tomar",
-  "id": "aa5d8c9e",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "years in T20 (8.94) -8%",
-   "recent strike rate (158) +7%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Kawalpreet Singh",
-  "id": "9a75ac07",
-  "role": "batter",
+  "player": "Jhathavedh Subramanyan",
+  "id": null,
+  "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (no data) -18%",
    "overseas player (no) +5%",
-   "recent strike rate (141) +5%"
+   "auction purse size (130) +5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Mohit Ahlawat",
-  "id": "791b8fac",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "recent death-overs strike rate (215) +7%",
-   "recent strike rate (146) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Shubham Khajuria",
-  "id": "d8a90827",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (155) +7%",
-   "years in T20 (11) -6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Arjun Azad",
-  "id": "05f904a0",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (159) +7%",
-   "overseas player (no) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Bhagmender Lather",
-  "id": "44cb17b4",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "overs bowled per match (3.00) +9%",
-   "recent death-overs economy (no data) -5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Yuvraj Chaudhary",
-  "id": "1730e08e",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "auction purse size (130) +6%",
-   "recent strike rate (146) +5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Gaurav Choudhary",
-  "id": "f21b0b6a",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "overseas player (no) +6%",
-   "recent strike rate (154) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Parameeswaran Sivaraman",
-  "id": "fdb68cc0",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (162) +8%",
-   "overseas player (no) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Badal Rawat",
-  "id": "5b437ef5",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "recent wickets per match (1.33) +7%",
-   "career batting average (2.00) +7%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Ayush Jamwal",
-  "id": "fcd1dd35",
-  "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "recent boundary % (25) -7%",
-   "overseas player (no) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Utkarsh Singh",
-  "id": "b2a55ac1",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-64% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (141) +6%",
-   "recent death-overs economy (no data) -6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Anmolpreet Singh",
-  "id": "1399b39c",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.30 cr (-63% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "years in T20 (8.93) -8%",
-   "auction purse size (130) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
   "player": "Karthik B Nair",
@@ -3431,130 +2819,11 @@
    "overseas player (no) +5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Ekant Sen",
-  "id": "8a0ae9da",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "auction purse size (130) +6%",
-   "recent strike rate (132) +5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Vishwanath Singh",
-  "id": "26d76ad9",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "career dot-ball % (25) +9%",
-   "years in T20 (11) -6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Kunal Chandela",
-  "id": "d38c03d4",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "recent death-overs strike rate (206) +8%",
-   "overseas player (no) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Subhranshu Senapati",
-  "id": "0edcb652",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "years in T20 (8.94) -6%",
-   "auction purse size (130) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Denish Das",
-  "id": "9cd9e3f4",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (147) +6%",
-   "auction purse size (130) +5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Hardik Tamore",
-  "id": "3082eac3",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent strike rate (143) +5%",
-   "recent death-overs economy (no data) -5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Shaik Rasheed",
-  "id": "cbf58a86",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.30 cr (-58% vs an average lot)",
-   "recent IPL matches (5.00) -12%",
-   "recent T20 matches (9.00) -5%",
-   "recent runs per match (27) +5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Shivam Shukla",
-  "id": "4de4c0e9",
+  "player": "Mohit Rathee",
+  "id": "9a5f2863",
   "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
@@ -3562,67 +2831,84 @@
   "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "career batting average (4.00) +7%",
-   "overseas player (no) +5%"
+   "recent IPL matches (0.00) -18%",
+   "career batting average (1.00) +7%",
+   "time since last match (1347) -5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Suraj Kashyap",
-  "id": "5f119c74",
+  "player": "Rahul Bhutra",
+  "id": null,
   "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "recent death-overs economy (no data) -5%",
-   "overseas player (no) +4%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Saahil Jain",
-  "id": "a454fa21",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "years in T20 (11) -6%",
-   "recent strike rate (140) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Altamish Ashraf",
-  "id": "f5fe9a33",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "low",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
+   "recent IPL matches (no data) -18%",
    "overseas player (no) +5%",
    "auction purse size (130) +4%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Raj Biswa",
-  "id": "2df87089",
+  "player": "Rohan Bhutra",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Vignesh Puthur",
+  "id": "1e030637",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (5.00) -12%",
+   "career batting average (0.00) +8%",
+   "recent death-overs economy (no data) -6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Vishal Nishad",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ajay Mandal",
+  "id": "31ee319e",
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
@@ -3630,16 +2916,67 @@
   "confidence": "medium",
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "career dot-ball % (24) +8%",
-   "recent death-overs economy (no data) -5%"
+   "recent IPL matches (0.00) -21%",
+   "recent strike rate (164) +9%",
+   "years in T20 (8.94) -8%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Jayant Lakhan",
-  "id": "c7cd4aaf",
+  "player": "Aman Mokhade",
+  "id": "e2f3201a",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (1.00) +12%",
+   "time since last match (1516) -5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ankit Kumar",
+  "id": "9765545f",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent strike rate (175) +36%",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Anmolpreet Singh",
+  "id": "1399b39c",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-63% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "years in T20 (8.93) -8%",
+   "auction purse size (130) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Jay Jain",
+  "id": null,
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
@@ -3647,63 +2984,284 @@
   "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent death-overs economy (no data) -5%",
-   "overseas player (no) +5%"
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Avneesh Sudha",
-  "id": "126e8cb3",
-  "role": "allrounder",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "role scarcity in pool (no) +5%",
-   "recent runs per match (24) +5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Rahul Batham",
-  "id": "891b9757",
+  "player": "Manan Vohra",
+  "id": "c03e2850",
   "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent death-overs economy (no data) -5%",
-   "overseas player (no) +5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Karn Sharma",
-  "id": "119678fd",
-  "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "high",
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
-   "years in T20 (18) -19%",
-   "recent IPL matches (5.00) -14%",
-   "recent IPL wickets per match (1.40) +7%"
+   "recent IPL matches (0.00) -20%",
+   "IPL strike rate (131) +6%",
+   "auction purse size (130) +6%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
+ },
+ {
+  "player": "Rahul Kumar",
+  "id": "d53a4fee",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (3.00) +10%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Arjun Rajput",
+  "id": "ba87f6ab",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "career batting average (0.00) +14%",
+   "auction purse size (130) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ayush Vartak",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Deepesh Devendran",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Mohit Ulva",
+  "id": "f301c88c",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent wickets per match (2.00) +6%",
+   "recent death-overs economy (no data) -5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "R S Ambrish",
+  "id": "c7f6dd3b",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "auction purse size (130) +7%",
+   "recent death-overs economy (no data) -4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Tripuresh Singh",
+  "id": "3c29632a",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "career batting average (4.80) +6%",
+   "recent wickets per match (1.33) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Varun Bisht",
+  "id": "c489ef5c",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent death-overs strike rate (208) +7%",
+   "overseas player (no) +7%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Abhishek Pathak",
+  "id": "3ae3f034",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "years in T20 (16) -15%",
+   "time since last match (3994) -6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Aditya Raval",
+  "id": null,
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "wicketkeeper (yes) +5%",
+   "overseas player (no) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ashish Siwach",
+  "id": null,
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "wicketkeeper (yes) +5%",
+   "overseas player (no) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Athish SR",
+  "id": null,
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "wicketkeeper (yes) +5%",
+   "overseas player (no) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Dinesh Bana",
+  "id": "224fe44d",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent strike rate (190) -7%",
+   "overseas player (no) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Hardik Tamore",
+  "id": "3082eac3",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent strike rate (143) +5%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Tushar Raheja",
+  "id": "cd649e47",
+  "role": "keeper",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +7%",
+   "recent strike rate (147) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
  },
  {
   "player": "KM Asif",
@@ -3716,83 +3274,287 @@
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
    "recent IPL matches (0.00) -20%",
-   "years in T20 (8.93) -7%",
+   "years in T20 (8.93) -8%",
    "career batting average (1.00) +7%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Zubair Ali",
-  "id": "4be6369e",
-  "role": "allrounder",
+  "player": "Kuldip Yadav",
+  "id": "030f3089",
+  "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "low",
   "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
+   "base price ₹0.30 cr (-61% vs an average lot)",
    "recent IPL matches (0.00) -20%",
-   "recent death-overs economy (13) +5%",
+   "career batting average (1.00) +6%",
    "overseas player (no) +5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Manender Singh",
-  "id": "7ba6ef29",
-  "role": "batter",
+  "player": "Navpreet Singh",
+  "id": "b822e99c",
+  "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
-  "confidence": "medium",
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (1.00) +10%",
+   "auction purse size (130) +9%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Pranav Ragavendra",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Sahil Bhaskar",
+  "id": "2098d644",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
    "recent IPL matches (0.00) -19%",
-   "years in T20 (11) -6%",
-   "recent death-overs economy (no data) -5%"
+   "career batting average (0.00) +10%",
+   "auction purse size (130) +7%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Mayank Agarwal",
-  "id": "00ea847a",
-  "role": "batter",
+  "player": "Tom Balkin",
+  "id": "61c4f340",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "years in T20 (0.97) +7%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "Australia",
+  "source": "official"
+ },
+ {
+  "player": "Aniket Rahal",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Jassinder Singh",
+  "id": "b80dd12c",
+  "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "high",
   "reasons": [
    "base price ₹0.30 cr (-59% vs an average lot)",
-   "years in T20 (16) -21%",
-   "previous auction price (₹8.25 cr) +20%",
-   "recent IPL matches (4.00) -13%"
+   "recent IPL matches (0.00) -18%",
+   "recent T20 matches (18) +10%",
+   "T20I matches (66) +10%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Jagjit Singh",
-  "id": "d221c0cf",
+  "player": "Jikku Bright",
+  "id": null,
   "role": "bowler",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
-  "confidence": "medium",
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Jishan Adil",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Khairullah Nikmal",
+  "id": "415ed107",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "overs bowled per match (3.00) +11%",
+   "career batting average (2.00) +10%"
+  ],
+  "nationality": "Afghanistan",
+  "source": "official"
+ },
+ {
+  "player": "Mayur Patel",
+  "id": "25d7f1ac",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "recent T20 matches (36) +9%",
+   "auction purse size (130) +8%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ramesh Kumar",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Tejpreet Singh",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Aarya Desai",
+  "id": "8053c798",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
    "recent IPL matches (0.00) -20%",
-   "recent death-overs economy (10) +5%",
-   "overseas player (no) +5%"
+   "overseas player (no) +6%",
+   "auction purse size (130) +4%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Upendra Yadav",
-  "id": "80ffea17",
+  "player": "Adarsh Singh",
+  "id": "fe04825d",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +7%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Parth Choudhary",
+  "id": null,
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Rohan Kunnummal",
+  "id": "a6004ded",
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
@@ -3801,32 +3563,32 @@
   "reasons": [
    "base price ₹0.30 cr (-62% vs an average lot)",
    "recent IPL matches (0.00) -19%",
-   "auction purse size (130) +6%",
-   "recent death-overs economy (no data) -5%"
+   "recent strike rate (164) +8%",
+   "auction purse size (130) +6%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Langlonyamba M",
-  "id": "61b9410c",
+  "player": "Salman Nizar",
+  "id": "47ff3985",
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "medium",
   "reasons": [
-   "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent death-overs economy (no data) -5%",
-   "auction purse size (130) +5%"
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "years in T20 (8.94) -7%",
+   "overseas player (no) +6%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Jiwanjot Singh",
-  "id": "39f9e2bc",
+  "player": "Yajas Sharma",
+  "id": "717b424d",
   "role": "batter",
   "overseas": false,
   "base_lakh": 30.0,
@@ -3834,17 +3596,102 @@
   "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "years in T20 (11) -6%",
-   "recent death-overs economy (no data) -6%"
+   "recent IPL matches (0.00) -18%",
+   "auction purse size (130) +6%",
+   "time since last match (2159) -5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Yawer Hassan",
-  "id": "0cdf3678",
-  "role": "batter",
+  "player": "Aman Bhadoriya",
+  "id": "1760e2c7",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (0.00) +15%",
+   "auction purse size (130) +8%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Arjun Azad",
+  "id": "05f904a0",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent strike rate (159) +7%",
+   "overseas player (no) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Maxwell Swaminathan",
+  "id": "1a310194",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overs bowled per match (3.00) +9%",
+   "auction purse size (130) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Pugazhendi Akash",
+  "id": "37185bd8",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +6%",
+   "recent strike rate (221) -5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ritik Tada",
+  "id": "21b7d47e",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "career batting average (1.00) +8%",
+   "overseas player (no) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Sunny Sandhu",
+  "id": "59de09fb",
+  "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
@@ -3852,15 +3699,865 @@
   "reasons": [
    "base price ₹0.30 cr (-60% vs an average lot)",
    "recent IPL matches (0.00) -19%",
-   "recent death-overs strike rate (100) +7%",
+   "career batting average (3.67) +9%",
+   "recent batting average (3.67) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Yash Kadam",
+  "id": "9caa1cad",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent wickets per match (1.75) +9%",
+   "career wickets per match (1.75) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Anshuman Hooda",
+  "id": "e4072aa1",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (0.67) +9%",
+   "auction purse size (130) +9%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Arbind Rai",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Atif Mushtaq",
+  "id": "b10e8c85",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "auction purse size (130) +5%",
    "recent death-overs economy (no data) -5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Techi Doria",
-  "id": "dde809f3",
+  "player": "Ishant Bhardwaj",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "JJ Basson",
+  "id": "fb8389e6",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "years in T20 (0.67) +7%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "South Africa",
+  "source": "official"
+ },
+ {
+  "player": "Rakshan Readdi",
+  "id": "adee5bbd",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "recent death-overs economy (7.60) +22%",
+   "recent wickets per match (1.80) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Vidwath Kaverappa",
+  "id": "d4d929b0",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "career batting average (0.00) +11%",
+   "auction purse size (130) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Vijay Kumar",
+  "id": "41eb4a4f",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "years in T20 (19) -18%",
+   "IPL matches (104) -6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Anirudh Singh",
+  "id": "7bb62642",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "years in T20 (17) -15%",
+   "auction purse size (130) +7%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Matthew de Villiers",
+  "id": "e9aaf862",
+  "role": "batter",
+  "overseas": true,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-58% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "auction purse size (130) +6%",
+   "years in T20 (0.97) +6%"
+  ],
+  "nationality": "South Africa",
+  "source": "official"
+ },
+ {
+  "player": "Musaif Ajaz",
+  "id": null,
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Rahul Raj Namala",
+  "id": null,
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Atharva Ankolekar",
+  "id": "d6cd318e",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +5%",
+   "recent death-overs economy (no data) -4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Daksh Kamra",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Dev Lakra",
+  "id": "e41832f1",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (1.00) +12%",
+   "time since last match (1138) -5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Eden Apple Tom",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Sairaj Patil",
+  "id": "79b35258",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent death-overs economy (8.33) +11%",
+   "recent strike rate (194) -8%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Swapnil Singh",
+  "id": "983f2f61",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "years in T20 (11) -7%",
+   "auction purse size (130) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ganesh Suthar",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Jitender Rana",
+  "id": "773340d5",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "career batting average (1.00) +7%",
+   "auction purse size (130) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Lalit Yadav",
+  "id": "ad427b5c",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-63% vs an average lot)",
+   "recent IPL matches (0.00) -21%",
+   "years in T20 (8.93) -9%",
+   "auction purse size (130) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Manit Jasrotia",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Parush Mandal",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Dheeraj Kumar",
+  "id": "62788a13",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "auction purse size (130) +6%",
+   "career batting average (6.00) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "S Sooraj Varma",
+  "id": null,
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Shubham Khajuria",
+  "id": "d8a90827",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "recent strike rate (155) +6%",
+   "years in T20 (11) -6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Sumeir Zaveri",
+  "id": null,
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Yash Bhatia",
+  "id": "22bdbba3",
+  "role": "batter",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +7%",
+   "recent strike rate (145) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Atit Sheth",
+  "id": "4312e8f9",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-63% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent strike rate (164) +9%",
+   "recent boundary % (28) -8%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Chiragvir Dhindsa",
+  "id": "48b74711",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "career batting average (3.50) +9%",
+   "career economy (5.50) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Hrithik Shokeen",
+  "id": "0c9652b0",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -19%",
+   "auction purse size (130) +6%",
+   "time since last match (1150) -5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Mayank Rawat",
+  "id": "2b801189",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +4%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Praveen Dubey",
+  "id": "ed5a5510",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (1.00) -20%",
+   "years in T20 (8.94) -10%",
+   "recent strike rate (144) +7%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Tanush Kotian",
+  "id": "5724e517",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "time since last match (731) -7%",
+   "IPL runs per match (24) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Yuvraj Chaudhary",
+  "id": "1730e08e",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "auction purse size (130) +5%",
+   "recent strike rate (146) +5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ajay Yadav",
+  "id": "752e972f",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (0.00) +11%",
+   "auction purse size (130) +9%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Gideon Peters",
+  "id": "360f4e4b",
+  "role": "bowler",
+  "overseas": true,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "high",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (2.00) +10%",
+   "auction purse size (130) +8%"
+  ],
+  "nationality": "South Africa",
+  "source": "official"
+ },
+ {
+  "player": "Harsh Tanna",
+  "id": "ae8ee4cc",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (2.00) +9%",
+   "time since last match (1602) -5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Irfan Umair",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Sayed Irfan Aftab",
+  "id": null,
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Sunil Kumar",
+  "id": "bb9d73d8",
+  "role": "bowler",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "medium",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "auction purse size (130) +6%",
+   "recent death-overs economy (no data) -4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Divyansh Joshi",
+  "id": "989006c5",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent boundary % (23) +6%",
+   "overseas player (no) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Kartik Siddhu",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "R Rajkumar",
+  "id": "bf944ed9",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent strike rate (174) +36%",
+   "recent IPL matches (0.00) -20%",
+   "career dot-ball % (22) +9%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Rajandeep Singh",
+  "id": "9813ef6c",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "auction purse size (130) +5%",
+   "overseas player (no) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Sammar Gajjar",
+  "id": "ba19f1be",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "overseas player (no) +5%",
+   "recent death-overs economy (no data) -4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Shubhang Hegde",
+  "id": "4fc7fc34",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-59% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (0.00) +14%",
+   "auction purse size (130) +7%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Vanshaj Sharma",
+  "id": "8f2c445f",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-62% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "recent strike rate (208) -6%",
+   "overseas player (no) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Yash Dabas",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Aryan Pandey",
+  "id": "dd73b2ff",
   "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
@@ -3869,50 +4566,33 @@
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
    "recent IPL matches (0.00) -20%",
-   "career dot-ball % (24) +9%",
-   "role scarcity in pool (no) +6%"
+   "years in T20 (11) -6%",
+   "recent death-overs economy (no data) -4%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Mandeep Singh",
-  "id": "c3a96caf",
-  "role": "batter",
+  "player": "Ashwanth Valthapa",
+  "id": "ba7b21fd",
+  "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
-  "confidence": "high",
+  "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-60% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "years in T20 (17) -18%",
-   "T20 matches played (146) -7%"
+   "recent IPL matches (0.00) -18%",
+   "career batting average (5.00) +6%",
+   "time since last match (1007) -5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Manan Vohra",
-  "id": "c03e2850",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "high",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "auction purse size (130) +6%",
-   "IPL strike rate (131) +6%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Sibsankar Roy",
-  "id": "3d8348d0",
-  "role": "batter",
+  "player": "Harsh Tyagi",
+  "id": "4a15018a",
+  "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
@@ -3920,95 +4600,197 @@
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
    "recent IPL matches (0.00) -19%",
-   "years in T20 (11) -7%",
-   "recent death-overs economy (no data) -5%"
+   "time since last match (733) -6%",
+   "auction purse size (130) +6%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Mrinmoy Dutta",
-  "id": "64959652",
-  "role": "bowler",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
-   "career batting average (2.67) +11%",
-   "years in T20 (11) -5%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Ricky Bhui",
-  "id": "b63e358a",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-62% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "years in T20 (8.94) -7%",
-   "auction purse size (130) +7%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Karan Sharma",
-  "id": "39ed0d2f",
-  "role": "batter",
-  "overseas": false,
-  "base_lakh": 30.0,
-  "fair_value_lakh": 30.0,
-  "confidence": "medium",
-  "reasons": [
-   "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -19%",
-   "recent death-overs economy (no data) -5%",
-   "overseas player (no) +4%"
-  ],
-  "nationality": "India",
-  "source": "likely_domestic"
- },
- {
-  "player": "Mayank Kumar",
-  "id": "404bd4e2",
-  "role": "bowler",
+  "player": "Luckyraj Vaghela",
+  "id": null,
+  "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "low",
   "reasons": [
    "base price ₹0.30 cr (-61% vs an average lot)",
-   "recent IPL matches (0.00) -20%",
+   "recent IPL matches (no data) -18%",
    "overseas player (no) +5%",
-   "recent death-overs economy (no data) -4%"
+   "auction purse size (130) +4%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
  },
  {
-  "player": "Deepak Hooda",
-  "id": "73ad96ed",
-  "role": "batter",
+  "player": "Mopada Ravikiran",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Rohit Kumar",
+  "id": "43462314",
+  "role": "allrounder",
   "overseas": false,
   "base_lakh": 30.0,
   "fair_value_lakh": 30.0,
   "confidence": "high",
   "reasons": [
-   "base price ₹0.30 cr (-56% vs an average lot)",
-   "years in T20 (12) -11%",
-   "recent IPL matches (6.00) -10%",
-   "T20 matches played (166) -8%"
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -20%",
+   "auction purse size (130) +6%",
+   "overseas player (no) +5%"
   ],
   "nationality": "India",
-  "source": "likely_domestic"
+  "source": "official"
+ },
+ {
+  "player": "Yash Rathod",
+  "id": "5e941faa",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "auction purse size (130) +6%",
+   "time since last match (2159) -5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Ankit Dabas",
+  "id": "cbe8cf26",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "auction purse size (130) +6%",
+   "years in T20 (11) -5%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Irfan ul-Haq",
+  "id": "c9b0f3df",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-60% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "career batting average (0.00) +15%",
+   "auction purse size (130) +8%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Jitender Pal",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Jonty Sidhu",
+  "id": "b3309131",
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (0.00) -18%",
+   "time since last match (2157) -7%",
+   "auction purse size (130) +6%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Pavan Shankar",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Rohan Rana",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
+ },
+ {
+  "player": "Siddhant Bansal",
+  "id": null,
+  "role": "allrounder",
+  "overseas": false,
+  "base_lakh": 30.0,
+  "fair_value_lakh": 30.0,
+  "confidence": "low",
+  "reasons": [
+   "base price ₹0.30 cr (-61% vs an average lot)",
+   "recent IPL matches (no data) -18%",
+   "overseas player (no) +5%",
+   "auction purse size (130) +4%"
+  ],
+  "nationality": "India",
+  "source": "official"
  }
 ]

@@ -1,0 +1,282 @@
+Bevon Jacobs | New Zealand | Batter | capped | 200
+Daryl Mitchell | New Zealand | Batter | capped | 200
+Jake Fraser-McGurk | Australia | Batter | capped | 200
+Karun Nair | India | Batter | capped | 75
+Pathum Nissanka | Sri Lanka | Batter | capped | 75
+Shimron Hetmyer | West Indies | Batter | capped | 200
+Sineth Jayawardena | Sri Lanka | Batter | capped | 75
+Ben Stokes | England | All-rounder | capped | 200
+Deepak Hooda | India | All-rounder | capped | 75
+Dian Forrester | South Africa | All-rounder | capped | 75
+Duan Jansen | South Africa | All-rounder | capped | 100
+Nathan Smith | New Zealand | All-rounder | capped | 100
+Rachin Ravindra | New Zealand | All-rounder | capped | 200
+Shamar Springer | West Indies | All-rounder | capped | 75
+Wanindu Hasaranga | Sri Lanka | All-rounder | capped | 200
+Connor Esterhuizen | South Africa | Wicketkeeper | capped | 75
+Kusal Mendis | Sri Lanka | Wicketkeeper | capped | 100
+Rahul Tripathi | India | Wicketkeeper | capped | 75
+Shai Hope | West Indies | Wicketkeeper | capped | 200
+Akash Deep | India | Bowler | capped | 100
+Anrich Nortje | South Africa | Bowler | capped | 200
+Avesh Khan | India | Bowler | capped | 200
+Deepak Chahar | India | Bowler | capped | 200
+Jaydev Unadkat | India | Bowler | capped | 100
+Matheesha Pathirana | Sri Lanka | Bowler | capped | 200
+Trent Boult | New Zealand | Bowler | capped | 200
+Tushar Deshpande | India | Bowler | capped | 100
+Allah Mohammad Ghazanfar | Afghanistan | Bowler | capped | 150
+Arab Gul | Afghanistan | Bowler | capped | 75
+Maheesh Theekshana | Sri Lanka | Bowler | capped | 100
+Mujeeb Ur Rahman | Afghanistan | Bowler | capped | 200
+Himmat Singh | India | Batter | uncapped | 30
+Mahipal Lomror | India | Batter | uncapped | 40
+Nitish Rana | India | Batter | uncapped | 50
+Pukhraj Mann | India | Batter | uncapped | 30
+Sahil Parakh | India | Batter | uncapped | 30
+Shahrukh Khan | India | Batter | uncapped | 30
+Uday Saharan | India | Batter | uncapped | 30
+Yash Dhull | India | Batter | uncapped | 30
+Khilan Patel | India | All-rounder | uncapped | 30
+Krish Bhagat | India | All-rounder | uncapped | 30
+M Hemanth Reddy | India | All-rounder | uncapped | 30
+Manvanth Kumar | India | All-rounder | uncapped | 30
+Nehal Wadhera | India | All-rounder | uncapped | 30
+Prashant Veer | India | All-rounder | uncapped | 30
+Sukhdeep Singh Bajwa | India | All-rounder | uncapped | 30
+Vikalp Tiwari | India | All-rounder | uncapped | 30
+Abishek Porel | India | Wicketkeeper | uncapped | 40
+Bipin Saurabh | India | Wicketkeeper | uncapped | 30
+Mohammed Azharuddeen | India | Wicketkeeper | uncapped | 30
+Ravi Singh | India | Wicketkeeper | uncapped | 30
+SDNV Prasad | India | Wicketkeeper | uncapped | 30
+Siddharth Joon | India | Wicketkeeper | uncapped | 30
+Tejasvi Dahiya | India | Wicketkeeper | uncapped | 30
+Yash Dalal | India | Wicketkeeper | uncapped | 30
+Abhilash Shetty | India | Bowler | uncapped | 30
+Mohammed Izhar | India | Bowler | uncapped | 30
+Money Grewal | India | Bowler | uncapped | 30
+Naman Tiwari | India | Bowler | uncapped | 30
+Onkar Tarmale | India | Bowler | uncapped | 30
+Pratyush Kumar | India | Bowler | uncapped | 30
+Raj Limbani | India | Bowler | uncapped | 30
+Satyanarayana Raju | India | Bowler | uncapped | 30
+Badal Rawat | India | Bowler | uncapped | 30
+Bailapudi Yeswanth | India | Bowler | uncapped | 30
+Gurdeep Singh Sodhi | India | Bowler | uncapped | 30
+Kartik Chadha | India | Bowler | uncapped | 30
+Kumar Kartikeya | India | Bowler | uncapped | 30
+Mayank Markande | India | Bowler | uncapped | 30
+Satvik Deswal | India | Bowler | uncapped | 30
+Shivam Shukla | India | Bowler | uncapped | 30
+Dan Lawrence | England | All-rounder | capped | 200
+James Coles | England | All-rounder | capped | 75
+Keemo Paul | West Indies | All-rounder | capped | 150
+Michael Bracewell | New Zealand | All-rounder | capped | 200
+Nikhil Chaudhary | Australia | All-rounder | capped | 100
+Tom Curran | England | All-rounder | capped | 200
+Wiaan Mulder | South Africa | All-rounder | capped | 200
+Will Sutherland | Australia | All-rounder | capped | 75
+Kuldeep Sen | India | Bowler | capped | 75
+Mahli Beardman | Australia | Bowler | capped | 200
+Riley Meredith | Australia | Bowler | capped | 150
+Shamar Joseph | West Indies | Bowler | capped | 75
+Shivam Mavi | India | Bowler | capped | 75
+Sonny Baker | England | Bowler | capped | 200
+Spencer Johnson | Australia | Bowler | capped | 200
+Umran Malik | India | Bowler | capped | 75
+Aaryavir Sehwag | India | Batter | uncapped | 30
+Abhinav Manohar | India | Batter | uncapped | 30
+Ashwin Hebbar | India | Batter | uncapped | 30
+Atharva Taide | India | Batter | uncapped | 30
+Balasubramaniam Sachin | India | Batter | uncapped | 30
+Kodimela Himateja | India | Batter | uncapped | 30
+Shikhar Mohan | India | Batter | uncapped | 30
+Vihaan Malhotra | India | Batter | uncapped | 30
+Emanjot Singh Chahal | India | All-rounder | uncapped | 30
+Karan Lal | India | All-rounder | uncapped | 30
+Mangesh Yadav | India | All-rounder | uncapped | 30
+Md Kounain Quraishi | India | All-rounder | uncapped | 30
+Nachiket Bhute | India | All-rounder | uncapped | 30
+Samant Jakhar | India | All-rounder | uncapped | 30
+Sanvir Singh | India | All-rounder | uncapped | 30
+Yudhvir Singh | India | All-rounder | uncapped | 30
+Andries Gous | USA | Wicketkeeper | uncapped | 50
+Aryan Juyal | India | Wicketkeeper | uncapped | 30
+Harvansh Pangalia | India | Wicketkeeper | uncapped | 30
+Harvik Desai | India | Wicketkeeper | uncapped | 30
+Kunal Chandela | India | Wicketkeeper | uncapped | 30
+Kunal Singh Rathore | India | Wicketkeeper | uncapped | 30
+Robin Minz | India | Wicketkeeper | uncapped | 30
+Ruchit Ahir | India | Wicketkeeper | uncapped | 30
+Chetan Sakariya | India | Bowler | uncapped | 30
+Harsh Raj | India | Bowler | uncapped | 30
+Ishant Sharma | India | Bowler | uncapped | 50
+M Nidheesh | India | Bowler | uncapped | 30
+Rishabh Rajput | India | Bowler | uncapped | 30
+Safvan Patel | India | Bowler | uncapped | 30
+Simarjeet Singh | India | Bowler | uncapped | 30
+Vivek Shelar | India | Bowler | uncapped | 30
+Amit Kumar | India | Bowler | uncapped | 30
+Jhathavedh Subramanyan | India | Bowler | uncapped | 30
+Karthik B Nair | India | Bowler | uncapped | 30
+Mohit Rathee | India | Bowler | uncapped | 30
+Rahul Bhutra | India | Bowler | uncapped | 30
+Rohan Bhutra | India | Bowler | uncapped | 30
+Vignesh Puthur | India | Bowler | uncapped | 30
+Vishal Nishad | India | Bowler | uncapped | 30
+Daniel Sams | Australia | All-rounder | capped | 150
+David Wiese | South Africa | All-rounder | capped | 150
+Matthew Forde | West Indies | All-rounder | capped | 125
+Mohammad Nabi | Afghanistan | All-rounder | capped | 100
+Nqobani Mokoena | South Africa | All-rounder | capped | 75
+Roston Chase | West Indies | All-rounder | capped | 75
+Adam Milne | New Zealand | Bowler | capped | 200
+Blessing Muzarabani | Zimbabwe | Bowler | capped | 75
+Dilshan Madushanka | Sri Lanka | Bowler | capped | 75
+Fazalhaq Farooqi | Afghanistan | Bowler | capped | 200
+Gerald Coetzee | South Africa | Bowler | capped | 200
+Ottneil Baartman | South Africa | Bowler | capped | 100
+Umesh Yadav | India | Bowler | capped | 100
+Will O'Rourke | New Zealand | Bowler | capped | 200
+Ajay Mandal | India | Batter | uncapped | 30
+Aman Mokhade | India | Batter | uncapped | 30
+Ankit Kumar | India | Batter | uncapped | 30
+Anmolpreet Singh | India | Batter | uncapped | 30
+Jay Jain | India | Batter | uncapped | 30
+Manan Vohra | India | Batter | uncapped | 30
+Paul Walter | England | Batter | uncapped | 50
+Rahul Kumar | India | Batter | uncapped | 30
+Arjun Rajput | India | All-rounder | uncapped | 30
+Ayush Vartak | India | All-rounder | uncapped | 30
+Deepesh Devendran | India | All-rounder | uncapped | 30
+Kartik Yadav | India | All-rounder | uncapped | 30
+Mohit Ulva | India | All-rounder | uncapped | 30
+R S Ambrish | India | All-rounder | uncapped | 30
+Tripuresh Singh | India | All-rounder | uncapped | 30
+Varun Bisht | India | All-rounder | uncapped | 30
+Abhishek Pathak | India | Wicketkeeper | uncapped | 30
+Aditya Raval | India | Wicketkeeper | uncapped | 30
+Ashish Siwach | India | Wicketkeeper | uncapped | 30
+Athish SR | India | Wicketkeeper | uncapped | 30
+Dinesh Bana | India | Wicketkeeper | uncapped | 30
+Hardik Tamore | India | Wicketkeeper | uncapped | 30
+Rituraj Sharma | India | Wicketkeeper | uncapped | 30
+Tushar Raheja | India | Wicketkeeper | uncapped | 30
+Jakeem Pollard | West Indies | Bowler | uncapped | 40
+KM Asif | India | Bowler | uncapped | 30
+Kuldip Yadav | India | Bowler | uncapped | 30
+Navpreet Singh | India | Bowler | uncapped | 30
+Pranav Ragavendra | India | Bowler | uncapped | 30
+Sahil Bhaskar | India | Bowler | uncapped | 30
+Sayan Ghosh | India | Bowler | uncapped | 30
+Tom Balkin | Australia | Bowler | uncapped | 30
+Aniket Rahal | India | Bowler | uncapped | 30
+Jassinder Singh | India | Bowler | uncapped | 30
+Jikku Bright | India | Bowler | uncapped | 30
+Jishan Adil | India | Bowler | uncapped | 30
+Khairullah Nikmal | Afghanistan | Bowler | uncapped | 30
+Mayur Patel | India | Bowler | uncapped | 30
+Ramesh Kumar | India | Bowler | uncapped | 30
+Tejpreet Singh | India | Bowler | uncapped | 30
+Chris Green | Australia | All-rounder | capped | 75
+Dunith Wellalage | Sri Lanka | All-rounder | capped | 100
+Eathan Bosch | South Africa | All-rounder | capped | 75
+Jason Smith | South Africa | All-rounder | capped | 75
+Zak Foulkes | New Zealand | All-rounder | capped | 100
+Billy Stanlake | Australia | Bowler | capped | 125
+Dushmantha Chameera | Sri Lanka | Bowler | capped | 100
+Kwena Maphaka | South Africa | Bowler | capped | 75
+Lizaad Williams | South Africa | Bowler | capped | 75
+Matthew Fisher | New Zealand | Bowler | capped | 100
+Aarya Desai | India | Batter | uncapped | 30
+Adarsh Singh | India | Batter | uncapped | 30
+Danish Malewar | India | Batter | uncapped | 30
+Parth Choudhary | India | Batter | uncapped | 30
+Rohan Kunnummal | India | Batter | uncapped | 30
+Sachin Yadav | India | Batter | uncapped | 30
+Salman Nizar | India | Batter | uncapped | 30
+Yajas Sharma | India | Batter | uncapped | 30
+Aman Bhadoriya | India | All-rounder | uncapped | 30
+Arjun Azad | India | All-rounder | uncapped | 30
+Aryaman Singh | India | All-rounder | uncapped | 30
+Maxwell Swaminathan | India | All-rounder | uncapped | 30
+Pugazhendi Akash | India | All-rounder | uncapped | 30
+Ritik Tada | India | All-rounder | uncapped | 30
+Sunny Sandhu | India | All-rounder | uncapped | 30
+Yash Kadam | India | All-rounder | uncapped | 30
+Anshuman Hooda | India | Bowler | uncapped | 30
+Arbind Rai | India | Bowler | uncapped | 30
+Atif Mushtaq | India | Bowler | uncapped | 30
+Ishant Bhardwaj | India | Bowler | uncapped | 30
+JJ Basson | South Africa | Bowler | uncapped | 30
+Rakshan Readdi | India | Bowler | uncapped | 30
+Vidwath Kaverappa | India | Bowler | uncapped | 30
+Vijay Kumar | India | Bowler | uncapped | 30
+Blair Tickner | New Zealand | Bowler | capped | 100
+Jayden Seales | West Indies | Bowler | capped | 150
+Matthew Potts | England | Bowler | capped | 75
+Reece Topley | England | Bowler | capped | 75
+Richard Gleeson | England | Bowler | capped | 150
+Anirudh Singh | India | Batter | uncapped | 30
+Anmol Sharma | India | Batter | uncapped | 30
+Matthew de Villiers | South Africa | Batter | uncapped | 30
+Musaif Ajaz | India | Batter | uncapped | 30
+Rahul Raj Namala | India | Batter | uncapped | 30
+Atharva Ankolekar | India | All-rounder | uncapped | 30
+Daksh Kamra | India | All-rounder | uncapped | 30
+Dev Lakra | India | All-rounder | uncapped | 30
+Eden Apple Tom | India | All-rounder | uncapped | 30
+Jordan Thompson | England | All-rounder | uncapped | 50
+Madhav Singh Pathania | India | All-rounder | uncapped | 30
+Sairaj Patil | India | All-rounder | uncapped | 30
+Swapnil Singh | India | All-rounder | uncapped | 30
+Divansh Rawat | India | Bowler | uncapped | 50
+Ganesh Suthar | India | Bowler | uncapped | 30
+Jitender Rana | India | Bowler | uncapped | 30
+Lalit Yadav | India | Bowler | uncapped | 30
+Manit Jasrotia | India | Bowler | uncapped | 30
+Parush Mandal | India | Bowler | uncapped | 30
+Dheeraj Kumar | India | Batter | uncapped | 30
+S Sooraj Varma | India | Batter | uncapped | 30
+Shubham Khajuria | India | Batter | uncapped | 30
+Sumeir Zaveri | India | Batter | uncapped | 30
+Yash Bhatia | India | Batter | uncapped | 30
+Aman Khan | India | All-rounder | uncapped | 30
+Atit Sheth | India | All-rounder | uncapped | 30
+Chiragvir Dhindsa | India | All-rounder | uncapped | 30
+Hrithik Shokeen | India | All-rounder | uncapped | 30
+Mayank Rawat | India | All-rounder | uncapped | 30
+Praveen Dubey | India | All-rounder | uncapped | 30
+Tanush Kotian | India | All-rounder | uncapped | 30
+Yuvraj Chaudhary | India | All-rounder | uncapped | 30
+Ajay Yadav | India | Bowler | uncapped | 30
+Gideon Peters | South Africa | Bowler | uncapped | 30
+Harsh Tanna | India | Bowler | uncapped | 30
+Irfan Umair | India | Bowler | uncapped | 30
+Sayed Irfan Aftab | India | Bowler | uncapped | 30
+Sunil Kumar | India | Bowler | uncapped | 30
+Divyansh Joshi | India | All-rounder | uncapped | 30
+Kartik Siddhu | India | All-rounder | uncapped | 30
+R Rajkumar | India | All-rounder | uncapped | 30
+Rajandeep Singh | India | All-rounder | uncapped | 30
+Sammar Gajjar | India | All-rounder | uncapped | 30
+Shubhang Hegde | India | All-rounder | uncapped | 30
+Vanshaj Sharma | India | All-rounder | uncapped | 30
+Yash Dabas | India | All-rounder | uncapped | 30
+Amshi de Silva | USA | All-rounder | uncapped | 40
+Aryan Pandey | India | All-rounder | uncapped | 30
+Ashwanth Valthapa | India | All-rounder | uncapped | 30
+Harsh Tyagi | India | All-rounder | uncapped | 30
+Luckyraj Vaghela | India | All-rounder | uncapped | 30
+Mopada Ravikiran | India | All-rounder | uncapped | 30
+Rohit Kumar | India | All-rounder | uncapped | 30
+Yash Rathod | India | All-rounder | uncapped | 30
+Ankit Dabas | India | All-rounder | uncapped | 30
+Irfan ul-Haq | India | All-rounder | uncapped | 30
+Jitender Pal | India | All-rounder | uncapped | 30
+Jonty Sidhu | India | All-rounder | uncapped | 30
+Pavan Shankar | India | All-rounder | uncapped | 30
+Rohan Rana | India | All-rounder | uncapped | 30
+Siddhant Bansal | India | All-rounder | uncapped | 30
+Sumit Sharma | India | All-rounder | uncapped | 30

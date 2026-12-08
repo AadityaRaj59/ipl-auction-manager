@@ -1,0 +1,283 @@
+player,base_price_lakh,role,nationality,set_no,capped,source
+Bevon Jacobs,200,batter,New Zealand,,1,official
+Daryl Mitchell,200,batter,New Zealand,,1,official
+Jake Fraser-McGurk,200,batter,Australia,,1,official
+Karun Nair,75,batter,India,,1,official
+Pathum Nissanka,75,batter,Sri Lanka,,1,official
+Shimron Hetmyer,200,batter,West Indies,,1,official
+Sineth Jayawardena,75,batter,Sri Lanka,,1,official
+Ben Stokes,200,allrounder,England,,1,official
+Deepak Hooda,75,allrounder,India,,1,official
+Dian Forrester,75,allrounder,South Africa,,1,official
+Duan Jansen,100,allrounder,South Africa,,1,official
+Nathan Smith,100,allrounder,New Zealand,,1,official
+Rachin Ravindra,200,allrounder,New Zealand,,1,official
+Shamar Springer,75,allrounder,West Indies,,1,official
+Wanindu Hasaranga,200,allrounder,Sri Lanka,,1,official
+Connor Esterhuizen,75,keeper,South Africa,,1,official
+Kusal Mendis,100,keeper,Sri Lanka,,1,official
+Rahul Tripathi,75,keeper,India,,1,official
+Shai Hope,200,keeper,West Indies,,1,official
+Akash Deep,100,bowler,India,,1,official
+Anrich Nortje,200,bowler,South Africa,,1,official
+Avesh Khan,200,bowler,India,,1,official
+Deepak Chahar,200,bowler,India,,1,official
+Jaydev Unadkat,100,bowler,India,,1,official
+Matheesha Pathirana,200,bowler,Sri Lanka,,1,official
+Trent Boult,200,bowler,New Zealand,,1,official
+Tushar Deshpande,100,bowler,India,,1,official
+Allah Mohammad Ghazanfar,150,bowler,Afghanistan,,1,official
+Arab Gul,75,bowler,Afghanistan,,1,official
+Maheesh Theekshana,100,bowler,Sri Lanka,,1,official
+Mujeeb Ur Rahman,200,bowler,Afghanistan,,1,official
+Himmat Singh,30,batter,India,,0,official
+Mahipal Lomror,40,batter,India,,0,official
+Nitish Rana,50,batter,India,,0,official
+Pukhraj Mann,30,batter,India,,0,official
+Sahil Parakh,30,batter,India,,0,official
+Shahrukh Khan,30,batter,India,,0,official
+Uday Saharan,30,batter,India,,0,official
+Yash Dhull,30,batter,India,,0,official
+Khilan Patel,30,allrounder,India,,0,official
+Krish Bhagat,30,allrounder,India,,0,official
+M Hemanth Reddy,30,allrounder,India,,0,official
+Manvanth Kumar,30,allrounder,India,,0,official
+Nehal Wadhera,30,allrounder,India,,0,official
+Prashant Veer,30,allrounder,India,,0,official
+Sukhdeep Singh Bajwa,30,allrounder,India,,0,official
+Vikalp Tiwari,30,allrounder,India,,0,official
+Abishek Porel,40,keeper,India,,0,official
+Bipin Saurabh,30,keeper,India,,0,official
+Mohammed Azharuddeen,30,keeper,India,,0,official
+Ravi Singh,30,keeper,India,,0,official
+SDNV Prasad,30,keeper,India,,0,official
+Siddharth Joon,30,keeper,India,,0,official
+Tejasvi Dahiya,30,keeper,India,,0,official
+Yash Dalal,30,keeper,India,,0,official
+Abhilash Shetty,30,bowler,India,,0,official
+Mohammed Izhar,30,bowler,India,,0,official
+Money Grewal,30,bowler,India,,0,official
+Naman Tiwari,30,bowler,India,,0,official
+Onkar Tarmale,30,bowler,India,,0,official
+Pratyush Kumar,30,bowler,India,,0,official
+Raj Limbani,30,bowler,India,,0,official
+Satyanarayana Raju,30,bowler,India,,0,official
+Badal Rawat,30,bowler,India,,0,official
+Bailapudi Yeswanth,30,bowler,India,,0,official
+Gurdeep Singh Sodhi,30,bowler,India,,0,official
+Kartik Chadha,30,bowler,India,,0,official
+Kumar Kartikeya,30,bowler,India,,0,official
+Mayank Markande,30,bowler,India,,0,official
+Satvik Deswal,30,bowler,India,,0,official
+Shivam Shukla,30,bowler,India,,0,official
+Dan Lawrence,200,allrounder,England,,1,official
+James Coles,75,allrounder,England,,1,official
+Keemo Paul,150,allrounder,West Indies,,1,official
+Michael Bracewell,200,allrounder,New Zealand,,1,official
+Nikhil Chaudhary,100,allrounder,Australia,,1,official
+Tom Curran,200,allrounder,England,,1,official
+Wiaan Mulder,200,allrounder,South Africa,,1,official
+Will Sutherland,75,allrounder,Australia,,1,official
+Kuldeep Sen,75,bowler,India,,1,official
+Mahli Beardman,200,bowler,Australia,,1,official
+Riley Meredith,150,bowler,Australia,,1,official
+Shamar Joseph,75,bowler,West Indies,,1,official
+Shivam Mavi,75,bowler,India,,1,official
+Sonny Baker,200,bowler,England,,1,official
+Spencer Johnson,200,bowler,Australia,,1,official
+Umran Malik,75,bowler,India,,1,official
+Aaryavir Sehwag,30,batter,India,,0,official
+Abhinav Manohar,30,batter,India,,0,official
+Ashwin Hebbar,30,batter,India,,0,official
+Atharva Taide,30,batter,India,,0,official
+Balasubramaniam Sachin,30,batter,India,,0,official
+Kodimela Himateja,30,batter,India,,0,official
+Shikhar Mohan,30,batter,India,,0,official
+Vihaan Malhotra,30,batter,India,,0,official
+Emanjot Singh Chahal,30,allrounder,India,,0,official
+Karan Lal,30,allrounder,India,,0,official
+Mangesh Yadav,30,allrounder,India,,0,official
+Md Kounain Quraishi,30,allrounder,India,,0,official
+Nachiket Bhute,30,allrounder,India,,0,official
+Samant Jakhar,30,allrounder,India,,0,official
+Sanvir Singh,30,allrounder,India,,0,official
+Yudhvir Singh,30,allrounder,India,,0,official
+Andries Gous,50,keeper,USA,,0,official
+Aryan Juyal,30,keeper,India,,0,official
+Harvansh Pangalia,30,keeper,India,,0,official
+Harvik Desai,30,keeper,India,,0,official
+Kunal Chandela,30,keeper,India,,0,official
+Kunal Singh Rathore,30,keeper,India,,0,official
+Robin Minz,30,keeper,India,,0,official
+Ruchit Ahir,30,keeper,India,,0,official
+Chetan Sakariya,30,bowler,India,,0,official
+Harsh Raj,30,bowler,India,,0,official
+Ishant Sharma,50,bowler,India,,0,official
+M Nidheesh,30,bowler,India,,0,official
+Rishabh Rajput,30,bowler,India,,0,official
+Safvan Patel,30,bowler,India,,0,official
+Simarjeet Singh,30,bowler,India,,0,official
+Vivek Shelar,30,bowler,India,,0,official
+Amit Kumar,30,bowler,India,,0,official
+Jhathavedh Subramanyan,30,bowler,India,,0,official
+Karthik B Nair,30,bowler,India,,0,official
+Mohit Rathee,30,bowler,India,,0,official
+Rahul Bhutra,30,bowler,India,,0,official
+Rohan Bhutra,30,bowler,India,,0,official
+Vignesh Puthur,30,bowler,India,,0,official
+Vishal Nishad,30,bowler,India,,0,official
+Daniel Sams,150,allrounder,Australia,,1,official
+David Wiese,150,allrounder,South Africa,,1,official
+Matthew Forde,125,allrounder,West Indies,,1,official
+Mohammad Nabi,100,allrounder,Afghanistan,,1,official
+Nqobani Mokoena,75,allrounder,South Africa,,1,official
+Roston Chase,75,allrounder,West Indies,,1,official
+Adam Milne,200,bowler,New Zealand,,1,official
+Blessing Muzarabani,75,bowler,Zimbabwe,,1,official
+Dilshan Madushanka,75,bowler,Sri Lanka,,1,official
+Fazalhaq Farooqi,200,bowler,Afghanistan,,1,official
+Gerald Coetzee,200,bowler,South Africa,,1,official
+Ottneil Baartman,100,bowler,South Africa,,1,official
+Umesh Yadav,100,bowler,India,,1,official
+Will O'Rourke,200,bowler,New Zealand,,1,official
+Ajay Mandal,30,batter,India,,0,official
+Aman Mokhade,30,batter,India,,0,official
+Ankit Kumar,30,batter,India,,0,official
+Anmolpreet Singh,30,batter,India,,0,official
+Jay Jain,30,batter,India,,0,official
+Manan Vohra,30,batter,India,,0,official
+Paul Walter,50,batter,England,,0,official
+Rahul Kumar,30,batter,India,,0,official
+Arjun Rajput,30,allrounder,India,,0,official
+Ayush Vartak,30,allrounder,India,,0,official
+Deepesh Devendran,30,allrounder,India,,0,official
+Kartik Yadav,30,allrounder,India,,0,official
+Mohit Ulva,30,allrounder,India,,0,official
+R S Ambrish,30,allrounder,India,,0,official
+Tripuresh Singh,30,allrounder,India,,0,official
+Varun Bisht,30,allrounder,India,,0,official
+Abhishek Pathak,30,keeper,India,,0,official
+Aditya Raval,30,keeper,India,,0,official
+Ashish Siwach,30,keeper,India,,0,official
+Athish SR,30,keeper,India,,0,official
+Dinesh Bana,30,keeper,India,,0,official
+Hardik Tamore,30,keeper,India,,0,official
+Rituraj Sharma,30,keeper,India,,0,official
+Tushar Raheja,30,keeper,India,,0,official
+Jakeem Pollard,40,bowler,West Indies,,0,official
+KM Asif,30,bowler,India,,0,official
+Kuldip Yadav,30,bowler,India,,0,official
+Navpreet Singh,30,bowler,India,,0,official
+Pranav Ragavendra,30,bowler,India,,0,official
+Sahil Bhaskar,30,bowler,India,,0,official
+Sayan Ghosh,30,bowler,India,,0,official
+Tom Balkin,30,bowler,Australia,,0,official
+Aniket Rahal,30,bowler,India,,0,official
+Jassinder Singh,30,bowler,India,,0,official
+Jikku Bright,30,bowler,India,,0,official
+Jishan Adil,30,bowler,India,,0,official
+Khairullah Nikmal,30,bowler,Afghanistan,,0,official
+Mayur Patel,30,bowler,India,,0,official
+Ramesh Kumar,30,bowler,India,,0,official
+Tejpreet Singh,30,bowler,India,,0,official
+Chris Green,75,allrounder,Australia,,1,official
+Dunith Wellalage,100,allrounder,Sri Lanka,,1,official
+Eathan Bosch,75,allrounder,South Africa,,1,official
+Jason Smith,75,allrounder,South Africa,,1,official
+Zak Foulkes,100,allrounder,New Zealand,,1,official
+Billy Stanlake,125,bowler,Australia,,1,official
+Dushmantha Chameera,100,bowler,Sri Lanka,,1,official
+Kwena Maphaka,75,bowler,South Africa,,1,official
+Lizaad Williams,75,bowler,South Africa,,1,official
+Matthew Fisher,100,bowler,New Zealand,,1,official
+Aarya Desai,30,batter,India,,0,official
+Adarsh Singh,30,batter,India,,0,official
+Danish Malewar,30,batter,India,,0,official
+Parth Choudhary,30,batter,India,,0,official
+Rohan Kunnummal,30,batter,India,,0,official
+Sachin Yadav,30,batter,India,,0,official
+Salman Nizar,30,batter,India,,0,official
+Yajas Sharma,30,batter,India,,0,official
+Aman Bhadoriya,30,allrounder,India,,0,official
+Arjun Azad,30,allrounder,India,,0,official
+Aryaman Singh,30,allrounder,India,,0,official
+Maxwell Swaminathan,30,allrounder,India,,0,official
+Pugazhendi Akash,30,allrounder,India,,0,official
+Ritik Tada,30,allrounder,India,,0,official
+Sunny Sandhu,30,allrounder,India,,0,official
+Yash Kadam,30,allrounder,India,,0,official
+Anshuman Hooda,30,bowler,India,,0,official
+Arbind Rai,30,bowler,India,,0,official
+Atif Mushtaq,30,bowler,India,,0,official
+Ishant Bhardwaj,30,bowler,India,,0,official
+JJ Basson,30,bowler,South Africa,,0,official
+Rakshan Readdi,30,bowler,India,,0,official
+Vidwath Kaverappa,30,bowler,India,,0,official
+Vijay Kumar,30,bowler,India,,0,official
+Blair Tickner,100,bowler,New Zealand,,1,official
+Jayden Seales,150,bowler,West Indies,,1,official
+Matthew Potts,75,bowler,England,,1,official
+Reece Topley,75,bowler,England,,1,official
+Richard Gleeson,150,bowler,England,,1,official
+Anirudh Singh,30,batter,India,,0,official
+Anmol Sharma,30,batter,India,,0,official
+Matthew de Villiers,30,batter,South Africa,,0,official
+Musaif Ajaz,30,batter,India,,0,official
+Rahul Raj Namala,30,batter,India,,0,official
+Atharva Ankolekar,30,allrounder,India,,0,official
+Daksh Kamra,30,allrounder,India,,0,official
+Dev Lakra,30,allrounder,India,,0,official
+Eden Apple Tom,30,allrounder,India,,0,official
+Jordan Thompson,50,allrounder,England,,0,official
+Madhav Singh Pathania,30,allrounder,India,,0,official
+Sairaj Patil,30,allrounder,India,,0,official
+Swapnil Singh,30,allrounder,India,,0,official
+Divansh Rawat,50,bowler,India,,0,official
+Ganesh Suthar,30,bowler,India,,0,official
+Jitender Rana,30,bowler,India,,0,official
+Lalit Yadav,30,bowler,India,,0,official
+Manit Jasrotia,30,bowler,India,,0,official
+Parush Mandal,30,bowler,India,,0,official
+Dheeraj Kumar,30,batter,India,,0,official
+S Sooraj Varma,30,batter,India,,0,official
+Shubham Khajuria,30,batter,India,,0,official
+Sumeir Zaveri,30,batter,India,,0,official
+Yash Bhatia,30,batter,India,,0,official
+Aman Khan,30,allrounder,India,,0,official
+Atit Sheth,30,allrounder,India,,0,official
+Chiragvir Dhindsa,30,allrounder,India,,0,official
+Hrithik Shokeen,30,allrounder,India,,0,official
+Mayank Rawat,30,allrounder,India,,0,official
+Praveen Dubey,30,allrounder,India,,0,official
+Tanush Kotian,30,allrounder,India,,0,official
+Yuvraj Chaudhary,30,allrounder,India,,0,official
+Ajay Yadav,30,bowler,India,,0,official
+Gideon Peters,30,bowler,South Africa,,0,official
+Harsh Tanna,30,bowler,India,,0,official
+Irfan Umair,30,bowler,India,,0,official
+Sayed Irfan Aftab,30,bowler,India,,0,official
+Sunil Kumar,30,bowler,India,,0,official
+Divyansh Joshi,30,allrounder,India,,0,official
+Kartik Siddhu,30,allrounder,India,,0,official
+R Rajkumar,30,allrounder,India,,0,official
+Rajandeep Singh,30,allrounder,India,,0,official
+Sammar Gajjar,30,allrounder,India,,0,official
+Shubhang Hegde,30,allrounder,India,,0,official
+Vanshaj Sharma,30,allrounder,India,,0,official
+Yash Dabas,30,allrounder,India,,0,official
+Amshi de Silva,40,allrounder,USA,,0,official
+Aryan Pandey,30,allrounder,India,,0,official
+Ashwanth Valthapa,30,allrounder,India,,0,official
+Harsh Tyagi,30,allrounder,India,,0,official
+Luckyraj Vaghela,30,allrounder,India,,0,official
+Mopada Ravikiran,30,allrounder,India,,0,official
+Rohit Kumar,30,allrounder,India,,0,official
+Yash Rathod,30,allrounder,India,,0,official
+Ankit Dabas,30,allrounder,India,,0,official
+Irfan ul-Haq,30,allrounder,India,,0,official
+Jitender Pal,30,allrounder,India,,0,official
+Jonty Sidhu,30,allrounder,India,,0,official
+Pavan Shankar,30,allrounder,India,,0,official
+Rohan Rana,30,allrounder,India,,0,official
+Siddhant Bansal,30,allrounder,India,,0,official
+Sumit Sharma,30,allrounder,India,,0,official

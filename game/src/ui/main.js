@@ -46,8 +46,10 @@ import { simulateSeasons } from "../sim/season.js";
         $("histYear").value = histIdx;
       } else document.querySelector('.mode[data-mode="history"]')?.setAttribute("disabled", "");
       ratings = await fetch("./data/player_ratings.json").then((r) => (r.ok ? r.json() : { players: {} })).then((j) => j.players).catch(() => ({}));
-      const rel = values.filter((v) => !v.source || v.source === "released").length;
-      $("loadNote").textContent = `${values.length} real players in the provisional pool: ${rel} released by franchises in November, plus ${values.length - rel} likely entrants (Indian domestic stars and overseas internationals). Base prices are estimates until BCCI publishes the official list.`;
+      const os = values.filter((v) => v.overseas).length;
+      $("loadNote").textContent = values.some((v) => v.source === "official")
+        ? `${values.length} players on BCCI's official 2027 shortlist (${values.length - os} Indian, ${os} overseas) with their official base prices. Fair values from the AI Scout model.`
+        : `${values.length} real players in the provisional pool. Base prices are estimates until BCCI publishes the official list.`;
       renderTeams();
       showResume();
       // Arrived from the cover with a franchise picked (play.html#kkr): take that seat in the 2027 mini auction.

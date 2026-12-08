@@ -2,8 +2,8 @@
 
 **Run an IPL franchise in a live auction against 9 AI owners, then see how dominant every squad is. Free, in the browser, built for ₹0.**
 
-> **Playable.** All five phases of the plan are built. The 2027 pool is provisional until BCCI publishes the
-> official list. Play it on GitHub Pages once Pages is switched on for this repo (Settings → Pages → Source: GitHub Actions).
+> **Playable.** All five phases of the plan are built. The 2027 pool is BCCI's official 282-player shortlist.
+> Play it at https://aadityaraj59.github.io/ipl-auction-manager/.
 
 ![A bidding war in the auction room](docs/images/bidding_war.gif)
 
@@ -111,11 +111,11 @@ Two auction setups:
 - **Mini auction**: franchises start from their real retained squads, purses and open slots (2027: ₹305 cr for 67 slots).
 
 Try the auction room locally (`npm run dev`) or the hosted demo build. It runs on the real 2027 retentions and purses, with a
-**provisional** pool of 236 real cricketers: the 86 players franchises released in November, plus 150 likely entrants picked
-from Cricsheet (90 Indian domestic players active in the 2026-27 Syed Mushtaq Ali Trophy or the last two IPLs, and 60
-overseas internationals from Test nations active in 2026, best ratings first). Players who have retired from the IPL or are
-banned are left out by hand. Base prices are estimated until BCCI publishes the official list, which will replace this pool. `python ml/src/build_provisional_pool.py && python ml/src/predict_pool.py --year 2027 --provisional`
-rebuilds it.
+pool of **282 players from BCCI's official shortlist** (published 7 December 2026: 208 Indian, 74 overseas, official base
+prices; up to 66 players can be bought, 25 of them overseas). The list is in `data/processed/pool_2027.csv`;
+`python ml/src/predict_pool.py --year 2027 && python ml/src/build_ratings.py` rebuilds the predictions and ratings. 48 of
+the 282 (uncapped domestic players) have no T20 data on Cricsheet, so the model prices them near base with low confidence.
+The earlier provisional pool (released players plus likely entrants) is kept in `predictions/2027_auction_provisional.md`.
 
 ```bash
 cd game && npm install
@@ -196,7 +196,7 @@ that team and bids up to 10% harder against it. The results screen names the fie
 
 | Feature | What it does |
 |---|---|
-| Mini auction 2027 | Real retained squads and purses, 236-player provisional pool |
+| Mini auction 2027 | Real retained squads and purses, the 282-player official shortlist (8 Dec 2026) |
 | Quick auction | Same squads, the best 30 players across roles, 6-second clock, about 10 minutes |
 | What-if mega auction | Everyone starts empty with ₹130 cr |
 | Pass and play | 2 to 4 friends on one device, each with a franchise and their own bid button, against the AI for the rest |

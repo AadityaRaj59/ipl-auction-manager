@@ -537,7 +537,7 @@ body.playing #game{display:block}
 <section class="band" id="predict" style="padding-top:0">
   <div class="wrap">
     <div class="panel predict reveal">
-      <div><h2>The AI prices the real auction first!</h2><p>Before the IPL 2027 auction, the model publishes a fair value for every player in the pool. Early prices for 236 players (the 86 released ones plus likely entrants) are out now; the full list follows once BCCI publishes the official pool. After the hammer, every miss gets explained in public.</p><a class="btn hot" href="https://github.com/AadityaRaj59/ipl-auction-manager/blob/main/predictions/2027_auction_provisional.md">See the early predictions</a></div>
+      <div><h2>The AI prices the real auction first!</h2><p>Before the IPL 2027 auction, the model publishes a fair value for every player in the pool. Prices for all 282 players on BCCI's official shortlist are out now, with their official base prices. After the hammer, every miss gets explained in public.</p><a class="btn hot" href="https://github.com/AadityaRaj59/ipl-auction-manager/blob/main/predictions/2027_auction.md">See the predictions</a></div>
       <svg class="dateBurst wob" viewBox="0 0 300 260" role="img" aria-label="Auction day, 16 December 2026"><polygon points="150,6 178,58 240,26 226,88 296,96 238,134 286,190 214,180 214,252 166,206 130,254 116,190 46,214 74,150 6,128 70,98 34,40 104,62 122,8" fill="#FFD23F" stroke="#141414" stroke-width="6"/><text x="150" y="146" text-anchor="middle" font-family="Bangers, Impact" font-size="92" fill="#141414">16 DEC</text><text x="150" y="182" text-anchor="middle" font-family="Comic Neue, sans-serif" font-weight="700" font-size="20" fill="#141414">Auction day · 2026</text></svg>
     </div>
   </div>
@@ -865,7 +865,7 @@ function realPlayer(v){
   p.stats = order.filter(x => x[1] != null).slice(0,5);
   p.why = (v.reasons || []).slice(0,3).map(reasonOf);
   if (!p.why.length) p.why = [['Salary at retention', '~']];
-  p.note = v.confidence === 'from salary' ? 'Fair value = current salary' : 'AI Scout model · provisional pool';
+  p.note = v.confidence === 'from salary' ? 'Fair value = current salary' : 'AI Scout model · official 2027 shortlist';
   return p;
 }
 const lakhBand = l => [200,150,125,100,75,50,40,30].find(b => l >= b) ?? 30;
