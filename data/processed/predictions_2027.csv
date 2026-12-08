@@ -1,0 +1,283 @@
+player,player_id,role,overseas,base_price_lakh,pred_lakh,confidence,reasons
+Avesh Khan,eef2536f,bowler,0.0,200.0,795.0,high,base price ₹2.00 cr (+204% vs an average lot); IPL strike rate (158) +59%; recent IPL matches (20) +49%; previous auction price (₹9.75 cr) +17%
+Trent Boult,a818c1be,bowler,1.0,200.0,740.0,high,base price ₹2.00 cr (+206% vs an average lot); recent IPL matches (21) +46%; previous auction price (₹12.50 cr) +21%; recent death-overs economy (9.34) +11%
+Shimron Hetmyer,48a1d7b7,batter,1.0,200.0,625.0,high,base price ₹2.00 cr (+162% vs an average lot); recent IPL matches (20) +45%; recent strike rate (168) +33%; IPL strike rate (149) +32%
+Deepak Chahar,23eeb873,bowler,0.0,200.0,620.0,high,base price ₹2.00 cr (+201% vs an average lot); recent IPL matches (22) +49%; previous auction price (₹9.25 cr) +17%; auction purse size (130) +9%
+Matheesha Pathirana,64839cb3,bowler,1.0,200.0,525.0,high,base price ₹2.00 cr (+204% vs an average lot); recent IPL matches (13) +42%; previous auction price (₹18.00 cr) +24%; recent batting average (3.50) +8%
+Jake Fraser-McGurk,9b6e1b3f,batter,1.0,200.0,450.0,high,base price ₹2.00 cr (+218% vs an average lot); IPL strike rate (199) +65%; previous auction price (₹9.00 cr) +18%; recent IPL matches (6.00) -14%
+Sonny Baker,78c12883,bowler,1.0,200.0,360.0,high,base price ₹2.00 cr (+269% vs an average lot); recent IPL matches (0.00) -20%; recent death-overs economy (8.23) +10%; overs bowled per match (3.87) +7%
+Rachin Ravindra,ba5e1069,allrounder,1.0,200.0,350.0,high,base price ₹2.00 cr (+161% vs an average lot); recent death-overs economy (6.20) +17%; overseas player (yes) -8%; recent IPL runs per match (24) +9%
+Spencer Johnson,83c3e8e3,bowler,1.0,200.0,325.0,high,base price ₹2.00 cr (+215% vs an average lot); recent death-overs economy (9.57) +9%; recent IPL matches (7.00) -8%; overseas player (yes) -7%
+Pathum Nissanka,8ee36b18,batter,1.0,75.0,325.0,high,base price ₹0.75 cr (+11% vs an average lot); IPL strike rate (159) +68%; recent IPL matches (10) +34%; recent IPL runs per match (28) +15%
+Mahli Beardman,b5a12740,bowler,1.0,200.0,300.0,high,base price ₹2.00 cr (+253% vs an average lot); recent death-overs economy (7.18) +22%; recent IPL matches (0.00) -18%; overseas player (yes) -6%
+Ben Stokes,e087956b,allrounder,1.0,200.0,290.0,high,base price ₹2.00 cr (+269% vs an average lot); previous auction price (₹16.25 cr) +32%; recent IPL matches (0.00) -18%; years in T20 (15) -15%
+Gerald Coetzee,3204c99f,bowler,1.0,200.0,290.0,high,base price ₹2.00 cr (+246% vs an average lot); recent IPL matches (4.00) -17%; recent boundary % (19) +7%; overseas player (yes) -5%
+Fazalhaq Farooqi,e9c7f0d0,bowler,1.0,200.0,285.0,high,base price ₹2.00 cr (+234% vs an average lot); recent IPL matches (5.00) -18%; auction purse size (130) +8%; overseas player (yes) -7%
+Daryl Mitchell,eade4650,batter,1.0,200.0,280.0,high,base price ₹2.00 cr (+243% vs an average lot); recent IPL matches (0.00) -20%; previous auction price (₹14.00 cr) +24%; T20 matches played (154) -10%
+Abishek Porel,ad3b6e95,keeper,0.0,40.0,280.0,high,base price ₹0.40 cr (-20% vs an average lot); recent IPL matches (17) +82%; recent IPL runs per match (24) +20%; pool size (282) +12%
+Tushar Deshpande,46a9bea1,bowler,0.0,100.0,265.0,high,base price ₹1.00 cr (+54% vs an average lot); recent IPL matches (17) +76%; IPL strike rate (150) +33%; years in T20 (8.94) -10%
+Anrich Nortje,acdc62f5,bowler,1.0,200.0,250.0,high,base price ₹2.00 cr (+251% vs an average lot); recent IPL matches (3.00) -19%; auction purse size (130) +8%; overseas player (yes) -6%
+Shai Hope,1fc6ef83,keeper,1.0,200.0,230.0,high,base price ₹2.00 cr (+241% vs an average lot); IPL strike rate (150) +32%; recent IPL matches (0.00) -22%; T20 matches played (221) -10%
+Daniel Sams,caf69bf7,allrounder,1.0,150.0,230.0,high,base price ₹1.50 cr (+144% vs an average lot); recent IPL matches (0.00) -25%; recent strike rate (165) +33%; recent death-overs economy (9.66) +7%
+Michael Bracewell,e38bce7a,allrounder,1.0,200.0,225.0,high,base price ₹2.00 cr (+259% vs an average lot); recent IPL matches (0.00) -21%; overseas player (yes) -7%; recent dot-ball % (30) -5%
+Adam Milne,350bb1b1,bowler,1.0,200.0,225.0,high,base price ₹2.00 cr (+231% vs an average lot); recent IPL matches (1.00) -21%; years in T20 (16) -15%; recent wickets per match (1.35) +13%
+Bevon Jacobs,972f217b,batter,1.0,200.0,220.0,high,base price ₹2.00 cr (+271% vs an average lot); recent IPL matches (0.00) -20%; overseas player (yes) -6%; auction purse size (130) +5%
+Wanindu Hasaranga,a97c8ec2,allrounder,1.0,200.0,220.0,high,base price ₹2.00 cr (+164% vs an average lot); recent IPL matches (11) +11%; years in T20 (9.10) -9%; T20 matches played (228) -8%
+Allah Mohammad Ghazanfar,9ca68676,bowler,1.0,150.0,220.0,high,base price ₹1.50 cr (+103% vs an average lot); recent IPL matches (11) +19%; recent death-overs economy (9.48) +9%; overseas player (yes) -7%
+Nehal Wadhera,d1a60072,allrounder,0.0,30.0,220.0,high,base price ₹0.30 cr (-50% vs an average lot); recent IPL matches (21) +97%; recent T20 matches (27) +13%; recent IPL runs per match (21) +13%
+Mujeeb Ur Rahman,7d92277a,bowler,1.0,200.0,200.0,high,base price ₹2.00 cr (+239% vs an average lot); recent IPL matches (1.00) -21%; T20 matches played (211) -12%; years in T20 (9.04) -9%
+Dan Lawrence,4b685e2d,allrounder,1.0,200.0,200.0,high,base price ₹2.00 cr (+252% vs an average lot); recent IPL matches (0.00) -22%; T20 matches played (159) -13%; recent death-overs economy (8.80) +7%
+Tom Curran,e86754b2,allrounder,1.0,200.0,200.0,high,base price ₹2.00 cr (+238% vs an average lot); recent IPL matches (0.00) -22%; IPL economy (11) -9%; T20 matches played (237) -9%
+Wiaan Mulder,c96f6ac5,allrounder,1.0,200.0,200.0,high,base price ₹2.00 cr (+245% vs an average lot); recent IPL matches (1.00) -22%; overseas player (yes) -5%; recent economy (9.83) +5%
+Will O'Rourke,cb9b8664,bowler,1.0,200.0,200.0,high,base price ₹2.00 cr (+283% vs an average lot); recent IPL matches (3.00) -17%; IPL economy (13) -9%; time since last match (510) -8%
+Shahrukh Khan,7dcb9bc9,batter,0.0,30.0,195.0,high,base price ₹0.30 cr (-50% vs an average lot); recent IPL matches (16) +104%; recent T20 matches (22) +15%; career dot-ball % (18) +11%
+Matthew Forde,83d17bbc,allrounder,1.0,125.0,185.0,high,base price ₹1.25 cr (+149% vs an average lot); recent IPL matches (0.00) -23%; recent strike rate (143) +8%; recent death-overs economy (10) +8%
+Nitish Rana,fb2d1dda,batter,0.0,50.0,175.0,high,base price ₹0.50 cr (-15% vs an average lot); recent IPL matches (20) +92%; years in T20 (11) -13%; recent death-overs strike rate (225) +13%
+Riley Meredith,64775749,bowler,1.0,150.0,170.0,high,base price ₹1.50 cr (+137% vs an average lot); recent IPL matches (0.00) -25%; auction purse size (130) +10%; recent death-overs economy (9.03) +10%
+Anmol Sharma,f29185a1,batter,0.0,30.0,170.0,high,base price ₹0.30 cr (-56% vs an average lot); recent IPL matches (29) +126%; IPL strike rate (171) +37%; recent IPL runs per match (35) +27%
+Jayden Seales,ded9ff1e,bowler,1.0,150.0,165.0,high,base price ₹1.50 cr (+155% vs an average lot); recent IPL matches (0.00) -22%; auction purse size (130) +5%; recent batting average (3.00) +5%
+Sachin Yadav,271f83cd,batter,0.0,30.0,160.0,high,base price ₹0.30 cr (-55% vs an average lot); recent IPL matches (29) +131%; recent IPL runs per match (34) +32%; years in T20 (15) -20%
+Richard Gleeson,402f8494,bowler,1.0,150.0,155.0,high,base price ₹1.50 cr (+147% vs an average lot); recent IPL matches (1.00) -25%; recent death-overs economy (9.13) +10%; auction purse size (130) +9%
+Maheesh Theekshana,f24c6701,bowler,1.0,100.0,155.0,high,base price ₹1.00 cr (+39% vs an average lot); recent IPL matches (11) +26%; auction purse size (130) +9%; recent death-overs economy (10) +9%
+Rituraj Sharma,740742ef,keeper,0.0,30.0,155.0,high,base price ₹0.30 cr (-53% vs an average lot); recent IPL matches (24) +109%; years in T20 (19) -23%; recent IPL runs per match (29) +20%
+Keemo Paul,75224f22,allrounder,1.0,150.0,150.0,high,base price ₹1.50 cr (+145% vs an average lot); recent IPL matches (0.00) -25%; T20 matches played (150) -8%; years in T20 (9.36) -8%
+David Wiese,aa8d28ae,allrounder,1.0,150.0,150.0,high,base price ₹1.50 cr (+135% vs an average lot); recent IPL matches (0.00) -25%; T20 matches played (291) -6%; recent death-overs economy (13) +5%
+Billy Stanlake,6834d1f2,bowler,1.0,125.0,150.0,high,base price ₹1.25 cr (+141% vs an average lot); recent IPL matches (0.00) -23%; recent death-overs economy (7.20) +19%; years in T20 (11) -7%
+Jaydev Unadkat,1e66c162,bowler,0.0,100.0,150.0,high,base price ₹1.00 cr (+40% vs an average lot); years in T20 (17) -23%; recent IPL matches (11) +24%; recent death-overs economy (6.89) +24%
+Karun Nair,944533a5,batter,0.0,75.0,140.0,high,base price ₹0.75 cr (+4% vs an average lot); recent IPL matches (10) +30%; T20 matches played (128) -12%; years in T20 (14) -11%
+Madhav Singh Pathania,64839cb3,allrounder,0.0,30.0,135.0,high,base price ₹0.30 cr (-53% vs an average lot); recent IPL matches (13) +94%; previous auction price (₹18.00 cr) +21%; recent T20 matches (33) +12%
+Duan Jansen,8dc152d1,allrounder,1.0,100.0,130.0,high,base price ₹1.00 cr (+66% vs an average lot); recent IPL matches (0.00) -23%; recent strike rate (140) +9%; overseas player (yes) -5%
+Dushmantha Chameera,327b58d3,bowler,1.0,100.0,130.0,high,base price ₹1.00 cr (+44% vs an average lot); auction purse size (130) +10%; recent IPL matches (7.00) -8%; years in T20 (11) -8%
+Ottneil Baartman,6b9eb501,bowler,1.0,100.0,125.0,high,base price ₹1.00 cr (+57% vs an average lot); recent IPL matches (0.00) -23%; recent death-overs economy (9.05) +10%; career boundary % (3.23) -7%
+Zak Foulkes,30f92334,allrounder,1.0,100.0,125.0,high,base price ₹1.00 cr (+63% vs an average lot); recent IPL matches (0.00) -21%; recent death-overs economy (9.36) +8%; overseas player (yes) -6%
+Kartik Yadav,8d2c70ad,allrounder,0.0,30.0,115.0,high,base price ₹0.30 cr (-52% vs an average lot); recent IPL matches (26) +128%; recent T20 matches (43) +14%; auction purse size (130) +13%
+Nikhil Chaudhary,1f84183a,allrounder,1.0,100.0,105.0,high,base price ₹1.00 cr (+64% vs an average lot); recent IPL matches (0.00) -23%; recent death-overs economy (8.00) +10%; overseas player (yes) -7%
+Nathan Smith,05b1aef8,allrounder,1.0,100.0,100.0,high,base price ₹1.00 cr (+66% vs an average lot); recent IPL matches (0.00) -23%; overs bowled per match (2.99) +9%; overseas player (yes) -7%
+Kusal Mendis,5d1e7582,keeper,1.0,100.0,100.0,high,base price ₹1.00 cr (+46% vs an average lot); recent IPL matches (1.00) -24%; T20 matches played (179) -13%; years in T20 (10) -9%
+Akash Deep,0a67aec0,bowler,0.0,100.0,100.0,high,base price ₹1.00 cr (+65% vs an average lot); recent IPL matches (6.00) -17%; overseas player (no) +9%; IPL economy (12) -8%
+Mohammad Nabi,62af8546,allrounder,1.0,100.0,100.0,high,base price ₹1.00 cr (+44% vs an average lot); recent IPL matches (0.00) -23%; recent death-overs economy (5.73) +21%; years in T20 (14) -14%
+Umesh Yadav,cc1e8c68,bowler,0.0,100.0,100.0,high,base price ₹1.00 cr (+55% vs an average lot); recent IPL matches (0.00) -23%; years in T20 (17) -22%; recent death-overs economy (7.50) +13%
+Dunith Wellalage,736123bb,allrounder,1.0,100.0,100.0,high,base price ₹1.00 cr (+64% vs an average lot); recent IPL matches (0.00) -23%; overseas player (yes) -7%; recent death-overs economy (8.40) +7%
+Matthew Fisher,8f2dfebf,bowler,1.0,100.0,100.0,medium,base price ₹1.00 cr (+69% vs an average lot); recent IPL matches (0.00) -21%; overseas player (yes) -6%; years in T20 (12) -6%
+Blair Tickner,48ad3373,bowler,1.0,100.0,100.0,medium,base price ₹1.00 cr (+72% vs an average lot); recent IPL matches (0.00) -23%; overseas player (yes) -5%; recent death-overs economy (no data) -5%
+James Coles,9c643d7b,allrounder,1.0,75.0,90.0,high,base price ₹0.75 cr (+12% vs an average lot); recent IPL matches (0.00) -22%; overseas player (yes) -7%; recent strike rate (153) +6%
+Manvanth Kumar,2cffab74,allrounder,0.0,30.0,90.0,high,base price ₹0.30 cr (-53% vs an average lot); recent IPL matches (22) +102%; career boundary % (2.78) -13%; recent T20 matches (28) +12%
+Eathan Bosch,28d6c44d,allrounder,1.0,75.0,85.0,high,base price ₹0.75 cr (+15% vs an average lot); recent IPL matches (0.00) -22%; recent death-overs economy (13) +8%; overseas player (yes) -5%
+Reece Topley,8db7f47f,bowler,1.0,75.0,85.0,high,base price ₹0.75 cr (+12% vs an average lot); recent IPL matches (1.00) -25%; auction purse size (130) +9%; recent strike rate (82) +8%
+Nqobani Mokoena,201facae,allrounder,1.0,75.0,80.0,high,base price ₹0.75 cr (+14% vs an average lot); recent IPL matches (0.00) -22%; recent death-overs economy (9.12) +7%; overseas player (yes) -5%
+Sineth Jayawardena,e4bf3570,batter,1.0,75.0,75.0,low,base price ₹0.75 cr (+17% vs an average lot); recent IPL matches (0.00) -22%; overseas player (yes) -6%; recent strike rate (109) -5%
+Deepak Hooda,73ad96ed,allrounder,0.0,75.0,75.0,high,base price ₹0.75 cr (+7% vs an average lot); recent IPL matches (6.00) -19%; years in T20 (12) -12%; T20 matches played (166) -9%
+Dian Forrester,23393635,allrounder,1.0,75.0,75.0,high,base price ₹0.75 cr (+13% vs an average lot); recent IPL matches (0.00) -23%; overseas player (yes) -8%; career dot-ball % (35) -6%
+Shamar Springer,4175d211,allrounder,1.0,75.0,75.0,high,base price ₹0.75 cr (+10% vs an average lot); recent IPL matches (0.00) -23%; years in T20 (9.34) -7%; overseas player (yes) -6%
+Connor Esterhuizen,ef9acbcc,keeper,1.0,75.0,75.0,high,base price ₹0.75 cr (+13% vs an average lot); recent IPL matches (0.00) -23%; overseas player (yes) -7%; recent death-overs strike rate (230) +6%
+Rahul Tripathi,77255a9e,keeper,0.0,75.0,75.0,high,base price ₹0.75 cr (+3% vs an average lot); recent IPL matches (5.00) -20%; years in T20 (11) -12%; T20 matches played (134) -9%
+Arab Gul,aed2b202,bowler,1.0,75.0,75.0,low,base price ₹0.75 cr (+15% vs an average lot); recent IPL matches (0.00) -22%; years in T20 (0.99) +9%; overseas player (yes) -5%
+Will Sutherland,bc2d4f2e,allrounder,1.0,75.0,75.0,high,base price ₹0.75 cr (+10% vs an average lot); recent IPL matches (0.00) -21%; overseas player (yes) -6%; auction purse size (130) +5%
+Kuldeep Sen,2e78f685,bowler,0.0,75.0,75.0,high,base price ₹0.75 cr (+13% vs an average lot); recent IPL matches (0.00) -21%; time since last match (974) -7%; auction purse size (130) +7%
+Shamar Joseph,97290faf,bowler,1.0,75.0,75.0,high,base price ₹0.75 cr (+14% vs an average lot); recent IPL matches (0.00) -23%; recent death-overs economy (9.04) +8%; overseas player (yes) -6%
+Shivam Mavi,c38d3503,bowler,0.0,75.0,75.0,high,base price ₹0.75 cr (+18% vs an average lot); recent IPL matches (0.00) -22%; overseas player (no) +7%; years in T20 (8.67) -6%
+Umran Malik,81c08fa3,bowler,0.0,75.0,75.0,high,base price ₹0.75 cr (+19% vs an average lot); recent IPL matches (0.00) -23%; overseas player (no) +7%; recent death-overs economy (no data) -5%
+Roston Chase,3feda4fa,allrounder,1.0,75.0,75.0,high,base price ₹0.75 cr (+12% vs an average lot); recent IPL matches (0.00) -23%; T20 matches played (150) -10%; recent death-overs economy (8.82) +7%
+Blessing Muzarabani,449f4e3c,bowler,1.0,75.0,75.0,high,base price ₹0.75 cr (+10% vs an average lot); recent IPL matches (2.00) -22%; recent death-overs economy (9.16) +9%; recent IPL wickets per match (2.00) +8%
+Dilshan Madushanka,de7d833e,bowler,1.0,75.0,75.0,high,base price ₹0.75 cr (+3% vs an average lot); recent IPL matches (1.00) -23%; career boundary % (4.76) -8%; recent death-overs economy (9.89) +8%
+Chris Green,19b9f399,allrounder,1.0,75.0,75.0,high,base price ₹0.75 cr (+10% vs an average lot); recent IPL matches (0.00) -24%; recent death-overs economy (10) +8%; auction purse size (130) +6%
+Jason Smith,91cd48e0,allrounder,1.0,75.0,75.0,high,base price ₹0.75 cr (+15% vs an average lot); recent IPL matches (0.00) -21%; overseas player (yes) -6%; recent death-overs strike rate (104) +5%
+Kwena Maphaka,107c26fb,bowler,1.0,75.0,75.0,high,base price ₹0.75 cr (+6% vs an average lot); recent IPL matches (2.00) -22%; IPL economy (13) -8%; recent strike rate (84) +8%
+Lizaad Williams,a1d95bd8,bowler,1.0,75.0,75.0,high,base price ₹0.75 cr (+7% vs an average lot); recent IPL matches (0.00) -23%; overseas player (yes) -6%; auction purse size (130) +4%
+Matthew Potts,894b2d25,bowler,1.0,75.0,75.0,high,base price ₹0.75 cr (+11% vs an average lot); recent IPL matches (0.00) -23%; recent death-overs economy (9.87) +7%; overseas player (yes) -6%
+Sumit Sharma,ce820073,allrounder,0.0,30.0,70.0,high,base price ₹0.30 cr (-52% vs an average lot); recent IPL matches (16) +106%; recent T20 matches (20) +12%; auction purse size (130) +9%
+Amshi de Silva,dbe38f35,allrounder,1.0,40.0,65.0,high,base price ₹0.40 cr (-18% vs an average lot); recent IPL matches (0.00) -19%; career batting average (3.80) +8%; recent death-overs economy (9.34) +6%
+Jakeem Pollard,038b810c,bowler,1.0,40.0,60.0,low,base price ₹0.40 cr (-19% vs an average lot); recent IPL matches (0.00) -19%; career batting average (0.00) +10%; career dot-ball % (47) +7%
+Vivek Shelar,386a79ff,bowler,0.0,30.0,55.0,low,base price ₹0.30 cr (-59% vs an average lot); recent death-overs economy (6.75) +50%; recent IPL matches (0.00) -19%; career batting average (0.00) +9%
+Andries Gous,d1305df0,keeper,1.0,50.0,50.0,high,base price ₹0.50 cr (-14% vs an average lot); recent IPL matches (0.00) -22%; overseas player (yes) -9%; auction purse size (130) +7%
+Ishant Sharma,5bb1a1c4,bowler,0.0,50.0,50.0,high,base price ₹0.50 cr (-15% vs an average lot); years in T20 (19) -23%; T20 matches played (154) -9%; IPL matches (117) -7%
+Paul Walter,57590dbb,batter,1.0,50.0,50.0,high,base price ₹0.50 cr (-17% vs an average lot); recent IPL matches (0.00) -22%; T20 matches played (153) -11%; recent boundary % (25) -8%
+Jordan Thompson,1d2f290a,allrounder,1.0,50.0,50.0,high,base price ₹0.50 cr (-16% vs an average lot); recent IPL matches (0.00) -22%; recent death-overs economy (10) +7%; overseas player (yes) -6%
+Divansh Rawat,cda3625c,bowler,0.0,50.0,50.0,low,base price ₹0.50 cr (-12% vs an average lot); recent IPL matches (0.00) -19%; time since last match (605) -7%; overseas player (no) +7%
+Mahipal Lomror,da934ee8,batter,0.0,40.0,50.0,high,base price ₹0.40 cr (-25% vs an average lot); recent IPL matches (0.00) -22%; years in T20 (8.94) -11%; IPL strike rate (141) +8%
+Sahil Parakh,926c7443,batter,0.0,30.0,50.0,high,base price ₹0.30 cr (-57% vs an average lot); recent IPL matches (4.00) -12%; IPL strike rate (139) +12%; years in T20 (0.64) +11%
+Tejasvi Dahiya,f12fe2a1,keeper,0.0,30.0,50.0,low,base price ₹0.30 cr (-56% vs an average lot); recent IPL matches (2.00) -14%; previous auction price (₹3.00 cr) +13%; years in T20 (0.57) +10%
+Kunal Singh Rathore,e3851766,keeper,0.0,30.0,50.0,low,base price ₹0.30 cr (-61% vs an average lot); recent strike rate (166) +35%; recent IPL matches (1.00) -20%; recent death-overs strike rate (190) +7%
+Aryaman Singh,29d8f4f5,allrounder,0.0,30.0,50.0,low,base price ₹0.30 cr (-58% vs an average lot); recent death-overs economy (4.63) +50%; recent IPL matches (0.00) -19%; career batting average (3.00) +8%
+Prashant Veer,e148e6bd,allrounder,0.0,30.0,45.0,high,base price ₹0.30 cr (-55% vs an average lot); previous auction price (₹14.20 cr) +22%; recent IPL matches (6.00) -12%; IPL strike rate (134) +7%
+Himmat Singh,ebcfef83,batter,0.0,30.0,40.0,high,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (5.00) -14%; years in T20 (8.93) -12%; recent IPL runs per match (18) +9%
+Satyanarayana Raju,c27b5a0e,bowler,0.0,30.0,40.0,low,base price ₹0.30 cr (-58% vs an average lot); recent IPL matches (2.00) -14%; recent death-overs economy (8.96) +9%; overseas player (no) +5%
+Gurdeep Singh Sodhi,641ac5ff,bowler,0.0,30.0,40.0,high,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -20%; recent T20 matches (21) +11%; auction purse size (130) +9%
+Kumar Kartikeya,f6d8a7ab,bowler,0.0,30.0,40.0,high,base price ₹0.30 cr (-58% vs an average lot); recent death-overs economy (4.40) +40%; recent IPL matches (4.00) -15%; career boundary % (2.70) -10%
+Atharva Taide,1ac746c8,batter,0.0,30.0,40.0,high,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (1.00) -19%; IPL strike rate (147) +11%; years in T20 (7.81) -9%
+Chetan Sakariya,2cdce1be,bowler,0.0,30.0,40.0,high,base price ₹0.30 cr (-59% vs an average lot); recent death-overs economy (6.25) +45%; recent IPL matches (1.00) -19%; career batting average (3.71) +8%
+Sayan Ghosh,d4b8ea98,bowler,0.0,30.0,40.0,medium,base price ₹0.30 cr (-60% vs an average lot); recent death-overs economy (4.57) +51%; recent IPL matches (0.00) -19%; recent wickets per match (1.83) +10%
+Danish Malewar,9e6032fa,batter,0.0,30.0,40.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (2.00) -14%; years in T20 (0.66) +12%; recent strike rate (148) +7%
+Krish Bhagat,e48a4814,allrounder,0.0,30.0,35.0,low,base price ₹0.30 cr (-58% vs an average lot); recent IPL matches (3.00) -14%; years in T20 (0.66) +8%; recent death-overs economy (8.91) +7%
+Ravi Singh,548516a6,keeper,0.0,30.0,35.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (1.00) -20%; years in T20 (0.58) +10%; recent IPL wickets per match (0.00) +9%
+Bailapudi Yeswanth,13343b2e,bowler,0.0,30.0,35.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -19%; recent wickets per match (1.33) +9%; career economy (5.46) +7%
+Abhinav Manohar,0890552f,batter,0.0,30.0,35.0,high,base price ₹0.30 cr (-56% vs an average lot); recent IPL matches (5.00) -14%; previous auction price (₹3.20 cr) +12%; recent strike rate (94) -6%
+Ashwin Hebbar,b11d8647,batter,0.0,30.0,35.0,medium,base price ₹0.30 cr (-63% vs an average lot); recent strike rate (172) +34%; recent IPL matches (0.00) -20%; overseas player (no) +6%
+Mangesh Yadav,,allrounder,0.0,30.0,35.0,low,base price ₹0.30 cr (-58% vs an average lot); recent IPL matches (no data) -18%; previous auction price (₹5.20 cr) +19%; previous price vs purse (0.04) +8%
+Robin Minz,bafd0398,keeper,0.0,30.0,35.0,low,base price ₹0.30 cr (-57% vs an average lot); recent IPL matches (4.00) -13%; auction purse size (130) +7%; years in T20 (1.73) +5%
+Simarjeet Singh,30df8c66,bowler,0.0,30.0,35.0,high,base price ₹0.30 cr (-58% vs an average lot); recent IPL matches (4.00) -12%; career batting average (3.00) +10%; years in T20 (7.10) -8%
+Aman Khan,378daa89,allrounder,0.0,30.0,35.0,high,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -21%; recent death-overs economy (8.43) +11%; recent death-overs strike rate (202) +8%
+Pukhraj Mann,4a9a8c3d,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -19%; recent strike rate (155) +7%; overseas player (no) +6%
+Uday Saharan,09919b95,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +6%; auction purse size (130) +4%
+Yash Dhull,dd7e9b3b,batter,0.0,30.0,30.0,medium,base price ₹0.30 cr (-63% vs an average lot); recent IPL matches (0.00) -21%; recent strike rate (188) -8%; recent death-overs strike rate (296) +7%
+Khilan Patel,de85a35e,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +6%; recent strike rate (253) -6%
+M Hemanth Reddy,82eb91c3,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +6%; auction purse size (130) +4%
+Sukhdeep Singh Bajwa,889e817b,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; recent death-overs economy (10) +5%; overseas player (no) +4%
+Vikalp Tiwari,16e94e65,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent strike rate (204) -6%; overseas player (no) +6%
+Bipin Saurabh,4cb5e3d1,keeper,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent strike rate (173) +35%; recent IPL matches (0.00) -20%; overseas player (no) +6%
+Mohammed Azharuddeen,4ae89f36,keeper,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; years in T20 (11) -7%; recent strike rate (182) -6%
+SDNV Prasad,5b7c8d40,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent strike rate (142) +6%; overseas player (no) +5%
+Siddharth Joon,,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; wicketkeeper (yes) +5%; overseas player (no) +5%
+Yash Dalal,,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; wicketkeeper (yes) +5%; overseas player (no) +5%
+Abhilash Shetty,6b3fb8f8,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; career batting average (0.67) +8%; recent death-overs economy (9.29) +6%
+Mohammed Izhar,6a0fd443,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; career batting average (1.00) +7%; overseas player (no) +5%
+Money Grewal,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Naman Tiwari,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Onkar Tarmale,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +5%
+Pratyush Kumar,87657dc6,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -19%; career batting average (1.00) +7%; auction purse size (130) +5%
+Raj Limbani,04d1cdd2,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -20%; recent death-overs economy (8.40) +10%; career batting average (0.00) +10%
+Badal Rawat,5b437ef5,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; recent wickets per match (1.33) +8%; career batting average (2.00) +7%
+Kartik Chadha,a0b59259,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; career batting average (0.00) +9%; recent wickets per match (1.33) +7%
+Mayank Markande,a9fd84fb,bowler,0.0,30.0,30.0,high,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (3.00) -14%; years in T20 (8.92) -11%; recent T20 matches (3.00) -5%
+Satvik Deswal,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +5%
+Shivam Shukla,4de4c0e9,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -20%; career batting average (4.00) +7%; overseas player (no) +4%
+Aaryavir Sehwag,,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Balasubramaniam Sachin,248dec76,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +7%; recent strike rate (144) +5%
+Kodimela Himateja,7bdcc4d2,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent strike rate (153) +7%; overseas player (no) +7%
+Shikhar Mohan,4fbc6060,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -18%; career batting average (0.00) +15%; auction purse size (130) +8%
+Vihaan Malhotra,ab302ce2,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +7%; recent strike rate (157) +7%
+Emanjot Singh Chahal,1a4900b4,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -19%; career batting average (0.00) +13%; auction purse size (130) +6%
+Karan Lal,72147266,allrounder,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -19%; recent strike rate (189) -8%; overseas player (no) +6%
+Md Kounain Quraishi,26d4bd85,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent strike rate (162) +9%; overseas player (no) +6%
+Nachiket Bhute,5f06c5a8,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent wickets per match (1.75) +5%; overseas player (no) +5%
+Samant Jakhar,ec181c76,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; career dot-ball % (22) +9%; recent strike rate (148) +8%
+Sanvir Singh,b0f2baf4,allrounder,0.0,30.0,30.0,high,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -21%; career dot-ball % (24) +11%; overseas player (no) +7%
+Yudhvir Singh,4885bbe6,allrounder,0.0,30.0,30.0,high,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (4.00) -13%; IPL economy (11) -9%; years in T20 (7.09) -7%
+Aryan Juyal,5f2732f7,keeper,0.0,30.0,30.0,medium,base price ₹0.30 cr (-63% vs an average lot); recent IPL matches (0.00) -21%; recent strike rate (163) +8%; recent death-overs strike rate (207) +8%
+Harvansh Pangalia,75a16532,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent strike rate (152) +7%; overseas player (no) +7%
+Harvik Desai,9c86350f,keeper,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +6%; auction purse size (130) +5%
+Kunal Chandela,d38c03d4,keeper,0.0,30.0,30.0,medium,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; recent death-overs strike rate (206) +8%; overseas player (no) +6%
+Ruchit Ahir,a24c3894,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +5%; auction purse size (130) +4%
+Harsh Raj,18582dcd,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; recent death-overs economy (10) +9%; career batting average (4.00) +8%
+M Nidheesh,96513a65,bowler,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent death-overs economy (10) +9%; recent wickets per match (2.33) +6%
+Rishabh Rajput,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Safvan Patel,90839a03,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -18%; years in T20 (1.13) +11%; auction purse size (130) +5%
+Amit Kumar,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +5%
+Jhathavedh Subramanyan,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +5%
+Karthik B Nair,3dc70ddd,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; recent death-overs economy (no data) -5%; overseas player (no) +5%
+Mohit Rathee,9a5f2863,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; career batting average (1.00) +7%; time since last match (1347) -5%
+Rahul Bhutra,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Rohan Bhutra,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Vignesh Puthur,1e030637,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (5.00) -12%; career batting average (0.00) +8%; recent death-overs economy (no data) -6%
+Vishal Nishad,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +5%
+Ajay Mandal,31ee319e,batter,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -21%; recent strike rate (164) +9%; years in T20 (8.94) -8%
+Aman Mokhade,e2f3201a,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -18%; career batting average (1.00) +12%; time since last match (1516) -5%
+Ankit Kumar,9765545f,batter,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent strike rate (175) +36%; recent IPL matches (0.00) -20%; overseas player (no) +6%
+Anmolpreet Singh,1399b39c,batter,0.0,30.0,30.0,high,base price ₹0.30 cr (-63% vs an average lot); recent IPL matches (0.00) -20%; years in T20 (8.93) -8%; auction purse size (130) +6%
+Jay Jain,,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Manan Vohra,c03e2850,batter,0.0,30.0,30.0,high,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; IPL strike rate (131) +6%; auction purse size (130) +6%
+Rahul Kumar,d53a4fee,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; career batting average (3.00) +10%; auction purse size (130) +5%
+Arjun Rajput,ba87f6ab,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -19%; career batting average (0.00) +14%; auction purse size (130) +6%
+Ayush Vartak,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Deepesh Devendran,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Mohit Ulva,f301c88c,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; recent wickets per match (2.00) +6%; recent death-overs economy (no data) -5%
+R S Ambrish,c7f6dd3b,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -19%; auction purse size (130) +7%; recent death-overs economy (no data) -4%
+Tripuresh Singh,3c29632a,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -20%; career batting average (4.80) +6%; recent wickets per match (1.33) +5%
+Varun Bisht,c489ef5c,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent death-overs strike rate (208) +7%; overseas player (no) +7%
+Abhishek Pathak,3ae3f034,keeper,0.0,30.0,30.0,high,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; years in T20 (16) -15%; time since last match (3994) -6%
+Aditya Raval,,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; wicketkeeper (yes) +5%; overseas player (no) +5%
+Ashish Siwach,,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; wicketkeeper (yes) +5%; overseas player (no) +5%
+Athish SR,,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; wicketkeeper (yes) +5%; overseas player (no) +5%
+Dinesh Bana,224fe44d,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent strike rate (190) -7%; overseas player (no) +6%
+Hardik Tamore,3082eac3,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; recent strike rate (143) +5%; auction purse size (130) +5%
+Tushar Raheja,cd649e47,keeper,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +7%; recent strike rate (147) +6%
+KM Asif,798cc28e,bowler,0.0,30.0,30.0,high,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; years in T20 (8.93) -8%; career batting average (1.00) +7%
+Kuldip Yadav,030f3089,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; career batting average (1.00) +6%; overseas player (no) +5%
+Navpreet Singh,b822e99c,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; career batting average (1.00) +10%; auction purse size (130) +9%
+Pranav Ragavendra,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Sahil Bhaskar,2098d644,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -19%; career batting average (0.00) +10%; auction purse size (130) +7%
+Tom Balkin,61c4f340,bowler,1.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; years in T20 (0.97) +7%; auction purse size (130) +4%
+Aniket Rahal,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Jassinder Singh,b80dd12c,bowler,0.0,30.0,30.0,high,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -18%; recent T20 matches (18) +10%; T20I matches (66) +10%
+Jikku Bright,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Jishan Adil,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Khairullah Nikmal,415ed107,bowler,1.0,30.0,30.0,low,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -18%; overs bowled per match (3.00) +11%; career batting average (2.00) +10%
+Mayur Patel,25d7f1ac,bowler,0.0,30.0,30.0,high,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -21%; recent T20 matches (36) +9%; auction purse size (130) +8%
+Ramesh Kumar,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +5%
+Tejpreet Singh,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Aarya Desai,8053c798,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +6%; auction purse size (130) +4%
+Adarsh Singh,fe04825d,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +7%; auction purse size (130) +4%
+Parth Choudhary,,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Rohan Kunnummal,a6004ded,batter,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -19%; recent strike rate (164) +8%; auction purse size (130) +6%
+Salman Nizar,47ff3985,batter,0.0,30.0,30.0,medium,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -21%; years in T20 (8.94) -7%; overseas player (no) +6%
+Yajas Sharma,717b424d,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; auction purse size (130) +6%; time since last match (2159) -5%
+Aman Bhadoriya,1760e2c7,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -18%; career batting average (0.00) +15%; auction purse size (130) +8%
+Arjun Azad,05f904a0,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent strike rate (159) +7%; overseas player (no) +6%
+Maxwell Swaminathan,1a310194,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; overs bowled per match (3.00) +9%; auction purse size (130) +6%
+Pugazhendi Akash,37185bd8,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +6%; recent strike rate (221) -5%
+Ritik Tada,21b7d47e,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -19%; career batting average (1.00) +8%; overseas player (no) +4%
+Sunny Sandhu,59de09fb,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -19%; career batting average (3.67) +9%; recent batting average (3.67) +6%
+Yash Kadam,9caa1cad,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; recent wickets per match (1.75) +9%; career wickets per match (1.75) +6%
+Anshuman Hooda,e4072aa1,bowler,0.0,30.0,30.0,medium,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; career batting average (0.67) +9%; auction purse size (130) +9%
+Arbind Rai,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Atif Mushtaq,b10e8c85,bowler,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; auction purse size (130) +5%; recent death-overs economy (no data) -5%
+Ishant Bhardwaj,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+JJ Basson,fb8389e6,bowler,1.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -19%; years in T20 (0.67) +7%; auction purse size (130) +5%
+Rakshan Readdi,adee5bbd,bowler,0.0,30.0,30.0,medium,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -19%; recent death-overs economy (7.60) +22%; recent wickets per match (1.80) +6%
+Vidwath Kaverappa,d4d929b0,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; career batting average (0.00) +11%; auction purse size (130) +6%
+Vijay Kumar,41eb4a4f,bowler,0.0,30.0,30.0,high,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -19%; years in T20 (19) -18%; IPL matches (104) -6%
+Anirudh Singh,7bb62642,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -18%; years in T20 (17) -15%; auction purse size (130) +7%
+Matthew de Villiers,e9aaf862,batter,1.0,30.0,30.0,high,base price ₹0.30 cr (-58% vs an average lot); recent IPL matches (0.00) -18%; auction purse size (130) +6%; years in T20 (0.97) +6%
+Musaif Ajaz,,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Rahul Raj Namala,,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Atharva Ankolekar,d6cd318e,allrounder,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +5%; recent death-overs economy (no data) -4%
+Daksh Kamra,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Dev Lakra,e41832f1,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -18%; career batting average (1.00) +12%; time since last match (1138) -5%
+Eden Apple Tom,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Sairaj Patil,79b35258,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent death-overs economy (8.33) +11%; recent strike rate (194) -8%
+Swapnil Singh,983f2f61,allrounder,0.0,30.0,30.0,high,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -19%; years in T20 (11) -7%; auction purse size (130) +5%
+Ganesh Suthar,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Jitender Rana,773340d5,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -19%; career batting average (1.00) +7%; auction purse size (130) +6%
+Lalit Yadav,ad427b5c,bowler,0.0,30.0,30.0,high,base price ₹0.30 cr (-63% vs an average lot); recent IPL matches (0.00) -21%; years in T20 (8.93) -9%; auction purse size (130) +6%
+Manit Jasrotia,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Parush Mandal,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Dheeraj Kumar,62788a13,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -18%; auction purse size (130) +6%; career batting average (6.00) +5%
+S Sooraj Varma,,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Shubham Khajuria,d8a90827,batter,0.0,30.0,30.0,medium,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -19%; recent strike rate (155) +6%; years in T20 (11) -6%
+Sumeir Zaveri,,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Yash Bhatia,22bdbba3,batter,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +7%; recent strike rate (145) +5%
+Atit Sheth,4312e8f9,allrounder,0.0,30.0,30.0,medium,base price ₹0.30 cr (-63% vs an average lot); recent IPL matches (0.00) -20%; recent strike rate (164) +9%; recent boundary % (28) -8%
+Chiragvir Dhindsa,48b74711,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -19%; career batting average (3.50) +9%; career economy (5.50) +6%
+Hrithik Shokeen,0c9652b0,allrounder,0.0,30.0,30.0,high,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -19%; auction purse size (130) +6%; time since last match (1150) -5%
+Mayank Rawat,2b801189,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +4%; auction purse size (130) +4%
+Praveen Dubey,ed5a5510,allrounder,0.0,30.0,30.0,high,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (1.00) -20%; years in T20 (8.94) -10%; recent strike rate (144) +7%
+Tanush Kotian,5724e517,allrounder,0.0,30.0,30.0,medium,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -18%; time since last match (731) -7%; IPL runs per match (24) +6%
+Yuvraj Chaudhary,1730e08e,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; auction purse size (130) +5%; recent strike rate (146) +5%
+Ajay Yadav,752e972f,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -18%; career batting average (0.00) +11%; auction purse size (130) +9%
+Gideon Peters,360f4e4b,bowler,1.0,30.0,30.0,high,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; career batting average (2.00) +10%; auction purse size (130) +8%
+Harsh Tanna,ae8ee4cc,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; career batting average (2.00) +9%; time since last match (1602) -5%
+Irfan Umair,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Sayed Irfan Aftab,,bowler,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Sunil Kumar,bb9d73d8,bowler,0.0,30.0,30.0,medium,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; auction purse size (130) +6%; recent death-overs economy (no data) -4%
+Divyansh Joshi,989006c5,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent boundary % (23) +6%; overseas player (no) +6%
+Kartik Siddhu,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+R Rajkumar,bf944ed9,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent strike rate (174) +36%; recent IPL matches (0.00) -20%; career dot-ball % (22) +9%
+Rajandeep Singh,9813ef6c,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -20%; auction purse size (130) +5%; overseas player (no) +4%
+Sammar Gajjar,ba19f1be,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -20%; overseas player (no) +5%; recent death-overs economy (no data) -4%
+Shubhang Hegde,4fc7fc34,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-59% vs an average lot); recent IPL matches (0.00) -18%; career batting average (0.00) +14%; auction purse size (130) +7%
+Vanshaj Sharma,8f2c445f,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-62% vs an average lot); recent IPL matches (0.00) -20%; recent strike rate (208) -6%; overseas player (no) +6%
+Yash Dabas,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Aryan Pandey,dd73b2ff,allrounder,0.0,30.0,30.0,medium,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; years in T20 (11) -6%; recent death-overs economy (no data) -4%
+Ashwanth Valthapa,ba7b21fd,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; career batting average (5.00) +6%; time since last match (1007) -5%
+Harsh Tyagi,4a15018a,allrounder,0.0,30.0,30.0,medium,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -19%; time since last match (733) -6%; auction purse size (130) +6%
+Luckyraj Vaghela,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Mopada Ravikiran,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Rohit Kumar,43462314,allrounder,0.0,30.0,30.0,high,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -20%; auction purse size (130) +6%; overseas player (no) +5%
+Yash Rathod,5e941faa,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -18%; auction purse size (130) +6%; time since last match (2159) -5%
+Ankit Dabas,cbe8cf26,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; auction purse size (130) +6%; years in T20 (11) -5%
+Irfan ul-Haq,c9b0f3df,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-60% vs an average lot); recent IPL matches (0.00) -18%; career batting average (0.00) +15%; auction purse size (130) +8%
+Jitender Pal,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Jonty Sidhu,b3309131,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (0.00) -18%; time since last match (2157) -7%; auction purse size (130) +6%
+Pavan Shankar,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Rohan Rana,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%
+Siddhant Bansal,,allrounder,0.0,30.0,30.0,low,base price ₹0.30 cr (-61% vs an average lot); recent IPL matches (no data) -18%; overseas player (no) +5%; auction purse size (130) +4%

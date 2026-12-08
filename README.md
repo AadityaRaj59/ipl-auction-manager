@@ -2,8 +2,8 @@
 
 **Run an IPL franchise in a live auction against 9 AI owners, then see how dominant every squad is. Free, in the browser, built for ₹0.**
 
-> **Playable.** All five phases of the plan are built. The 2027 pool is provisional until BCCI publishes the
-> official list. Play it on GitHub Pages once Pages is switched on for this repo (Settings → Pages → Source: GitHub Actions).
+> **Playable.** All five phases of the plan are built. The 2027 pool is BCCI's official 282-player shortlist.
+> Play it at https://aadityaraj59.github.io/ipl-auction-manager/.
 
 ![A bidding war in the auction room](docs/images/bidding_war.gif)
 
@@ -111,11 +111,11 @@ Two auction setups:
 - **Mini auction**: franchises start from their real retained squads, purses and open slots (2027: ₹305 cr for 67 slots).
 
 Try the auction room locally (`npm run dev`) or the hosted demo build. It runs on the real 2027 retentions and purses, with a
-**provisional** pool of 236 real cricketers: the 86 players franchises released in November, plus 150 likely entrants picked
-from Cricsheet (90 Indian domestic players active in the 2026-27 Syed Mushtaq Ali Trophy or the last two IPLs, and 60
-overseas internationals from Test nations active in 2026, best ratings first). Players who have retired from the IPL or are
-banned are left out by hand. Base prices are estimated until BCCI publishes the official list, which will replace this pool. `python ml/src/build_provisional_pool.py && python ml/src/predict_pool.py --year 2027 --provisional`
-rebuilds it.
+pool of **282 players from BCCI's official shortlist** (published 7 December 2026: 208 Indian, 74 overseas, official base
+prices; up to 66 players can be bought, 25 of them overseas). The list is in `data/processed/pool_2027.csv`;
+`python ml/src/predict_pool.py --year 2027 && python ml/src/build_ratings.py` rebuilds the predictions and ratings. 48 of
+the 282 (uncapped domestic players) have no T20 data on Cricsheet, so the model prices them near base with low confidence.
+The earlier provisional pool (released players plus likely entrants) is kept in `predictions/2027_auction_provisional.md`.
 
 ```bash
 cd game && npm install
@@ -196,7 +196,7 @@ that team and bids up to 10% harder against it. The results screen names the fie
 
 | Feature | What it does |
 |---|---|
-| Mini auction 2027 | Real retained squads and purses, 236-player provisional pool |
+| Mini auction 2027 | Real retained squads and purses, the 282-player official shortlist (8 Dec 2026) |
 | Quick auction | Same squads, the best 30 players across roles, 6-second clock, about 10 minutes |
 | What-if mega auction | Everyone starts empty with ₹130 cr |
 | Pass and play | 2 to 4 friends on one device, each with a franchise and their own bid button, against the AI for the rest |
@@ -208,7 +208,9 @@ that team and bids up to 10% harder against it. The results screen names the fie
 | Intel cards | 3 per auction (2 in quick): reveal the keenest rival on a lot, roughly how far they will go, and what they still must buy |
 | Press conference | Three post-auction questions; answers move fan mood and relationships. Shows how every owner feels about you |
 | Career mode | After the auction, pick your XI and play the season ball by ball (every result, playoffs, orange and purple caps). Ratings then move with form. Retain up to 6 players (max 2 overseas, at most 60% of the cap), the AI owners keep their best-value players, and everyone else goes into next season's auction under the ₹130 cr cap. Repeat for as many seasons as you like; the career is saved in the browser |
-| Online room | Host a room and share the 5-letter code (or a `play.html#join=CODE` link). Friends join from their own phones, pick a franchise and bid with one big button; the host's browser runs the auction. Peer-to-peer over WebRTC with PeerJS's free public broker, no server of ours. Tested end to end with a local broker (`?peerhost=127.0.0.1:9000`) |
+| Private online room | Host a room and share the 5-letter code or the join link (Copy and Share buttons). Friends join from their own phones, pick a franchise and bid with one big button; the host's browser runs the auction. Messages go through a free public MQTT relay over secure WebSockets (broker.emqx.io, with HiveMQ and Mosquitto as fallbacks), so it works on mobile data and behind any router; nothing is stored. A guest who reloads gets their franchise back. Direct WebRTC is still there with `?net=p2p`. Tested end to end with 3 browsers against a local broker (`?broker=ws://127.0.0.1:8888/mqtt`). Room traffic is not encrypted, so don't put anything private in it |
+| History replay | Take a seat at the real IPL 2024, 2025 (mega) or 2026 auction. Each franchise has what it really spent, its real number of slots and overseas slots; the AI owners remember roughly what each player really went for, while the AI Scout shows the model's out-of-sample price (trained on auctions up to 2023). After each hammer you see where the player really went. At the end your buys are scored against what your franchise really bought. Data: `ml/src/build_history.py` |
+| Manager mode | Pick it on the mode screen: the 2027 auction, then straight into career mode |
 | The Machine | A seventh AI owner whose walk-away rule was learned by self-play (below) |
 
 ### The Machine: a self-taught bidder
